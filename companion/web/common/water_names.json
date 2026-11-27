@@ -1,0 +1,378 @@
+[
+  {
+    "name": "Lake Winnipeg",
+    "ll": [
+      52.393,
+      -97.7373
+    ],
+    "zoom": 5
+  },
+  {
+    "name": "Great Slave Lake",
+    "ll": [
+      61.97,
+      -113.7375
+    ],
+    "zoom": 5
+  },
+  {
+    "name": "Lake Ontario",
+    "ll": [
+      43.7052,
+      -77.9702
+    ],
+    "zoom": 5
+  },
+  {
+    "name": "Lake Erie",
+    "ll": [
+      42.2005,
+      -81.1817
+    ],
+    "zoom": 5
+  },
+  {
+    "name": "Lake Superior",
+    "ll": [
+      47.6881,
+      -88.2038
+    ],
+    "zoom": 5
+  },
+  {
+    "name": "Lake Okeechobee",
+    "ll": [
+      26.9289,
+      -80.8131
+    ],
+    "zoom": 5
+  },
+  {
+    "name": "Lake Nicaragua",
+    "ll": [
+      11.5441,
+      -85.3703
+    ],
+    "zoom": 5
+  },
+  {
+    "name": "Lake Cedar",
+    "ll": [
+      53.6754,
+      -100.0
+    ],
+    "zoom": 5
+  },
+  {
+    "name": "Great Salt Lake",
+    "ll": [
+      41.2398,
+      -112.5084
+    ],
+    "zoom": 5
+  },
+  {
+    "name": "Great Bear Lake",
+    "ll": [
+      65.9246,
+      -121.2795
+    ],
+    "zoom": 5
+  },
+  {
+    "name": "Lake Athabasca",
+    "ll": [
+      59.0553,
+      -108.8723
+    ],
+    "zoom": 5
+  },
+  {
+    "name": "Lake Reindeer",
+    "ll": [
+      57.1823,
+      -102.4132
+    ],
+    "zoom": 5
+  },
+  {
+    "name": "Lake Huron",
+    "ll": [
+      44.7679,
+      -82.3465
+    ],
+    "zoom": 5
+  },
+  {
+    "name": "Lake Michigan",
+    "ll": [
+      43.8354,
+      -86.3709
+    ],
+    "zoom": 5
+  },
+  {
+    "name": "Athabasca River",
+    "ll": [
+      56.536,
+      -112.4818
+    ],
+    "zoom": 7
+  },
+  {
+    "name": "Colorado River",
+    "ll": [
+      39.0899,
+      -108.5579
+    ],
+    "zoom": 7
+  },
+  {
+    "name": "Columbia River",
+    "ll": [
+      47.1173,
+      -120.011
+    ],
+    "zoom": 6
+  },
+  {
+    "name": "Klamath River",
+    "ll": [
+      41.8894,
+      -122.7383
+    ],
+    "zoom": 7
+  },
+  {
+    "name": "La Grande Rivière River",
+    "ll": [
+      53.7105,
+      -75.8947
+    ],
+    "zoom": 7
+  },
+  {
+    "name": "Mackenzie River",
+    "ll": [
+      65.238,
+      -126.6463
+    ],
+    "zoom": 6
+  },
+  {
+    "name": "Madison River",
+    "ll": [
+      45.3545,
+      -111.7007
+    ],
+    "zoom": 6
+  },
+  {
+    "name": "Mississippi River",
+    "ll": [
+      36.5408,
+      -89.5555
+    ],
+    "zoom": 6
+  },
+  {
+    "name": "Missouri River",
+    "ll": [
+      39.8912,
+      -94.984
+    ],
+    "zoom": 6
+  },
+  {
+    "name": "Peace River",
+    "ll": [
+      57.4168,
+      -117.0826
+    ],
+    "zoom": 6
+  },
+  {
+    "name": "Rio Grande River",
+    "ll": [
+      29.0011,
+      -103.2577
+    ],
+    "zoom": 7
+  },
+  {
+    "name": "Sacramento River",
+    "ll": [
+      39.7502,
+      -121.9636
+    ],
+    "zoom": 7
+  },
+  {
+    "name": "San Juan River",
+    "ll": [
+      11.4525,
+      -85.2532
+    ],
+    "zoom": 7
+  },
+  {
+    "name": "Saskatchewan River",
+    "ll": [
+      53.8624,
+      -101.2654
+    ],
+    "zoom": 7
+  },
+  {
+    "name": "Snake River",
+    "ll": [
+      44.2453,
+      -116.9532
+    ],
+    "zoom": 7
+  },
+  {
+    "name": "Tennessee River",
+    "ll": [
+      35.1325,
+      -85.1823
+    ],
+    "zoom": 7
+  },
+  {
+    "name": "Teslin River",
+    "ll": [
+      61.4501,
+      -134.6675
+    ],
+    "zoom": 6
+  },
+  {
+    "name": "Thelon River",
+    "ll": [
+      64.5395,
+      -98.6866
+    ],
+    "zoom": 7
+  },
+  {
+    "name": "Allegheny River",
+    "ll": [
+      41.4801,
+      -79.5133
+    ],
+    "zoom": 6
+  },
+  {
+    "name": "Arkansas River",
+    "ll": [
+      36.1739,
+      -96.2598
+    ],
+    "zoom": 7
+  },
+  {
+    "name": "Chixoy River",
+    "ll": [
+      15.5579,
+      -90.6114
+    ],
+    "zoom": 7
+  },
+  {
+    "name": "Fraser River",
+    "ll": [
+      52.5075,
+      -122.4363
+    ],
+    "zoom": 7
+  },
+  {
+    "name": "Holston River",
+    "ll": [
+      36.3698,
+      -83.0255
+    ],
+    "zoom": 7
+  },
+  {
+    "name": "Niagara River",
+    "ll": [
+      43.1061,
+      -79.066
+    ],
+    "zoom": 6
+  },
+  {
+    "name": "North Saskatchewan River",
+    "ll": [
+      53.6285,
+      -113.3058
+    ],
+    "zoom": 7
+  },
+  {
+    "name": "Ohio River",
+    "ll": [
+      38.6376,
+      -82.1801
+    ],
+    "zoom": 6
+  },
+  {
+    "name": "Slave River",
+    "ll": [
+      60.5429,
+      -112.5467
+    ],
+    "zoom": 6
+  },
+  {
+    "name": "Sprague River",
+    "ll": [
+      42.5833,
+      -121.6794
+    ],
+    "zoom": 7
+  },
+  {
+    "name": "St. Clair River",
+    "ll": [
+      42.6247,
+      -82.5453
+    ],
+    "zoom": 6
+  },
+  {
+    "name": "St. Lawrence River",
+    "ll": [
+      44.9701,
+      -74.9961
+    ],
+    "zoom": 6
+  },
+  {
+    "name": "Stikine River",
+    "ll": [
+      58.041,
+      -130.939
+    ],
+    "zoom": 7
+  },
+  {
+    "name": "Usumacinta River",
+    "ll": [
+      17.6861,
+      -91.3777
+    ],
+    "zoom": 7
+  },
+  {
+    "name": "Yukon River",
+    "ll": [
+      64.6428,
+      -158.2864
+    ],
+    "zoom": 6
+  }
+]

@@ -1,0 +1,3323 @@
+{
+  "request_id": "REQ_036",
+  "schema_version": "1.0",
+  "researched_on": "2026-10-17",
+  "scope": "USA, interstate non-hazmat property-carrying tractor + single air-braked dry-van semitrailer; modern replaceable parts where stated",
+  "currency": "USD",
+  "zones": {
+    "cab": "Cabină",
+    "lights": "Lumini",
+    "brakes_air": "Frâne / aer",
+    "wheels_tires": "Roți / anvelope",
+    "coupling": "Cuplare",
+    "trailer": "Semiremorcă",
+    "engine": "Motor / fluide / curele",
+    "documents_safety": "Documente / echipament de siguranță"
+  },
+  "methodology": {
+    "frequency_ro": "Rar/uneori/des sunt estimări editoriale comparative, nu rate măsurate. Ponderile 1/3/6 selectează tipul unui defect numai după ce jocul a decis că există un defect; nu procente per inspecție.",
+    "cost_ro": "Intervale orientative ale autorului pentru planificare, nu cotații verificate pe fiecare piesă. Doar PRICE_* sunt ancore retail consultate. Fără taxe, remorcare, call-out, deplasare, coadă sau reparații suplimentare.",
+    "time_ro": "Minute de lucru activ, estimări ale autorului; nu includ walk-around-ul, așteptarea, răcirea motorului sau sosirea service-ului.",
+    "fine_ro": "legal_fine_usd=null înseamnă că nu există un interval național verificat. gameplay.fine_usd este exclusiv propunere de echilibrare pentru joc; nu amendă legală. FL_FINE este doar exemplu de variație jurisdicțională.",
+    "oos_ro": "not_automatic = defectul izolat descris nu determină automat OOS; conditional = verdict dependent de criteriul CVSA, context și măsurători. Manualul 2026 complet nu a fost consultat. Nu se prezintă un verdict binar legal inventat. Blocarea plecării din gameplay este recomandare conservatoare, nu verdict legal OOS.",
+    "defer_ro": "Butonul Lasă așa păstrează defectul. Dacă block_departure_recommended=true, recomandarea este să rămână parcat până la remediere; nu echivala ștergerea mesajului cu permisiunea de plecare.",
+    "buttons_ro": "Se alege prețul concret înainte de afișare, din interval, apoi se substituie {cost_usd}. $ rămâne în text. Nu afișa placeholderul literal; service este rezolvare prin personal calificat.",
+    "sources_ro": "Sursele reglementare susțin existența și cerința defectului. Nu susțin automat frecvența, costul, timpul sau amenda fictivă. Textele telefonului sunt originale."
+  },
+  "sources": {
+    "F392": {
+      "title": "FMCSA — Equipment, inspection and use, 392.7–392.9",
+      "url": "https://csa.fmcsa.dot.gov/SafetyPlanner/MyFiles/SubSections.aspx?ch=23&eta=29854&sec=68&sub=166",
+      "supports": "Obligația de verificare înainte de plecare; nu tarife sau probabilități.",
+      "accessed_on": "2026-10-17"
+    },
+    "F393": {
+      "title": "49 CFR Part 393 — Parts and accessories necessary for safe operation",
+      "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-393",
+      "supports": "Cerințele tehnice; fiecare defect indică secțiunea relevantă.",
+      "accessed_on": "2026-10-17"
+    },
+    "F396": {
+      "title": "49 CFR Part 396 — Inspection, repair, and maintenance",
+      "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-396",
+      "supports": "396.3, 396.7, 396.13, 396.17 și 396.25; inspecții, stare nesigură, documentare, calificări.",
+      "accessed_on": "2026-10-17"
+    },
+    "CDL": {
+      "title": "California DMV — Commercial Driver Handbook, vehicle inspection",
+      "url": "https://www.dmv.ca.gov/web/eng_pdf/comlhdbk.pdf",
+      "supports": "Identificarea defectelor și verificările CDL; nu este lista CVSA OOS.",
+      "accessed_on": "2026-10-17"
+    },
+    "CDL_M": {
+      "title": "California DMV — Modernization supplement, Section 11M",
+      "url": "https://www.dmv.ca.gov/portal/file/commercial-driver-license-manual-modernization-supplement-pdf/",
+      "supports": "Testul de pierdere de aer: ansamblu cu două vehicule, frâna apăsată, maximum 4 psi/min după stabilizare; nu prag CVSA OOS.",
+      "accessed_on": "2026-10-17"
+    },
+    "CVSA26": {
+      "title": "CVSA — 2026 Out-of-Service Criteria now in effect",
+      "url": "https://cvsa.org/news/2026-oosc",
+      "supports": "Ediția în vigoare din 1 aprilie 2026; schimbări privind frânele, conexiunile de aer și roțile.",
+      "accessed_on": "2026-10-17"
+    },
+    "CVSA_STORE": {
+      "title": "CVSA — Out-of-Service Criteria",
+      "url": "https://cvsa.org/inspections/out-of-service-criteria",
+      "supports": "Rolul criteriilor OOS; manualul complet este comercial și nu a fost consultat integral.",
+      "accessed_on": "2026-10-17"
+    },
+    "CVSA_P15": {
+      "title": "CVSA Operational Policy 15 — Inspection and Regulatory Guidance, September 24, 2026",
+      "url": "https://cvsa.org/api/media/file/Operational-Policy-15.pdf",
+      "supports": "Clarificări publice: pierderi de aer, presiune anvelope, cui fără pierdere, scurgeri, cuplare. Nu înlocuiește manualul OOSC.",
+      "accessed_on": "2026-10-17"
+    },
+    "ROAD26": {
+      "title": "CVSA — 2026 International Roadcheck results",
+      "url": "https://cvsa.org/news/2026-roadcheck-results",
+      "supports": "Context agregat despre frâne, anvelope și lumini; nu frecvență per pre-trip sau per defect.",
+      "accessed_on": "2026-10-17"
+    },
+    "TX_FLAP": {
+      "title": "Texas DPS — Inspection criteria for items of inspection, Safety Guards/Flaps",
+      "url": "https://www.dps.texas.gov/section/vehicle-inspection/inspection-criteria-items-inspection",
+      "supports": "Exemplu de cerință statală privind apărătorile de noroi; nu regulă federală universală.",
+      "accessed_on": "2026-10-17"
+    },
+    "FL_FINE": {
+      "title": "Florida Statutes 2026 — 316.3025 Penalties",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/316.3025",
+      "supports": "Exemplu de sancțiuni dependente de jurisdicție și tipul constatării; nu tarif național per defect.",
+      "accessed_on": "2026-10-17"
+    },
+    "PRICE_SEAL": {
+      "title": "FleetPride — Phillips 12012100 gladhand seal",
+      "url": "https://www.fleetpride.com/parts/phillips-wide-lip-rubber-gladhand-seal-black/01tUZ000001lsgJYAQ",
+      "supports": "Reper retail observat: $0.54/bucată; intervalul din catalog include adaos de truck stop/pachet.",
+      "accessed_on": "2026-10-17"
+    },
+    "PRICE_TRI": {
+      "title": "Tractor Supply — Three-piece warning triangle kit",
+      "url": "https://www.tractorsupply.com/tsc/product/blazer-7500-collapsible-warning-triangle-pack-of-3",
+      "supports": "Reper retail observat: $39.99/set; stoc și preț variabile.",
+      "accessed_on": "2026-10-17"
+    },
+    "PRICE_EXT": {
+      "title": "Tractor Supply — Fire extinguishers",
+      "url": "https://www.tractorsupply.com/a/fire-extinguishers",
+      "supports": "Repere retail observate aproximativ $43–80 pentru modele cu rating B:C adecvat; suportul se verifică separat.",
+      "accessed_on": "2026-10-17"
+    },
+    "SERVICE": {
+      "title": "Love’s — Commercial truck tires",
+      "url": "https://www.loves.com/loves-truck-care-and-speedco/commercial-truck-tires",
+      "supports": "Servicii de anvelope; operatorul precizează variația prețurilor după locație. Nu confirmă intervalele estimate de autor.",
+      "accessed_on": "2026-10-17"
+    },
+    "F392_BELT": {
+      "title": "FMCSA — Motor Carrier Safety Planner, Seat Belts (392.16)",
+      "url": "https://csa.fmcsa.dot.gov/SafetyPlanner/MyFiles/SubSections.aspx?ch=23&eta=109560&sec=68&sub=167",
+      "supports": "Obligația de folosire a centurii.",
+      "accessed_on": "2026-10-17"
+    }
+  },
+  "findings": [
+    {
+      "id": "PT001",
+      "slug": "washer_empty",
+      "zone": "cab",
+      "frequency": {
+        "label_ro": "des",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 6
+      },
+      "repair": {
+        "mode": "driver_part",
+        "driver_can_fix_on_site": true,
+        "action_ro": "Completează cu lichid de parbriz adecvat temperaturii.",
+        "cost_usd": {
+          "min": 4,
+          "max": 12
+        },
+        "cost_basis": "author_planning_estimate",
+        "includes": "consumabile/piesă; manopera șoferului nefacturată",
+        "time_minutes": {
+          "min": 2,
+          "max": 5
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Loc sigur, șofer instruit, piesă compatibilă și verificare după intervenție."
+      },
+      "inspection": {
+        "violation_status": "possible",
+        "warning_possible": true,
+        "citation_possible": true,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "not_automatic",
+        "condition_ro": "Rezervor gol; pompa funcționează. Posibilă constatare pentru sistem nefuncțional, fără OOS automat; vizibilitatea și vremea contează.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": [
+          "393.78"
+        ]
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 0,
+          "max": 0
+        },
+        "fine_basis": "none_not_a_police_matter (the maintainer 2026-10-31: an empty washer tank is no fine)",
+        "block_departure_recommended": false,
+        "defer_action_meaning": "keep_defect_with_contextual_risk",
+        "oos_simulation_policy": "evaluate_actual_conditions"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "Washer tank is empty. Nothing reaches the windshield.",
+            "Dry spray nozzles. You are out of washer fluid."
+          ],
+          "buttons": {
+            "repair": "Repair (${cost_usd})",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "Rezervorul de parbriz e gol. Nu mai stropește.",
+            "Pompa merge în gol. Lipsește lichidul de parbriz."
+          ],
+          "buttons": {
+            "repair": "Repară (${cost_usd})",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "F393"
+      ]
+    },
+    {
+      "id": "PT002",
+      "slug": "wiper_blade_torn",
+      "zone": "cab",
+      "frequency": {
+        "label_ro": "uneori",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 3
+      },
+      "repair": {
+        "mode": "driver_part",
+        "driver_can_fix_on_site": true,
+        "action_ro": "Înlocuiește lamela compatibilă și testează ștergerea.",
+        "cost_usd": {
+          "min": 15,
+          "max": 40
+        },
+        "cost_basis": "author_planning_estimate",
+        "includes": "consumabile/piesă; manopera șoferului nefacturată",
+        "time_minutes": {
+          "min": 5,
+          "max": 10
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Loc sigur, șofer instruit, piesă compatibilă și verificare după intervenție."
+      },
+      "inspection": {
+        "violation_status": "possible",
+        "warning_possible": true,
+        "citation_possible": true,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "conditional",
+        "condition_ro": "Lamela șoferului este ruptă. Posibil OOS când precipitațiile cer ștergere eficientă și vizibilitatea este compromisă.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": [
+          "393.78"
+        ]
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 50,
+          "max": 300
+        },
+        "fine_basis": "fictional_balancing_only_not_statutory",
+        "block_departure_recommended": false,
+        "defer_action_meaning": "keep_defect_with_contextual_risk",
+        "oos_simulation_policy": "evaluate_actual_conditions"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "Driver-side wiper blade has a torn edge.",
+            "One sweep leaves a broad streak right in front of you."
+          ],
+          "buttons": {
+            "repair": "Repair (${cost_usd})",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "Lamela șoferului are cauciucul rupt.",
+            "Ștergătorul lasă o dungă lată chiar în fața ta."
+          ],
+          "buttons": {
+            "repair": "Repară (${cost_usd})",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "F393"
+      ]
+    },
+    {
+      "id": "PT003",
+      "slug": "mirror_obscured",
+      "zone": "cab",
+      "frequency": {
+        "label_ro": "des",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 6
+      },
+      "repair": {
+        "mode": "driver_free",
+        "driver_can_fix_on_site": true,
+        "action_ro": "Curăță oglinda și verifică vizibilitatea.",
+        "cost_usd": {
+          "min": 0,
+          "max": 0
+        },
+        "cost_basis": "zero_incremental_cost",
+        "includes": "consumabile/piesă; manopera șoferului nefacturată",
+        "time_minutes": {
+          "min": 2,
+          "max": 5
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Loc sigur, șofer instruit, piesă compatibilă și verificare după intervenție."
+      },
+      "inspection": {
+        "violation_status": "possible",
+        "warning_possible": true,
+        "citation_possible": true,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "not_automatic",
+        "condition_ro": "Oglinda necesară este acoperită de murdărie și nu oferă vedere în spate; posibilă încălcare până la curățare, fără OOS automat.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": [
+          "393.80"
+        ]
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 50,
+          "max": 300
+        },
+        "fine_basis": "fictional_balancing_only_not_statutory",
+        "block_departure_recommended": false,
+        "defer_action_meaning": "keep_defect_with_contextual_risk",
+        "oos_simulation_policy": "evaluate_actual_conditions"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "Road grime has covered the driver-side mirror.",
+            "You cannot get a clear rear view through that dirty mirror."
+          ],
+          "buttons": {
+            "repair": "Repair (free)",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "Mizeria acoperă oglinda din stânga.",
+            "Prin oglinda murdară nu mai vezi clar în spate."
+          ],
+          "buttons": {
+            "repair": "Repară (gratis)",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "F393"
+      ]
+    },
+    {
+      "id": "PT004",
+      "slug": "horn_inoperative",
+      "zone": "cab",
+      "frequency": {
+        "label_ro": "rar",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 1
+      },
+      "repair": {
+        "mode": "service",
+        "driver_can_fix_on_site": false,
+        "action_ro": "Diagnostichează alimentarea/comanda și repară claxonul.",
+        "cost_usd": {
+          "min": 100,
+          "max": 350
+        },
+        "cost_basis": "author_planning_estimate",
+        "includes": "manoperă și piese, un singur defect",
+        "time_minutes": {
+          "min": 30,
+          "max": 90
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Personal calificat și verificare după reparație; nu reparație generică făcută de șofer."
+      },
+      "inspection": {
+        "violation_status": "possible",
+        "warning_possible": true,
+        "citation_possible": true,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "not_automatic",
+        "condition_ro": "Niciun claxon nu oferă avertizare fiabilă. Încălcare de echipament; OOS nu se deduce doar din acest defect.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": [
+          "393.81"
+        ]
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 50,
+          "max": 300
+        },
+        "fine_basis": "fictional_balancing_only_not_statutory",
+        "block_departure_recommended": false,
+        "defer_action_meaning": "keep_defect_with_contextual_risk",
+        "oos_simulation_policy": "evaluate_actual_conditions"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "Neither horn gives a usable warning.",
+            "Horn switch does nothing. Both horns stay silent."
+          ],
+          "buttons": {
+            "repair": "Service (${cost_usd})",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "Niciun claxon nu poate da un avertisment.",
+            "Apeși comanda, dar ambele claxoane rămân mute."
+          ],
+          "buttons": {
+            "repair": "Service (${cost_usd})",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "F393"
+      ]
+    },
+    {
+      "id": "PT005",
+      "slug": "seat_belt_buckle_broken",
+      "zone": "cab",
+      "frequency": {
+        "label_ro": "rar",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 1
+      },
+      "repair": {
+        "mode": "service",
+        "driver_can_fix_on_site": false,
+        "action_ro": "Înlocuiește ansamblul omologat al centurii.",
+        "cost_usd": {
+          "min": 150,
+          "max": 450
+        },
+        "cost_basis": "author_planning_estimate",
+        "includes": "manoperă și piese, un singur defect",
+        "time_minutes": {
+          "min": 30,
+          "max": 90
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Personal calificat și verificare după reparație; nu reparație generică făcută de șofer."
+      },
+      "inspection": {
+        "violation_status": "possible",
+        "warning_possible": true,
+        "citation_possible": true,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "conditional",
+        "condition_ro": "Catarama nu reține centura. Echipament defect și imposibilitatea folosirii centurii; încadrarea OOS trebuie verificată în ediția curentă.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": [
+          "393.93",
+          "392.16"
+        ]
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 100,
+          "max": 1000
+        },
+        "fine_basis": "fictional_balancing_only_not_statutory",
+        "block_departure_recommended": true,
+        "defer_action_meaning": "keep_defect_and_remain_parked",
+        "oos_simulation_policy": "conservative_stop_until_fixed"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "Seat belt clicks, then pulls straight out of the buckle.",
+            "The driver belt will not latch securely."
+          ],
+          "buttons": {
+            "repair": "Service (${cost_usd})",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "Centura face clic, apoi iese din cataramă.",
+            "Centura șoferului nu mai rămâne prinsă."
+          ],
+          "buttons": {
+            "repair": "Service (${cost_usd})",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "F393",
+        "F392_BELT"
+      ]
+    },
+    {
+      "id": "PT006",
+      "slug": "amber_marker_out",
+      "zone": "lights",
+      "frequency": {
+        "label_ro": "des",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 6
+      },
+      "repair": {
+        "mode": "driver_part",
+        "driver_can_fix_on_site": true,
+        "action_ro": "Înlocuiește becul sau modulul lateral compatibil.",
+        "cost_usd": {
+          "min": 8,
+          "max": 35
+        },
+        "cost_basis": "author_planning_estimate",
+        "includes": "consumabile/piesă; manopera șoferului nefacturată",
+        "time_minutes": {
+          "min": 5,
+          "max": 15
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Loc sigur, șofer instruit, piesă compatibilă și verificare după intervenție."
+      },
+      "inspection": {
+        "violation_status": "possible",
+        "warning_possible": true,
+        "citation_possible": true,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "not_automatic",
+        "condition_ro": "O singură lampă laterală portocalie obligatorie este stinsă; celelalte lumini funcționează. Constatare posibilă, fără OOS automat.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": [
+          "393.9",
+          "393.11"
+        ]
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 50,
+          "max": 300
+        },
+        "fine_basis": "fictional_balancing_only_not_statutory",
+        "block_departure_recommended": false,
+        "defer_action_meaning": "keep_defect_with_contextual_risk",
+        "oos_simulation_policy": "evaluate_actual_conditions"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "One amber side marker on the trailer is dark.",
+            "The trailer has a dead marker light halfway down the side."
+          ],
+          "buttons": {
+            "repair": "Repair (${cost_usd})",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "O lampă laterală portocalie a remorcii e stinsă.",
+            "La mijlocul semiremorcii ai o lumină laterală arsă."
+          ],
+          "buttons": {
+            "repair": "Repară (${cost_usd})",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "F393"
+      ]
+    },
+    {
+      "id": "PT007",
+      "slug": "one_low_beam_out",
+      "zone": "lights",
+      "frequency": {
+        "label_ro": "uneori",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 3
+      },
+      "repair": {
+        "mode": "driver_part",
+        "driver_can_fix_on_site": true,
+        "action_ro": "Schimbă becul accesibil, pe vehicul cu bec înlocuibil.",
+        "cost_usd": {
+          "min": 15,
+          "max": 65
+        },
+        "cost_basis": "author_planning_estimate",
+        "includes": "consumabile/piesă; manopera șoferului nefacturată",
+        "time_minutes": {
+          "min": 10,
+          "max": 25
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Doar far cu bec accesibil și înlocuibil; ansamblul LED sigilat poate necesita service."
+      },
+      "inspection": {
+        "violation_status": "possible",
+        "warning_possible": true,
+        "citation_possible": true,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "conditional",
+        "condition_ro": "Un far nu funcționează pe faza scurtă. Starea celorlalte faruri și necesitatea folosirii luminilor determină eventuala încadrare OOS.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": [
+          "393.9",
+          "393.11",
+          "393.24"
+        ]
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 50,
+          "max": 300
+        },
+        "fine_basis": "fictional_balancing_only_not_statutory",
+        "block_departure_recommended": false,
+        "defer_action_meaning": "keep_defect_with_contextual_risk",
+        "oos_simulation_policy": "evaluate_actual_conditions"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "Left low beam is out. The right one still works.",
+            "Only one headlight comes on with the low beams."
+          ],
+          "buttons": {
+            "repair": "Repair (${cost_usd})",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "Faza scurtă din stânga e arsă. Dreapta funcționează.",
+            "Pe faza scurtă se aprinde un singur far."
+          ],
+          "buttons": {
+            "repair": "Repară (${cost_usd})",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "F393"
+      ]
+    },
+    {
+      "id": "PT008",
+      "slug": "rear_left_turn_out",
+      "zone": "lights",
+      "frequency": {
+        "label_ro": "uneori",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 3
+      },
+      "repair": {
+        "mode": "driver_part",
+        "driver_can_fix_on_site": true,
+        "action_ro": "Înlocuiește modulul de semnalizare și testează avariile.",
+        "cost_usd": {
+          "min": 15,
+          "max": 55
+        },
+        "cost_basis": "author_planning_estimate",
+        "includes": "consumabile/piesă; manopera șoferului nefacturată",
+        "time_minutes": {
+          "min": 10,
+          "max": 20
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Loc sigur, șofer instruit, piesă compatibilă și verificare după intervenție."
+      },
+      "inspection": {
+        "violation_status": "possible",
+        "warning_possible": true,
+        "citation_possible": true,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "conditional",
+        "condition_ro": "Semnalizarea stângă a ultimului vehicul nu funcționează; risc ridicat OOS, verificare după criteriul exact al poziției și configurației.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": [
+          "393.9",
+          "393.11"
+        ]
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 100,
+          "max": 1000
+        },
+        "fine_basis": "fictional_balancing_only_not_statutory",
+        "block_departure_recommended": true,
+        "defer_action_meaning": "keep_defect_and_remain_parked",
+        "oos_simulation_policy": "conservative_stop_until_fixed"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "Trailer left turn signal will not flash.",
+            "No left turn indication at the back of the trailer."
+          ],
+          "buttons": {
+            "repair": "Repair (${cost_usd})",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "Semnalizarea stângă a semiremorcii nu clipește.",
+            "În spatele remorcii nu apare semnalul de stânga."
+          ],
+          "buttons": {
+            "repair": "Repară (${cost_usd})",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "F393"
+      ]
+    },
+    {
+      "id": "PT009",
+      "slug": "all_trailer_stop_lamps_out",
+      "zone": "lights",
+      "frequency": {
+        "label_ro": "rar",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 1
+      },
+      "repair": {
+        "mode": "service",
+        "driver_can_fix_on_site": false,
+        "action_ro": "Diagnostichează circuitul stopurilor și remediază toate lămpile.",
+        "cost_usd": {
+          "min": 100,
+          "max": 400
+        },
+        "cost_basis": "author_planning_estimate",
+        "includes": "manoperă și piese, un singur defect",
+        "time_minutes": {
+          "min": 30,
+          "max": 90
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Personal calificat și verificare după reparație; nu reparație generică făcută de șofer."
+      },
+      "inspection": {
+        "violation_status": "possible",
+        "warning_possible": true,
+        "citation_possible": true,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "conditional",
+        "condition_ro": "Toate lămpile de frânare ale ultimului vehicul sunt stinse. Caz critic; modelare OOS recomandată, nu simplă penalizare financiară.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": [
+          "393.9",
+          "393.11",
+          "393.28"
+        ]
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 100,
+          "max": 1000
+        },
+        "fine_basis": "fictional_balancing_only_not_statutory",
+        "block_departure_recommended": true,
+        "defer_action_meaning": "keep_defect_and_remain_parked",
+        "oos_simulation_policy": "conservative_stop_until_fixed"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "Every trailer brake light stays dark with the pedal down.",
+            "The rear stop lamps give no warning when you brake."
+          ],
+          "buttons": {
+            "repair": "Service (${cost_usd})",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "Niciun stop al remorcii nu se aprinde la frânare.",
+            "Apeși frâna, dar în spate nu se aprinde nimic."
+          ],
+          "buttons": {
+            "repair": "Service (${cost_usd})",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "F393"
+      ]
+    },
+    {
+      "id": "PT010",
+      "slug": "plate_lamp_out",
+      "zone": "lights",
+      "frequency": {
+        "label_ro": "uneori",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 3
+      },
+      "repair": {
+        "mode": "driver_part",
+        "driver_can_fix_on_site": true,
+        "action_ro": "Înlocuiește becul sau mica lampă de număr.",
+        "cost_usd": {
+          "min": 5,
+          "max": 25
+        },
+        "cost_basis": "author_planning_estimate",
+        "includes": "consumabile/piesă; manopera șoferului nefacturată",
+        "time_minutes": {
+          "min": 5,
+          "max": 15
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Loc sigur, șofer instruit, piesă compatibilă și verificare după intervenție."
+      },
+      "inspection": {
+        "violation_status": "possible",
+        "warning_possible": true,
+        "citation_possible": true,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "not_automatic",
+        "condition_ro": "Numărul are lampa de iluminare defectă; posibilă constatare, fără OOS automat pentru acest defect izolat.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": [
+          "393.9",
+          "393.11"
+        ]
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 50,
+          "max": 300
+        },
+        "fine_basis": "fictional_balancing_only_not_statutory",
+        "block_departure_recommended": false,
+        "defer_action_meaning": "keep_defect_with_contextual_risk",
+        "oos_simulation_policy": "evaluate_actual_conditions"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "License plate lamp is burned out.",
+            "All rear lights work except the one over the plate."
+          ],
+          "buttons": {
+            "repair": "Repair (${cost_usd})",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "Lampa numărului de înmatriculare e arsă.",
+            "În spate merge tot, mai puțin lumina numărului."
+          ],
+          "buttons": {
+            "repair": "Repară (${cost_usd})",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "F393"
+      ]
+    },
+    {
+      "id": "PT011",
+      "slug": "brake_hose_audible_leak",
+      "zone": "brakes_air",
+      "frequency": {
+        "label_ro": "uneori",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 3
+      },
+      "repair": {
+        "mode": "service",
+        "driver_can_fix_on_site": false,
+        "action_ro": "Înlocuiește furtunul și verifică etanșeitatea și funcționarea frânelor.",
+        "cost_usd": {
+          "min": 100,
+          "max": 350
+        },
+        "cost_basis": "author_planning_estimate",
+        "includes": "manoperă și piese, un singur defect",
+        "time_minutes": {
+          "min": 30,
+          "max": 75
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Personal calificat și verificare după reparație; nu reparație generică făcută de șofer."
+      },
+      "inspection": {
+        "violation_status": "possible",
+        "warning_possible": true,
+        "citation_possible": true,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "conditional",
+        "condition_ro": "Pierdere audibilă pe furtunul de frână. OOS depinde de testul CVSA și de frânele afectate, nu doar de existența șuieratului.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": [
+          "393.45",
+          "396.3"
+        ]
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 50,
+          "max": 300
+        },
+        "fine_basis": "fictional_balancing_only_not_statutory",
+        "block_departure_recommended": false,
+        "defer_action_meaning": "keep_defect_with_contextual_risk",
+        "oos_simulation_policy": "evaluate_actual_conditions"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "An air-brake hose hisses when you hold the pedal.",
+            "Steady air leak from a brake hose under pressure."
+          ],
+          "buttons": {
+            "repair": "Service (${cost_usd})",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "Un furtun de frână șuieră când ții pedala apăsată.",
+            "Sub presiune, un furtun de frână pierde aer continuu."
+          ],
+          "buttons": {
+            "repair": "Service (${cost_usd})",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "F393",
+        "F396",
+        "CVSA_P15"
+      ]
+    },
+    {
+      "id": "PT012",
+      "slug": "applied_air_test_failed",
+      "zone": "brakes_air",
+      "frequency": {
+        "label_ro": "rar",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 1
+      },
+      "repair": {
+        "mode": "service",
+        "driver_can_fix_on_site": false,
+        "action_ro": "Localizează pierderea, repară circuitul și repetă testele.",
+        "cost_usd": {
+          "min": 150,
+          "max": 700
+        },
+        "cost_basis": "author_planning_estimate",
+        "includes": "manoperă și piese, un singur defect",
+        "time_minutes": {
+          "min": 45,
+          "max": 150
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Personal calificat și verificare după reparație; nu reparație generică făcută de șofer."
+      },
+      "inspection": {
+        "violation_status": "possible",
+        "warning_possible": true,
+        "citation_possible": true,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "conditional",
+        "condition_ro": "Ansamblu cu două vehicule cu frâne pneumatice: peste 4 psi/min la testul CDL cu frâna apăsată, după stabilizare. Pragul CDL nu este testul CVSA OOS.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": [
+          "393.45",
+          "393.51",
+          "396.3"
+        ]
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 100,
+          "max": 1000
+        },
+        "fine_basis": "fictional_balancing_only_not_statutory",
+        "block_departure_recommended": true,
+        "defer_action_meaning": "keep_defect_and_remain_parked",
+        "oos_simulation_policy": "conservative_stop_until_fixed"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "Applied air test loses more than 4 psi in a minute.",
+            "Air pressure drops too fast with the service brake held."
+          ],
+          "buttons": {
+            "repair": "Service (${cost_usd})",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "La testul cu frâna apăsată pierzi peste 4 psi pe minut.",
+            "Cu pedala ținută apăsată, presiunea scade prea repede."
+          ],
+          "buttons": {
+            "repair": "Service (${cost_usd})",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "F393",
+        "F396",
+        "CDL_M"
+      ]
+    },
+    {
+      "id": "PT013",
+      "slug": "low_air_warning_failed",
+      "zone": "brakes_air",
+      "frequency": {
+        "label_ro": "rar",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 1
+      },
+      "repair": {
+        "mode": "service",
+        "driver_can_fix_on_site": false,
+        "action_ro": "Repară senzorul/circuitul și verifică avertizarea.",
+        "cost_usd": {
+          "min": 120,
+          "max": 450
+        },
+        "cost_basis": "author_planning_estimate",
+        "includes": "manoperă și piese, un singur defect",
+        "time_minutes": {
+          "min": 30,
+          "max": 90
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Personal calificat și verificare după reparație; nu reparație generică făcută de șofer."
+      },
+      "inspection": {
+        "violation_status": "possible",
+        "warning_possible": true,
+        "citation_possible": true,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "conditional",
+        "condition_ro": "Avertizarea de presiune scăzută nu se activează la testul prescris vehiculului. Caz critic; confirmă pragul și criteriul OOS aplicabil.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": [
+          "393.51",
+          "396.3"
+        ]
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 100,
+          "max": 1000
+        },
+        "fine_basis": "fictional_balancing_only_not_statutory",
+        "block_departure_recommended": true,
+        "defer_action_meaning": "keep_defect_and_remain_parked",
+        "oos_simulation_policy": "conservative_stop_until_fixed"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "Low-air warning never comes on during the check.",
+            "Pressure falls, but the low-air warning stays off."
+          ],
+          "buttons": {
+            "repair": "Service (${cost_usd})",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "Avertizarea de aer scăzut nu apare la test.",
+            "Presiunea cade, dar avertizarea nu se activează."
+          ],
+          "buttons": {
+            "repair": "Service (${cost_usd})",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "F393",
+        "F396"
+      ]
+    },
+    {
+      "id": "PT014",
+      "slug": "parking_brake_will_not_hold",
+      "zone": "brakes_air",
+      "frequency": {
+        "label_ro": "rar",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 1
+      },
+      "repair": {
+        "mode": "service",
+        "driver_can_fix_on_site": false,
+        "action_ro": "Repară frâna de parcare prin personal calificat.",
+        "cost_usd": {
+          "min": 250,
+          "max": 1000
+        },
+        "cost_basis": "author_planning_estimate",
+        "includes": "manoperă și piese, un singur defect",
+        "time_minutes": {
+          "min": 60,
+          "max": 180
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Personal calificat și verificare după reparație; nu reparație generică făcută de șofer."
+      },
+      "inspection": {
+        "violation_status": "possible",
+        "warning_possible": true,
+        "citation_possible": true,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "conditional",
+        "condition_ro": "Frâna de parcare nu menține ansamblul la verificare. Nu se pleacă; criteriul exact parking/emergency se verifică în OOSC 2026.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": [
+          "393.41",
+          "396.25"
+        ]
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 100,
+          "max": 1000
+        },
+        "fine_basis": "fictional_balancing_only_not_statutory",
+        "block_departure_recommended": true,
+        "defer_action_meaning": "keep_defect_and_remain_parked",
+        "oos_simulation_policy": "conservative_stop_until_fixed"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "The rig creeps during the parking-brake check.",
+            "Parking brake is set, but it will not hold the truck."
+          ],
+          "buttons": {
+            "repair": "Service (${cost_usd})",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "Ansamblul se mișcă la verificarea frânei de parcare.",
+            "Frâna de parcare e trasă, dar camionul nu stă."
+          ],
+          "buttons": {
+            "repair": "Service (${cost_usd})",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "F393",
+        "F396"
+      ]
+    },
+    {
+      "id": "PT015",
+      "slug": "trailer_abs_warning_on",
+      "zone": "brakes_air",
+      "frequency": {
+        "label_ro": "uneori",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 3
+      },
+      "repair": {
+        "mode": "service",
+        "driver_can_fix_on_site": false,
+        "action_ro": "Diagnostichează ABS; repară senzorul sau cablajul confirmat defect.",
+        "cost_usd": {
+          "min": 150,
+          "max": 600
+        },
+        "cost_basis": "author_planning_estimate",
+        "includes": "manoperă și piese, un singur defect",
+        "time_minutes": {
+          "min": 45,
+          "max": 120
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Personal calificat și verificare după reparație; nu reparație generică făcută de șofer."
+      },
+      "inspection": {
+        "violation_status": "possible",
+        "warning_possible": true,
+        "citation_possible": true,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "not_automatic",
+        "condition_ro": "Martorul ABS al remorcii rămâne aprins după autotest pe vehicul căruia i se cere ABS. ABS defect singur nu implică automat OOS; frânele de bază se verifică separat.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": [
+          "393.55"
+        ]
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 50,
+          "max": 300
+        },
+        "fine_basis": "fictional_balancing_only_not_statutory",
+        "block_departure_recommended": false,
+        "defer_action_meaning": "keep_defect_with_contextual_risk",
+        "oos_simulation_policy": "evaluate_actual_conditions"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "Trailer ABS light stays on after the self-check.",
+            "The amber ABS warning on the trailer will not clear."
+          ],
+          "buttons": {
+            "repair": "Service (${cost_usd})",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "Martorul ABS al remorcii rămâne aprins după autotest.",
+            "Avertizarea portocalie ABS de pe remorcă nu se stinge."
+          ],
+          "buttons": {
+            "repair": "Service (${cost_usd})",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "F393"
+      ]
+    },
+    {
+      "id": "PT016",
+      "slug": "tire_mildly_low",
+      "zone": "wheels_tires",
+      "frequency": {
+        "label_ro": "des",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 6
+      },
+      "repair": {
+        "mode": "driver_free",
+        "driver_can_fix_on_site": true,
+        "action_ro": "Adu anvelopa rece la presiunea prescrisă pentru sarcină și reverifică.",
+        "cost_usd": {
+          "min": 0,
+          "max": 0
+        },
+        "cost_basis": "zero_incremental_cost",
+        "includes": "consumabile/piesă; manopera șoferului nefacturată",
+        "time_minutes": {
+          "min": 5,
+          "max": 15
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Aer și manometru deja disponibile. Fără anvelopă rulată dezumflată, pierderi sau avarii; altfel service. Nu folosi maximul de pe flanc drept țintă universală."
+      },
+      "inspection": {
+        "violation_status": "none_for_scenario",
+        "warning_possible": false,
+        "citation_possible": false,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "not_automatic",
+        "condition_ro": "Presiune ușor sub ținta flotei, dar suficientă pentru sarcină; fără pierderi sau deteriorare. Nu se aplică automat amendă pentru abaterea de la ținta flotei.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": [
+          "393.75"
+        ]
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 0,
+          "max": 0
+        },
+        "fine_basis": "fictional_balancing_only_not_statutory",
+        "block_departure_recommended": false,
+        "defer_action_meaning": "keep_defect_with_contextual_risk",
+        "oos_simulation_policy": "evaluate_actual_conditions"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "One trailer tire is a little below the fleet pressure target.",
+            "Gauge shows a modest pressure drop on a trailer tire."
+          ],
+          "buttons": {
+            "repair": "Repair (free)",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "O anvelopă a remorcii e puțin sub presiunea țintă a flotei.",
+            "Manometrul arată o scădere mică la o roată a remorcii."
+          ],
+          "buttons": {
+            "repair": "Repară (gratis)",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "F393",
+        "CVSA_P15"
+      ]
+    },
+    {
+      "id": "PT017",
+      "slug": "steer_tire_audible_leak",
+      "zone": "wheels_tires",
+      "frequency": {
+        "label_ro": "uneori",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 3
+      },
+      "repair": {
+        "mode": "service",
+        "driver_can_fix_on_site": false,
+        "action_ro": "Demontare și inspecție internă; reparare dacă admisă sau înlocuire.",
+        "cost_usd": {
+          "min": 100,
+          "max": 850
+        },
+        "cost_basis": "author_planning_estimate",
+        "includes": "manoperă și piese, un singur defect",
+        "time_minutes": {
+          "min": 45,
+          "max": 90
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Personal calificat și verificare după reparație; nu reparație generică făcută de șofer."
+      },
+      "inspection": {
+        "violation_status": "possible",
+        "warning_possible": true,
+        "citation_possible": true,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "conditional",
+        "condition_ro": "Pierdere audibilă la anvelopa de direcție. Interzisă exploatarea conform 393.75; caz critic de verificat după criteriile de anvelopă de direcție.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": [
+          "393.75(a)"
+        ]
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 100,
+          "max": 1000
+        },
+        "fine_basis": "fictional_balancing_only_not_statutory",
+        "block_departure_recommended": true,
+        "defer_action_meaning": "keep_defect_and_remain_parked",
+        "oos_simulation_policy": "conservative_stop_until_fixed"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "Air is hissing from the left steer tire.",
+            "The front tire loses air while you are checking it."
+          ],
+          "buttons": {
+            "repair": "Service (${cost_usd})",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "Anvelopa de direcție din stânga pierde aer cu zgomot.",
+            "Roata din față se dezumflă în timp ce o verifici."
+          ],
+          "buttons": {
+            "repair": "Service (${cost_usd})",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "F393"
+      ]
+    },
+    {
+      "id": "PT018",
+      "slug": "steer_tread_below_minimum",
+      "zone": "wheels_tires",
+      "frequency": {
+        "label_ro": "uneori",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 3
+      },
+      "repair": {
+        "mode": "service",
+        "driver_can_fix_on_site": false,
+        "action_ro": "Înlocuiește anvelopa de direcție și verifică uzura neuniformă.",
+        "cost_usd": {
+          "min": 400,
+          "max": 850
+        },
+        "cost_basis": "author_planning_estimate",
+        "includes": "manoperă și piese, un singur defect",
+        "time_minutes": {
+          "min": 45,
+          "max": 90
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Personal calificat și verificare după reparație; nu reparație generică făcută de șofer."
+      },
+      "inspection": {
+        "violation_status": "possible",
+        "warning_possible": true,
+        "citation_possible": true,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "conditional",
+        "condition_ro": "Anvelopă de direcție sub minimul federal de 4/32 inch într-un canal principal. Încălcare; OOS depinde de măsurătorile și criteriul CVSA, nu se echivalează automat cu pragul legal.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": [
+          "393.75(b)"
+        ]
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 50,
+          "max": 300
+        },
+        "fine_basis": "fictional_balancing_only_not_statutory",
+        "block_departure_recommended": false,
+        "defer_action_meaning": "keep_defect_with_contextual_risk",
+        "oos_simulation_policy": "evaluate_actual_conditions"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "Steer tire tread measures under 4/32 inch.",
+            "The front tread is worn below the federal minimum."
+          ],
+          "buttons": {
+            "repair": "Service (${cost_usd})",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "Profilul anvelopei de direcție e sub 4/32 inch.",
+            "Anvelopa din față e uzată sub limita federală."
+          ],
+          "buttons": {
+            "repair": "Service (${cost_usd})",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "F393"
+      ]
+    },
+    {
+      "id": "PT019",
+      "slug": "loose_wheel_fasteners",
+      "zone": "wheels_tires",
+      "frequency": {
+        "label_ro": "rar",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 1
+      },
+      "repair": {
+        "mode": "service",
+        "driver_can_fix_on_site": false,
+        "action_ro": "Inspectează prezoane, piulițe și jantă; înlocuiește componentele deteriorate și strânge la cuplul prescris.",
+        "cost_usd": {
+          "min": 100,
+          "max": 600
+        },
+        "cost_basis": "author_planning_estimate",
+        "includes": "manoperă și piese, un singur defect",
+        "time_minutes": {
+          "min": 30,
+          "max": 120
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Nu este suficientă o strângere la întâmplare; trebuie verificată deteriorarea găurilor și prezoanelor."
+      },
+      "inspection": {
+        "violation_status": "possible",
+        "warning_possible": true,
+        "citation_possible": true,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "conditional",
+        "condition_ro": "Piulițe slăbite și urme de mișcare la roată. OOS depinde de numărul/proporția elementelor afectate și configurație; se tratează conservator ca nesigur.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": [
+          "393.205"
+        ]
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 100,
+          "max": 1000
+        },
+        "fine_basis": "fictional_balancing_only_not_statutory",
+        "block_departure_recommended": true,
+        "defer_action_meaning": "keep_defect_and_remain_parked",
+        "oos_simulation_policy": "conservative_stop_until_fixed"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "Rust trails and loose nuts show movement at a trailer wheel.",
+            "Several wheel nuts have backed off."
+          ],
+          "buttons": {
+            "repair": "Service (${cost_usd})",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "La o roată a remorcii vezi piulițe slăbite și dâre de rugină.",
+            "Mai multe piulițe de roată s-au desfăcut."
+          ],
+          "buttons": {
+            "repair": "Service (${cost_usd})",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "F393"
+      ]
+    },
+    {
+      "id": "PT020",
+      "slug": "hub_oil_active_leak",
+      "zone": "wheels_tires",
+      "frequency": {
+        "label_ro": "uneori",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 3
+      },
+      "repair": {
+        "mode": "service",
+        "driver_can_fix_on_site": false,
+        "action_ro": "Remediază etanșarea și verifică nivelul, rulmentul și frâna.",
+        "cost_usd": {
+          "min": 200,
+          "max": 650
+        },
+        "cost_basis": "author_planning_estimate",
+        "includes": "manoperă și piese, un singur defect",
+        "time_minutes": {
+          "min": 60,
+          "max": 150
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Personal calificat și verificare după reparație; nu reparație generică făcută de șofer."
+      },
+      "inspection": {
+        "violation_status": "possible",
+        "warning_possible": true,
+        "citation_possible": true,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "conditional",
+        "condition_ro": "Scurgere activă din butuc; simpla pată veche nu definește acest eveniment. OOS depinde de lubrifiere, avarii și eventuală contaminare a frânei.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": [
+          "393.205",
+          "396.3"
+        ]
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 50,
+          "max": 300
+        },
+        "fine_basis": "fictional_balancing_only_not_statutory",
+        "block_departure_recommended": false,
+        "defer_action_meaning": "keep_defect_with_contextual_risk",
+        "oos_simulation_policy": "evaluate_actual_conditions"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "Fresh hub oil is running down the inside of the wheel.",
+            "The wheel seal has left a new wet trail."
+          ],
+          "buttons": {
+            "repair": "Service (${cost_usd})",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "Ulei proaspăt din butuc curge pe interiorul roții.",
+            "Simeringul roții a lăsat o dâră umedă nouă."
+          ],
+          "buttons": {
+            "repair": "Service (${cost_usd})",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "F393",
+        "F396",
+        "CVSA_P15"
+      ]
+    },
+    {
+      "id": "PT021",
+      "slug": "service_gladhand_disconnected",
+      "zone": "coupling",
+      "frequency": {
+        "label_ro": "uneori",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 3
+      },
+      "repair": {
+        "mode": "driver_free",
+        "driver_can_fix_on_site": true,
+        "action_ro": "Conectează corect cupla de serviciu, apoi verifică etanșeitatea și acționarea frânelor.",
+        "cost_usd": {
+          "min": 0,
+          "max": 0
+        },
+        "cost_basis": "zero_incremental_cost",
+        "includes": "consumabile/piesă; manopera șoferului nefacturată",
+        "time_minutes": {
+          "min": 3,
+          "max": 8
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Loc sigur, șofer instruit, piesă compatibilă și verificare după intervenție."
+      },
+      "inspection": {
+        "violation_status": "possible",
+        "warning_possible": true,
+        "citation_possible": true,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "conditional",
+        "condition_ro": "Linia de serviciu nu este conectată, frânele de serviciu ale remorcii nu răspund. Caz critic; în 2026 se verifică secțiunea 20% și conexiunile de aer.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": [
+          "393.45",
+          "393.48"
+        ]
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 100,
+          "max": 1000
+        },
+        "fine_basis": "fictional_balancing_only_not_statutory",
+        "block_departure_recommended": true,
+        "defer_action_meaning": "keep_defect_and_remain_parked",
+        "oos_simulation_policy": "conservative_stop_until_fixed"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "Blue service air line is not connected to the trailer.",
+            "The service gladhand is hanging loose."
+          ],
+          "buttons": {
+            "repair": "Repair (free)",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "Furtunul albastru de serviciu nu e conectat la remorcă.",
+            "Cupla de aer a frânei de serviciu atârnă liberă."
+          ],
+          "buttons": {
+            "repair": "Repară (gratis)",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "F393"
+      ]
+    },
+    {
+      "id": "PT022",
+      "slug": "gladhand_seal_cracked",
+      "zone": "coupling",
+      "frequency": {
+        "label_ro": "uneori",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 3
+      },
+      "repair": {
+        "mode": "driver_part",
+        "driver_can_fix_on_site": true,
+        "action_ro": "Înlocuiește garnitura compatibilă și repetă verificarea de aer.",
+        "cost_usd": {
+          "min": 1,
+          "max": 8
+        },
+        "cost_basis": "author_estimate_with_retail_anchor",
+        "includes": "consumabile/piesă; manopera șoferului nefacturată",
+        "time_minutes": {
+          "min": 5,
+          "max": 10
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Loc sigur, șofer instruit, piesă compatibilă și verificare după intervenție."
+      },
+      "inspection": {
+        "violation_status": "possible",
+        "warning_possible": true,
+        "citation_possible": true,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "conditional",
+        "condition_ro": "Garnitură crăpată cu pierdere de aer. OOS depinde de efectul asupra frânelor și testul aplicabil; garnitura singură nu fixează verdictul.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": [
+          "393.45"
+        ]
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 50,
+          "max": 300
+        },
+        "fine_basis": "fictional_balancing_only_not_statutory",
+        "block_departure_recommended": false,
+        "defer_action_meaning": "keep_defect_with_contextual_risk",
+        "oos_simulation_policy": "evaluate_actual_conditions"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "Service gladhand seal is cracked and leaking.",
+            "Air escapes around the rubber seal at the trailer connection."
+          ],
+          "buttons": {
+            "repair": "Repair (${cost_usd})",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "Garnitura cuplei de serviciu e crăpată și pierde aer.",
+            "Aerul scapă pe lângă garnitura conexiunii la remorcă."
+          ],
+          "buttons": {
+            "repair": "Repară (${cost_usd})",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "F393",
+        "PRICE_SEAL",
+        "CVSA_P15"
+      ]
+    },
+    {
+      "id": "PT023",
+      "slug": "electrical_plug_unseated",
+      "zone": "coupling",
+      "frequency": {
+        "label_ro": "uneori",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 3
+      },
+      "repair": {
+        "mode": "driver_free",
+        "driver_can_fix_on_site": true,
+        "action_ro": "Introdu și asigură mufa, apoi testează toate luminile și autotestul ABS.",
+        "cost_usd": {
+          "min": 0,
+          "max": 0
+        },
+        "cost_basis": "zero_incremental_cost",
+        "includes": "consumabile/piesă; manopera șoferului nefacturată",
+        "time_minutes": {
+          "min": 2,
+          "max": 5
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Loc sigur, șofer instruit, piesă compatibilă și verificare după intervenție."
+      },
+      "inspection": {
+        "violation_status": "possible",
+        "warning_possible": true,
+        "citation_possible": true,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "conditional",
+        "condition_ro": "Mufa electrică nu este introdusă complet; dispar luminile remorcii. OOS se stabilește după luminile afectate, poziție și condițiile de operare.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": [
+          "393.9",
+          "393.28",
+          "393.55"
+        ]
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 100,
+          "max": 1000
+        },
+        "fine_basis": "fictional_balancing_only_not_statutory",
+        "block_departure_recommended": true,
+        "defer_action_meaning": "keep_defect_and_remain_parked",
+        "oos_simulation_policy": "conservative_stop_until_fixed"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "Trailer electrical plug is halfway out of its socket.",
+            "The seven-way connector is loose. Trailer lights are dead."
+          ],
+          "buttons": {
+            "repair": "Repair (free)",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "Mufa electrică a remorcii e ieșită pe jumătate.",
+            "Conectorul cu șapte pini e slăbit. Luminile remorcii nu merg."
+          ],
+          "buttons": {
+            "repair": "Repară (gratis)",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "F393"
+      ]
+    },
+    {
+      "id": "PT024",
+      "slug": "fifth_wheel_not_locked",
+      "zone": "coupling",
+      "frequency": {
+        "label_ro": "rar",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 1
+      },
+      "repair": {
+        "mode": "driver_free",
+        "driver_can_fix_on_site": true,
+        "action_ro": "Refă cuplarea complet și verifică vizual închiderea plus testul de tracțiune.",
+        "cost_usd": {
+          "min": 0,
+          "max": 0
+        },
+        "cost_basis": "zero_incremental_cost",
+        "includes": "consumabile/piesă; manopera șoferului nefacturată",
+        "time_minutes": {
+          "min": 10,
+          "max": 20
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Șofer instruit, teren sigur, remorcă sprijinită corect. Gratuit numai dacă recuplarea rezolvă; mecanismul defect cere service."
+      },
+      "inspection": {
+        "violation_status": "possible",
+        "warning_possible": true,
+        "citation_possible": true,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "conditional",
+        "condition_ro": "Cuplare incorectă, fălcile nu închid pivotul; fără defect mecanic presupus. Risc imediat de separare; OOS recomandat pentru scenariul jocului.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": [
+          "393.70(b)"
+        ]
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 100,
+          "max": 1000
+        },
+        "fine_basis": "fictional_balancing_only_not_statutory",
+        "block_departure_recommended": true,
+        "defer_action_meaning": "keep_defect_and_remain_parked",
+        "oos_simulation_policy": "conservative_stop_until_fixed"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "Fifth-wheel jaws are not closed around the kingpin.",
+            "Coupling check shows the kingpin never locked in."
+          ],
+          "buttons": {
+            "repair": "Repair (free)",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "Fălcile șeii nu sunt închise în jurul pivotului.",
+            "La verificare vezi că pivotul nu s-a blocat în șa."
+          ],
+          "buttons": {
+            "repair": "Repară (gratis)",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "F393"
+      ]
+    },
+    {
+      "id": "PT025",
+      "slug": "fifth_wheel_dry",
+      "zone": "coupling",
+      "frequency": {
+        "label_ro": "uneori",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 3
+      },
+      "repair": {
+        "mode": "driver_part",
+        "driver_can_fix_on_site": true,
+        "action_ro": "Aplică lubrifiantul prescris pe șaua care necesită ungere.",
+        "cost_usd": {
+          "min": 8,
+          "max": 25
+        },
+        "cost_basis": "author_planning_estimate",
+        "includes": "consumabile/piesă; manopera șoferului nefacturată",
+        "time_minutes": {
+          "min": 10,
+          "max": 20
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Nu pentru șei cu liner fără ungere. Se respectă procedura producătorului; timpul nu include eventuale manevre suplimentare."
+      },
+      "inspection": {
+        "violation_status": "none_for_scenario",
+        "warning_possible": false,
+        "citation_possible": false,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "not_automatic",
+        "condition_ro": "Șa convențională care cere ungere, uscată, dar fără blocare a articulației sau avarie. Lipsa unsorii singură nu înseamnă OOS sau amendă automată.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": [
+          "393.70",
+          "396.3"
+        ]
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 0,
+          "max": 0
+        },
+        "fine_basis": "fictional_balancing_only_not_statutory",
+        "block_departure_recommended": false,
+        "defer_action_meaning": "keep_defect_with_contextual_risk",
+        "oos_simulation_policy": "evaluate_actual_conditions"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "The conventional fifth-wheel plate is dry.",
+            "Bare dry contact patches show on the fifth wheel."
+          ],
+          "buttons": {
+            "repair": "Repair (${cost_usd})",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "Placa șeii convenționale e uscată.",
+            "Pe șa se văd zone de contact fără unsoare."
+          ],
+          "buttons": {
+            "repair": "Repară (${cost_usd})",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "F393",
+        "F396"
+      ]
+    },
+    {
+      "id": "PT026",
+      "slug": "mudflap_missing",
+      "zone": "trailer",
+      "frequency": {
+        "label_ro": "uneori",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 3
+      },
+      "repair": {
+        "mode": "driver_part",
+        "driver_can_fix_on_site": true,
+        "action_ro": "Montează apărătoare compatibilă pe suportul intact.",
+        "cost_usd": {
+          "min": 25,
+          "max": 65
+        },
+        "cost_basis": "author_planning_estimate",
+        "includes": "consumabile/piesă; manopera șoferului nefacturată",
+        "time_minutes": {
+          "min": 15,
+          "max": 30
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Loc sigur, șofer instruit, piesă compatibilă și verificare după intervenție."
+      },
+      "inspection": {
+        "violation_status": "possible",
+        "warning_possible": true,
+        "citation_possible": true,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "not_automatic",
+        "condition_ro": "Lipsește apărătoarea din spatele ultimei axe. Cerință statală, de exemplu Texas, cu excepții; nu este OOS federal automat.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": []
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 50,
+          "max": 300
+        },
+        "fine_basis": "fictional_balancing_only_not_statutory",
+        "block_departure_recommended": false,
+        "defer_action_meaning": "keep_defect_with_contextual_risk",
+        "oos_simulation_policy": "evaluate_actual_conditions"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "Rear trailer mudflap is missing. The bracket is still intact.",
+            "One rear wheel set has no mudflap behind it."
+          ],
+          "buttons": {
+            "repair": "Repair (${cost_usd})",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "Lipsește o apărătoare de noroi din spate. Suportul e întreg.",
+            "În spatele unui grup de roți nu mai ai apărătoare."
+          ],
+          "buttons": {
+            "repair": "Repară (${cost_usd})",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "TX_FLAP"
+      ]
+    },
+    {
+      "id": "PT027",
+      "slug": "reflective_tape_obscured",
+      "zone": "trailer",
+      "frequency": {
+        "label_ro": "des",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 6
+      },
+      "repair": {
+        "mode": "driver_free",
+        "driver_can_fix_on_site": true,
+        "action_ro": "Curăță banda reflectorizantă fără deteriorarea suprafeței.",
+        "cost_usd": {
+          "min": 0,
+          "max": 0
+        },
+        "cost_basis": "zero_incremental_cost",
+        "includes": "consumabile/piesă; manopera șoferului nefacturată",
+        "time_minutes": {
+          "min": 5,
+          "max": 10
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Loc sigur, șofer instruit, piesă compatibilă și verificare după intervenție."
+      },
+      "inspection": {
+        "violation_status": "possible",
+        "warning_possible": true,
+        "citation_possible": true,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "not_automatic",
+        "condition_ro": "Banda obligatorie este acoperită de noroi pe semiremorcă supusă cerinței de vizibilitate. Posibilă încălcare; fără OOS automat izolat.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": [
+          "393.11",
+          "393.13"
+        ]
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 50,
+          "max": 300
+        },
+        "fine_basis": "fictional_balancing_only_not_statutory",
+        "block_departure_recommended": false,
+        "defer_action_meaning": "keep_defect_with_contextual_risk",
+        "oos_simulation_policy": "evaluate_actual_conditions"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "Mud has covered the trailer reflective tape.",
+            "The red-and-white side tape is buried under road dirt."
+          ],
+          "buttons": {
+            "repair": "Repair (free)",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "Noroiul acoperă banda reflectorizantă a remorcii.",
+            "Banda roșu-albă de pe lateral nu se mai vede de mizerie."
+          ],
+          "buttons": {
+            "repair": "Repară (gratis)",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "F393"
+      ]
+    },
+    {
+      "id": "PT028",
+      "slug": "door_latch_unsecured",
+      "zone": "trailer",
+      "frequency": {
+        "label_ro": "uneori",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 3
+      },
+      "repair": {
+        "mode": "driver_free",
+        "driver_can_fix_on_site": true,
+        "action_ro": "Închide și asigură ușa după verificarea încărcăturii.",
+        "cost_usd": {
+          "min": 0,
+          "max": 0
+        },
+        "cost_basis": "zero_incremental_cost",
+        "includes": "consumabile/piesă; manopera șoferului nefacturată",
+        "time_minutes": {
+          "min": 2,
+          "max": 5
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Numai dacă accesul este permis și nu există presiune de la marfă deplasată; respectă sigiliul. Marfa deplasată cere personal de încărcare."
+      },
+      "inspection": {
+        "violation_status": "possible",
+        "warning_possible": true,
+        "citation_possible": true,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "conditional",
+        "condition_ro": "Ușă neasigurată cu marfă care poate cădea. Poate determina OOS după constatarea asigurării încărcăturii; ușa nu înlocuiește sistemul de ancorare.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": [
+          "393.100",
+          "393.102"
+        ]
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 100,
+          "max": 1000
+        },
+        "fine_basis": "fictional_balancing_only_not_statutory",
+        "block_departure_recommended": true,
+        "defer_action_meaning": "keep_defect_and_remain_parked",
+        "oos_simulation_policy": "conservative_stop_until_fixed"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "Rear door latch is hanging open with cargo behind it.",
+            "One trailer door has not been latched for the road."
+          ],
+          "buttons": {
+            "repair": "Repair (free)",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "Zăvorul ușii din spate e deschis, cu marfa înăuntru.",
+            "Una dintre ușile remorcii nu e asigurată pentru drum."
+          ],
+          "buttons": {
+            "repair": "Repară (gratis)",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "F393"
+      ]
+    },
+    {
+      "id": "PT029",
+      "slug": "landing_gear_crank_unsecured",
+      "zone": "trailer",
+      "frequency": {
+        "label_ro": "uneori",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 3
+      },
+      "repair": {
+        "mode": "driver_free",
+        "driver_can_fix_on_site": true,
+        "action_ro": "Așază manivela în suportul de transport și asigur-o.",
+        "cost_usd": {
+          "min": 0,
+          "max": 0
+        },
+        "cost_basis": "zero_incremental_cost",
+        "includes": "consumabile/piesă; manopera șoferului nefacturată",
+        "time_minutes": {
+          "min": 2,
+          "max": 5
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Loc sigur, șofer instruit, piesă compatibilă și verificare după intervenție."
+      },
+      "inspection": {
+        "violation_status": "possible",
+        "warning_possible": true,
+        "citation_possible": true,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "conditional",
+        "condition_ro": "Manivela neasigurată poate lovi sau se poate desprinde. Posibila constatare se leagă de pericolul demonstrat; simpla ieșire din clemă nu impune automat amendă ori OOS.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": [
+          "396.3",
+          "396.7"
+        ]
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 50,
+          "max": 300
+        },
+        "fine_basis": "fictional_balancing_only_not_statutory",
+        "block_departure_recommended": false,
+        "defer_action_meaning": "keep_defect_with_contextual_risk",
+        "oos_simulation_policy": "evaluate_actual_conditions"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "Landing-gear crank is swinging outside its travel clip.",
+            "The landing-gear handle was left unsecured."
+          ],
+          "buttons": {
+            "repair": "Repair (free)",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "Manivela picioarelor de sprijin atârnă în afara clemei.",
+            "Mânerul picioarelor remorcii a rămas neasigurat."
+          ],
+          "buttons": {
+            "repair": "Repară (gratis)",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "F396"
+      ]
+    },
+    {
+      "id": "PT030",
+      "slug": "tandem_pins_not_engaged",
+      "zone": "trailer",
+      "frequency": {
+        "label_ro": "rar",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 1
+      },
+      "repair": {
+        "mode": "driver_free",
+        "driver_can_fix_on_site": true,
+        "action_ro": "Poziționează boghiul și confirmă vizual cuplarea tuturor pinilor.",
+        "cost_usd": {
+          "min": 0,
+          "max": 0
+        },
+        "cost_basis": "zero_incremental_cost",
+        "includes": "consumabile/piesă; manopera șoferului nefacturată",
+        "time_minutes": {
+          "min": 10,
+          "max": 20
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Manevră numai pe teren sigur de către șofer instruit. Dacă pinii sau șinele sunt avariate, service; nu se forțează plecarea."
+      },
+      "inspection": {
+        "violation_status": "possible",
+        "warning_possible": true,
+        "citation_possible": true,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "conditional",
+        "condition_ro": "După reglaj, pinii nu au intrat în găuri; mecanism intact presupus. Risc de deplasare a boghiului; blocare conservatoare până la asigurare.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": [
+          "393.207(b)"
+        ]
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 100,
+          "max": 1000
+        },
+        "fine_basis": "fictional_balancing_only_not_statutory",
+        "block_departure_recommended": true,
+        "defer_action_meaning": "keep_defect_and_remain_parked",
+        "oos_simulation_policy": "conservative_stop_until_fixed"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "Tandem slider pins have not seated in the rail holes.",
+            "The trailer tandems are still unlocked after adjustment."
+          ],
+          "buttons": {
+            "repair": "Repair (free)",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "Pinii boghiului nu au intrat în găurile șinelor.",
+            "Axele culisante ale remorcii au rămas deblocate după reglaj."
+          ],
+          "buttons": {
+            "repair": "Repară (gratis)",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "F393"
+      ]
+    },
+    {
+      "id": "PT031",
+      "slug": "engine_oil_low_no_leak",
+      "zone": "engine",
+      "frequency": {
+        "label_ro": "uneori",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 3
+      },
+      "repair": {
+        "mode": "driver_part",
+        "driver_can_fix_on_site": true,
+        "action_ro": "Completează cantitatea necesară de ulei cu specificația corectă.",
+        "cost_usd": {
+          "min": 15,
+          "max": 50
+        },
+        "cost_basis": "author_planning_estimate",
+        "includes": "consumabile/piesă; manopera șoferului nefacturată",
+        "time_minutes": {
+          "min": 5,
+          "max": 15
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Loc sigur, șofer instruit, piesă compatibilă și verificare după intervenție."
+      },
+      "inspection": {
+        "violation_status": "none_for_scenario",
+        "warning_possible": false,
+        "citation_possible": false,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "not_automatic",
+        "condition_ro": "Nivel sub zona recomandată, fără scurgere, presiune anormală sau avarie. Nu este automat încălcare la control ori OOS doar din citirea jojei.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": [
+          "396.3"
+        ]
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 0,
+          "max": 0
+        },
+        "fine_basis": "fictional_balancing_only_not_statutory",
+        "block_departure_recommended": false,
+        "defer_action_meaning": "keep_defect_with_contextual_risk",
+        "oos_simulation_policy": "evaluate_actual_conditions"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "Dipstick shows engine oil below the recommended range.",
+            "Engine oil is low. No fresh leak shows underneath."
+          ],
+          "buttons": {
+            "repair": "Repair (${cost_usd})",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "Joja arată ulei sub intervalul recomandat.",
+            "Uleiul e scăzut. Dedesubt nu se vede o scurgere nouă."
+          ],
+          "buttons": {
+            "repair": "Repară (${cost_usd})",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "F396"
+      ]
+    },
+    {
+      "id": "PT032",
+      "slug": "coolant_low_no_leak",
+      "zone": "engine",
+      "frequency": {
+        "label_ro": "uneori",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 3
+      },
+      "repair": {
+        "mode": "driver_part",
+        "driver_can_fix_on_site": true,
+        "action_ro": "Completează lichidul compatibil și reverifică nivelul.",
+        "cost_usd": {
+          "min": 15,
+          "max": 45
+        },
+        "cost_basis": "author_planning_estimate",
+        "includes": "consumabile/piesă; manopera șoferului nefacturată",
+        "time_minutes": {
+          "min": 5,
+          "max": 15
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Verificare numai la rece conform producătorului; timpul de răcire nu este inclus. Pierderea repetată sau supraîncălzirea necesită diagnostic."
+      },
+      "inspection": {
+        "violation_status": "none_for_scenario",
+        "warning_possible": false,
+        "citation_possible": false,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "not_automatic",
+        "condition_ro": "Motor rece: nivel sub MIN, fără pierderi sau supraîncălzire. Problemă de întreținere; nu există OOS automat pentru acest scenariu.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": [
+          "396.3"
+        ]
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 0,
+          "max": 0
+        },
+        "fine_basis": "fictional_balancing_only_not_statutory",
+        "block_departure_recommended": false,
+        "defer_action_meaning": "keep_defect_with_contextual_risk",
+        "oos_simulation_policy": "evaluate_actual_conditions"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "Cold coolant level sits below the MIN mark.",
+            "The coolant reservoir is low with no visible leak."
+          ],
+          "buttons": {
+            "repair": "Repair (${cost_usd})",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "La rece, lichidul de răcire e sub MIN.",
+            "Vasul de răcire are nivel mic, fără pierderi vizibile."
+          ],
+          "buttons": {
+            "repair": "Repară (${cost_usd})",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "F396"
+      ]
+    },
+    {
+      "id": "PT033",
+      "slug": "accessory_belt_frayed",
+      "zone": "engine",
+      "frequency": {
+        "label_ro": "uneori",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 3
+      },
+      "repair": {
+        "mode": "service",
+        "driver_can_fix_on_site": false,
+        "action_ro": "Înlocuiește cureaua și verifică rolele și întinzătorul.",
+        "cost_usd": {
+          "min": 150,
+          "max": 450
+        },
+        "cost_basis": "author_planning_estimate",
+        "includes": "manoperă și piese, un singur defect",
+        "time_minutes": {
+          "min": 45,
+          "max": 120
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Personal calificat și verificare după reparație; nu reparație generică făcută de șofer."
+      },
+      "inspection": {
+        "violation_status": "possible",
+        "warning_possible": true,
+        "citation_possible": true,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "conditional",
+        "condition_ro": "Curea de accesorii destrămată; constatarea/OOS depind de pericol și componentele antrenate, nu de orice urmă superficială de uzură.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": [
+          "396.3"
+        ]
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 50,
+          "max": 300
+        },
+        "fine_basis": "fictional_balancing_only_not_statutory",
+        "block_departure_recommended": false,
+        "defer_action_meaning": "keep_defect_with_contextual_risk",
+        "oos_simulation_policy": "evaluate_actual_conditions"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "Accessory belt has frayed strands along its edge.",
+            "The belt is shedding cords near the tensioner."
+          ],
+          "buttons": {
+            "repair": "Service (${cost_usd})",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "Cureaua de accesorii are fire desprinse pe margine.",
+            "Lângă întinzător, cureaua începe să se destrame."
+          ],
+          "buttons": {
+            "repair": "Service (${cost_usd})",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "F396"
+      ]
+    },
+    {
+      "id": "PT034",
+      "slug": "fuel_cap_left_loose",
+      "zone": "engine",
+      "frequency": {
+        "label_ro": "uneori",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 3
+      },
+      "repair": {
+        "mode": "driver_free",
+        "driver_can_fix_on_site": true,
+        "action_ro": "Fixează capacul intact și verifică garnitura și eventualele pierderi.",
+        "cost_usd": {
+          "min": 0,
+          "max": 0
+        },
+        "cost_basis": "zero_incremental_cost",
+        "includes": "consumabile/piesă; manopera șoferului nefacturată",
+        "time_minutes": {
+          "min": 1,
+          "max": 3
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Loc sigur, șofer instruit, piesă compatibilă și verificare după intervenție."
+      },
+      "inspection": {
+        "violation_status": "possible",
+        "warning_possible": true,
+        "citation_possible": true,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "conditional",
+        "condition_ro": "Capacul nu este fixat. Defectul izolat nu determină automat OOS; scurgerea activă de combustibil schimbă situația.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": [
+          "393.67(c)(7)"
+        ]
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 50,
+          "max": 300
+        },
+        "fine_basis": "fictional_balancing_only_not_statutory",
+        "block_departure_recommended": false,
+        "defer_action_meaning": "keep_defect_with_contextual_risk",
+        "oos_simulation_policy": "evaluate_actual_conditions"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "Fuel cap was left loose after the last fill.",
+            "The tank cap is sitting on its threads, not secured."
+          ],
+          "buttons": {
+            "repair": "Repair (free)",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "Capacul rezervorului a rămas slăbit după alimentare.",
+            "Capacul stă pe filet, dar nu e fixat."
+          ],
+          "buttons": {
+            "repair": "Repară (gratis)",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "F393"
+      ]
+    },
+    {
+      "id": "PT035",
+      "slug": "fuel_line_dripping",
+      "zone": "engine",
+      "frequency": {
+        "label_ro": "rar",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 1
+      },
+      "repair": {
+        "mode": "service",
+        "driver_can_fix_on_site": false,
+        "action_ro": "Elimină scurgerea prin repararea sau înlocuirea conductei.",
+        "cost_usd": {
+          "min": 200,
+          "max": 800
+        },
+        "cost_basis": "author_planning_estimate",
+        "includes": "manoperă și piese, un singur defect",
+        "time_minutes": {
+          "min": 60,
+          "max": 180
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Personal calificat și verificare după reparație; nu reparație generică făcută de șofer."
+      },
+      "inspection": {
+        "violation_status": "possible",
+        "warning_possible": true,
+        "citation_possible": true,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "conditional",
+        "condition_ro": "Conducta picură combustibil activ. Defect critic; nu se confundă cu o pată uscată de la alimentare. Se repară înainte de exploatare.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": [
+          "393.65",
+          "396.7"
+        ]
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 100,
+          "max": 1000
+        },
+        "fine_basis": "fictional_balancing_only_not_statutory",
+        "block_departure_recommended": true,
+        "defer_action_meaning": "keep_defect_and_remain_parked",
+        "oos_simulation_policy": "conservative_stop_until_fixed"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "Diesel is dripping from a fuel line under the cab.",
+            "Fresh fuel drops form along the supply line."
+          ],
+          "buttons": {
+            "repair": "Service (${cost_usd})",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "Motorina picură dintr-o conductă de sub cabină.",
+            "Pe conducta de alimentare se formează picături proaspete."
+          ],
+          "buttons": {
+            "repair": "Service (${cost_usd})",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "F393",
+        "F396"
+      ]
+    },
+    {
+      "id": "PT036",
+      "slug": "extinguisher_discharged",
+      "zone": "documents_safety",
+      "frequency": {
+        "label_ro": "rar",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 1
+      },
+      "repair": {
+        "mode": "driver_part",
+        "driver_can_fix_on_site": true,
+        "action_ro": "Înlocuiește și fixează un extinctor încărcat cu ratingul cerut.",
+        "cost_usd": {
+          "min": 35,
+          "max": 90
+        },
+        "cost_basis": "author_estimate_with_retail_anchor",
+        "includes": "consumabile/piesă; manopera șoferului nefacturată",
+        "time_minutes": {
+          "min": 5,
+          "max": 10
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Scenariu non-hazmat: un extinctor minimum 5 B:C sau două de minimum 4 B:C. Pentru transport cu placarde: minimum 10 B:C."
+      },
+      "inspection": {
+        "violation_status": "possible",
+        "warning_possible": true,
+        "citation_possible": true,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "not_automatic",
+        "condition_ro": "Extinctor descărcat, transport fără mărfuri periculoase care cer placarde. Echipament neconform; nu presupune OOS automat izolat.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": [
+          "393.95(a)"
+        ]
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 50,
+          "max": 300
+        },
+        "fine_basis": "fictional_balancing_only_not_statutory",
+        "block_departure_recommended": false,
+        "defer_action_meaning": "keep_defect_with_contextual_risk",
+        "oos_simulation_policy": "evaluate_actual_conditions"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "Fire extinguisher gauge reads empty.",
+            "The extinguisher is in its bracket, but it has no charge."
+          ],
+          "buttons": {
+            "repair": "Repair (${cost_usd})",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "Manometrul extinctorului arată descărcat.",
+            "Extinctorul e la locul lui, dar nu mai are presiune."
+          ],
+          "buttons": {
+            "repair": "Repară (${cost_usd})",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "F393",
+        "PRICE_EXT"
+      ]
+    },
+    {
+      "id": "PT037",
+      "slug": "triangle_set_incomplete",
+      "zone": "documents_safety",
+      "frequency": {
+        "label_ro": "uneori",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 3
+      },
+      "repair": {
+        "mode": "driver_part",
+        "driver_can_fix_on_site": true,
+        "action_ro": "Completează setul de trei triunghiuri bidirecționale conforme.",
+        "cost_usd": {
+          "min": 30,
+          "max": 65
+        },
+        "cost_basis": "author_estimate_with_retail_anchor",
+        "includes": "consumabile/piesă; manopera șoferului nefacturată",
+        "time_minutes": {
+          "min": 3,
+          "max": 8
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Loc sigur, șofer instruit, piesă compatibilă și verificare după intervenție."
+      },
+      "inspection": {
+        "violation_status": "possible",
+        "warning_possible": true,
+        "citation_possible": true,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "not_automatic",
+        "condition_ro": "Lipsește un triunghi din set și nu există alternativă legală completă. Posibilă constatare pentru echipament incomplet; fără OOS automat.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": [
+          "393.95(f)"
+        ]
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 50,
+          "max": 300
+        },
+        "fine_basis": "fictional_balancing_only_not_statutory",
+        "block_departure_recommended": false,
+        "defer_action_meaning": "keep_defect_with_contextual_risk",
+        "oos_simulation_policy": "evaluate_actual_conditions"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "Triangle case has only two reflectors inside.",
+            "One warning triangle is missing from the kit."
+          ],
+          "buttons": {
+            "repair": "Repair (${cost_usd})",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "În cutie au rămas doar două triunghiuri.",
+            "Lipsește un triunghi din trusa de semnalizare."
+          ],
+          "buttons": {
+            "repair": "Repară (${cost_usd})",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "F393",
+        "PRICE_TRI"
+      ]
+    },
+    {
+      "id": "PT038",
+      "slug": "extinguisher_mount_unlatched",
+      "zone": "documents_safety",
+      "frequency": {
+        "label_ro": "uneori",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 3
+      },
+      "repair": {
+        "mode": "driver_free",
+        "driver_can_fix_on_site": true,
+        "action_ro": "Așază extinctorul în suport și închide prinderea.",
+        "cost_usd": {
+          "min": 0,
+          "max": 0
+        },
+        "cost_basis": "zero_incremental_cost",
+        "includes": "consumabile/piesă; manopera șoferului nefacturată",
+        "time_minutes": {
+          "min": 1,
+          "max": 3
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Loc sigur, șofer instruit, piesă compatibilă și verificare după intervenție."
+      },
+      "inspection": {
+        "violation_status": "possible",
+        "warning_possible": true,
+        "citation_possible": true,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "not_automatic",
+        "condition_ro": "Extinctor încărcat, dar nefixat; suportul intact. Încălcare posibilă privind fixarea; fără OOS automat.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": [
+          "393.95(a)(4)"
+        ]
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 50,
+          "max": 300
+        },
+        "fine_basis": "fictional_balancing_only_not_statutory",
+        "block_departure_recommended": false,
+        "defer_action_meaning": "keep_defect_with_contextual_risk",
+        "oos_simulation_policy": "evaluate_actual_conditions"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "Extinguisher bracket strap is open.",
+            "The charged extinguisher can slide out of its mount."
+          ],
+          "buttons": {
+            "repair": "Repair (free)",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "Cureaua suportului de extinctor e desfăcută.",
+            "Extinctorul încărcat poate aluneca din suport."
+          ],
+          "buttons": {
+            "repair": "Repară (gratis)",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "F393"
+      ]
+    },
+    {
+      "id": "PT039",
+      "slug": "annual_inspection_proof_missing",
+      "zone": "documents_safety",
+      "frequency": {
+        "label_ro": "uneori",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 3
+      },
+      "repair": {
+        "mode": "driver_free",
+        "driver_can_fix_on_site": true,
+        "action_ro": "Obține copia raportului valid de la transportator și păstreaz-o la bord.",
+        "cost_usd": {
+          "min": 0,
+          "max": 0
+        },
+        "cost_basis": "zero_incremental_cost",
+        "includes": "consumabile/piesă; manopera șoferului nefacturată",
+        "time_minutes": {
+          "min": 5,
+          "max": 20
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Gratis numai dacă raportul există și poate fi recuperat. Se verifică separat tractorul și semiremorca; un sticker valid poate fi dovadă suficientă."
+      },
+      "inspection": {
+        "violation_status": "possible",
+        "warning_possible": true,
+        "citation_possible": true,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "not_automatic",
+        "condition_ro": "Inspecția anuală este valabilă, dar la bord nu există nici raport, nici autocolant/document alternativ conform. Lipsa dovezii nu este automat OOS.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": [
+          "396.17(c)"
+        ]
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 50,
+          "max": 300
+        },
+        "fine_basis": "fictional_balancing_only_not_statutory",
+        "block_departure_recommended": false,
+        "defer_action_meaning": "keep_defect_with_contextual_risk",
+        "oos_simulation_policy": "evaluate_actual_conditions"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "Annual inspection is current, but there is no proof on board.",
+            "No inspection report or valid inspection decal can be found."
+          ],
+          "buttons": {
+            "repair": "Repair (free)",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "Inspecția anuală e valabilă, dar dovada lipsește de la bord.",
+            "Nu găsești nici raportul, nici un autocolant de inspecție valabil."
+          ],
+          "buttons": {
+            "repair": "Repară (gratis)",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "F396"
+      ]
+    },
+    {
+      "id": "PT040",
+      "slug": "annual_inspection_overdue",
+      "zone": "documents_safety",
+      "frequency": {
+        "label_ro": "rar",
+        "basis": "editorial_relative_estimate",
+        "selection_weight": 1
+      },
+      "repair": {
+        "mode": "service",
+        "driver_can_fix_on_site": false,
+        "action_ro": "Efectuează inspecția periodică la inspector calificat și păstrează dovada.",
+        "cost_usd": {
+          "min": 80,
+          "max": 180
+        },
+        "cost_basis": "author_planning_estimate",
+        "includes": "manoperă și piese, un singur defect",
+        "time_minutes": {
+          "min": 30,
+          "max": 60
+        },
+        "time_basis": "author_estimate_active_work_excludes_queue_travel_cooldown",
+        "requirements_ro": "Costul este pentru inspecția unei unități care trece verificarea. Reparațiile descoperite și deplasarea/chemarea inspectorului costă separat."
+      },
+      "inspection": {
+        "violation_status": "possible",
+        "warning_possible": true,
+        "citation_possible": true,
+        "legal_fine_usd": null,
+        "legal_fine_note_ro": "Nu există un interval național verificat pentru acest defect; depinde de stat, încadrare și taxe.",
+        "out_of_service": "not_automatic",
+        "condition_ro": "Inspecția periodică a unei unități a depășit termenul de 12 luni. Încălcare, dar expirarea singură nu echivalează automat cu OOS mecanic.",
+        "oos_basis": "conservative_summary_not_full_2026_oosc_verification",
+        "regulations": [
+          "396.17"
+        ]
+      },
+      "gameplay": {
+        "fine_usd": {
+          "min": 50,
+          "max": 300
+        },
+        "fine_basis": "fictional_balancing_only_not_statutory",
+        "block_departure_recommended": false,
+        "defer_action_meaning": "keep_defect_with_contextual_risk",
+        "oos_simulation_policy": "evaluate_actual_conditions"
+      },
+      "phone": {
+        "en": {
+          "findings": [
+            "Trailer annual inspection is overdue.",
+            "The trailer has gone past its annual inspection due date."
+          ],
+          "buttons": {
+            "repair": "Service (${cost_usd})",
+            "defer": "Leave it for now"
+          }
+        },
+        "ro": {
+          "findings": [
+            "Inspecția anuală a semiremorcii a expirat.",
+            "Semiremorca a depășit termenul inspecției periodice."
+          ],
+          "buttons": {
+            "repair": "Service (${cost_usd})",
+            "defer": "Lasă așa"
+          }
+        }
+      },
+      "source_ids": [
+        "F392",
+        "CDL",
+        "CVSA26",
+        "CVSA_STORE",
+        "F396"
+      ]
+    }
+  ]
+}

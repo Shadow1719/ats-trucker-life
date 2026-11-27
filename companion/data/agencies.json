@@ -1,0 +1,551 @@
+{
+ "source": "ATS map extraction (1.60.1.8 + official DLC), recruitment_ico POIs",
+ "agencies": [
+  {
+   "x": -76089.4,
+   "z": 23173.1,
+   "city": "Phoenix",
+   "state": "arizona",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -68569.9,
+   "z": 36565.3,
+   "city": "Sierra Vista",
+   "state": "arizona",
+   "prefab": "recruitment_agency"
+  },
+  {
+   "x": -71575.3,
+   "z": 31501.5,
+   "city": "Tucson",
+   "state": "arizona",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": 17542.6,
+   "z": 21560.4,
+   "city": "Little Rock",
+   "state": "arkansas",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": 21189.7,
+   "z": 26032.1,
+   "city": "Pine Bluff",
+   "state": "arkansas",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": 10077.0,
+   "z": 30938.4,
+   "city": "Texarkana",
+   "state": "arkansas",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -105320.1,
+   "z": 958.6,
+   "city": "Fresno",
+   "state": "california",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -101986.7,
+   "z": 18025.2,
+   "city": "Los Angeles",
+   "state": "california",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -112809.5,
+   "z": -9151.1,
+   "city": "Oakland",
+   "state": "california",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -110011.7,
+   "z": -24571.8,
+   "city": "Redding",
+   "state": "california",
+   "prefab": "recruitment_agency"
+  },
+  {
+   "x": -115393.4,
+   "z": -8657.3,
+   "city": "San Francisco",
+   "state": "california",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -111960.3,
+   "z": 8332.6,
+   "city": "Santa Maria",
+   "state": "california",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -109488.3,
+   "z": -9331.9,
+   "city": "Stockton",
+   "state": "california",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -43959.6,
+   "z": 6260.0,
+   "city": "Alamosa",
+   "state": "colorado",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -37010.6,
+   "z": -5552.8,
+   "city": "Denver",
+   "state": "colorado",
+   "prefab": "recruitment_agency"
+  },
+  {
+   "x": -39268.3,
+   "z": -10504.4,
+   "city": "Fort Collins",
+   "state": "colorado",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -81113.0,
+   "z": -34609.4,
+   "city": "Boise",
+   "state": "idaho",
+   "prefab": "recruitment_agency"
+  },
+  {
+   "x": -78061.5,
+   "z": -59434.4,
+   "city": "Coeur d'Alene",
+   "state": "idaho",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -65380.8,
+   "z": -32727.1,
+   "city": "Idaho Falls",
+   "state": "idaho",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -75000.9,
+   "z": -28579.1,
+   "city": "Twin Falls",
+   "state": "idaho",
+   "prefab": "recruitment_agency"
+  },
+  {
+   "x": 31598.8,
+   "z": -8688.5,
+   "city": "Bloomington",
+   "state": "illinois",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": 33971.6,
+   "z": -19989.9,
+   "city": "Chicago",
+   "state": "illinois",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": 26950.8,
+   "z": 2397.6,
+   "city": "East St. Louis",
+   "state": "illinois",
+   "prefab": "recruitment_agency"
+  },
+  {
+   "x": 32343.0,
+   "z": -2586.9,
+   "city": "Effingham",
+   "state": "illinois",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": 32489.1,
+   "z": 5857.0,
+   "city": "Marion",
+   "state": "illinois",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": 28124.9,
+   "z": -20053.9,
+   "city": "Rockford",
+   "state": "illinois",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": 20749.6,
+   "z": -14985.7,
+   "city": "Davenport",
+   "state": "iowa",
+   "prefab": "recruitment_agency"
+  },
+  {
+   "x": 11045.7,
+   "z": -13630.2,
+   "city": "Des Moines",
+   "state": "iowa",
+   "prefab": "recruitment_agency"
+  },
+  {
+   "x": 21676.1,
+   "z": -21579.5,
+   "city": "Dubuque",
+   "state": "iowa",
+   "prefab": "recruitment_agency"
+  },
+  {
+   "x": -14677.6,
+   "z": 1165.1,
+   "city": "Hays",
+   "state": "kansas",
+   "prefab": "recruitment_agency"
+  },
+  {
+   "x": 6028.7,
+   "z": -1910.5,
+   "city": "Kansas City",
+   "state": "kansas",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -7817.4,
+   "z": 1651.0,
+   "city": "Salina",
+   "state": "kansas",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": 894.2,
+   "z": 616.9,
+   "city": "Topeka",
+   "state": "kansas",
+   "prefab": "recruitment_agency"
+  },
+  {
+   "x": -7267.4,
+   "z": 8070.3,
+   "city": "Wichita",
+   "state": "kansas",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": 24343.1,
+   "z": 51379.1,
+   "city": "Houma",
+   "state": "louisiana",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": 15504.8,
+   "z": 257.6,
+   "city": "Columbia",
+   "state": "missouri",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": 13323.0,
+   "z": 9230.9,
+   "city": "Springfield",
+   "state": "missouri",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": 25623.1,
+   "z": 3550.0,
+   "city": "St. Louis",
+   "state": "missouri",
+   "prefab": "recruitment_agency"
+  },
+  {
+   "x": -57039.3,
+   "z": -54446.1,
+   "city": "Great Falls",
+   "state": "montana",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -51711.1,
+   "z": -58104.4,
+   "city": "Havre",
+   "state": "montana",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -62438.1,
+   "z": -48569.4,
+   "city": "Helena",
+   "state": "montana",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -70228.8,
+   "z": -59991.4,
+   "city": "Kalispell",
+   "state": "montana",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -11096.9,
+   "z": -10594.5,
+   "city": "Grand Island",
+   "state": "nebraska",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -5152.2,
+   "z": -9454.8,
+   "city": "Lincoln",
+   "state": "nebraska",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -1105.3,
+   "z": -11707.7,
+   "city": "Omaha",
+   "state": "nebraska",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -101848.0,
+   "z": -11462.1,
+   "city": "Carson City",
+   "state": "nevada",
+   "prefab": "recruitment_agency"
+  },
+  {
+   "x": -84566.6,
+   "z": 7495.5,
+   "city": "Las Vegas",
+   "state": "nevada",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -49377.3,
+   "z": 20970.0,
+   "city": "Albuquerque",
+   "state": "new_mexico",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -38270.9,
+   "z": 35831.5,
+   "city": "Carlsbad",
+   "state": "new_mexico",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -54066.8,
+   "z": 8719.1,
+   "city": "Farmington",
+   "state": "new_mexico",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -39754.6,
+   "z": 29741.9,
+   "city": "Roswell",
+   "state": "new_mexico",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -44313.2,
+   "z": 15662.3,
+   "city": "Santa Fe",
+   "state": "new_mexico",
+   "prefab": "recruitment_agency"
+  },
+  {
+   "x": -4506.0,
+   "z": 24100.8,
+   "city": "Ardmore",
+   "state": "oklahoma",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -8629.8,
+   "z": 13382.1,
+   "city": "Enid",
+   "state": "oklahoma",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -101315.6,
+   "z": -43176.6,
+   "city": "Bend",
+   "state": "oregon",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -107280.7,
+   "z": -45614.9,
+   "city": "Eugene",
+   "state": "oregon",
+   "prefab": "recruitment_agency"
+  },
+  {
+   "x": -85151.0,
+   "z": -38092.1,
+   "city": "Ontario",
+   "state": "oregon",
+   "prefab": "recruitment_agency"
+  },
+  {
+   "x": -106350.9,
+   "z": -49784.1,
+   "city": "Salem",
+   "state": "oregon",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -7912.7,
+   "z": 63905.5,
+   "city": "Corpus Christi",
+   "state": "texas",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -4354.8,
+   "z": 34324.9,
+   "city": "Dallas",
+   "state": "texas",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -47094.1,
+   "z": 40169.0,
+   "city": "El Paso",
+   "state": "texas",
+   "prefab": "recruitment_agency"
+  },
+  {
+   "x": 4291.6,
+   "z": 50783.1,
+   "city": "Houston",
+   "state": "texas",
+   "prefab": "recruitment_agency"
+  },
+  {
+   "x": 1254.4,
+   "z": 45577.0,
+   "city": "Huntsville",
+   "state": "texas",
+   "prefab": "recruitment_agency"
+  },
+  {
+   "x": -16780.9,
+   "z": 65876.6,
+   "city": "Laredo",
+   "state": "texas",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -11086.1,
+   "z": 53828.7,
+   "city": "San Antonio",
+   "state": "texas",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -59011.6,
+   "z": -2914.0,
+   "city": "Moab",
+   "state": "utah",
+   "prefab": "recruitment_agency"
+  },
+  {
+   "x": -62671.0,
+   "z": -9116.6,
+   "city": "Price",
+   "state": "utah",
+   "prefab": "recruitment_agency"
+  },
+  {
+   "x": -67770.6,
+   "z": -16317.6,
+   "city": "Salt Lake City",
+   "state": "utah",
+   "prefab": "recruitment_agency"
+  },
+  {
+   "x": -78470.0,
+   "z": 2141.9,
+   "city": "St. George",
+   "state": "utah",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -97359.6,
+   "z": -70231.0,
+   "city": "Bellingham",
+   "state": "washington",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -100173.8,
+   "z": -62574.5,
+   "city": "Seattle",
+   "state": "washington",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -101877.1,
+   "z": -60599.4,
+   "city": "Tacoma",
+   "state": "washington",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -92528.3,
+   "z": -59732.2,
+   "city": "Wenatchee",
+   "state": "washington",
+   "prefab": "recruitment_agency"
+  },
+  {
+   "x": -94465.2,
+   "z": -55923.3,
+   "city": "Yakima",
+   "state": "washington",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -42634.3,
+   "z": -25062.5,
+   "city": "Casper",
+   "state": "wyoming",
+   "prefab": "recruitment_agency"
+  },
+  {
+   "x": -36054.5,
+   "z": -15197.4,
+   "city": "Cheyenne",
+   "state": "wyoming",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -53857.8,
+   "z": -18989.0,
+   "city": "Rock Springs",
+   "state": "wyoming",
+   "prefab": "recruitment_agency_sc"
+  },
+  {
+   "x": -42517.1,
+   "z": -34281.0,
+   "city": "Sheridan",
+   "state": "wyoming",
+   "prefab": "recruitment_agency_sc"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trucker Life · Shift</title><link rel="icon" href="../common/icon.png"><link rel="stylesheet" href="v6.css"><link rel="stylesheet" href="../common/map.css"><link rel="stylesheet" href="../common/settings.css"><link rel="stylesheet" href="../common/calendar.css"><link rel="stylesheet" href="../common/fleet.css"></head><body>
+<header class="top">
+  <div class="mark"><i></i>Trucker Life <span id="ver">v6</span></div>
+  <nav class="nav" id="nav"><a data-p="shift" class="on"></a><a data-p="wallet"></a><a data-p="driver"></a><a data-p="truck"></a><a data-p="map"></a><a data-p="calendar"></a><a data-p="fleet"></a><a data-p="addons"></a><a data-p="settings"></a></nav>
+  <div class="live" id="live"><span class="dot"></span><span></span></div>
+  <button class="cmdk" id="cmdk"><span>⌕</span><span id="cmdk_t"></span><kbd>Ctrl K</kbd></button>
+</header>
+<div class="offline" id="offline"></div>
+<main>
+<section data-page="shift" class="page on">
+  <div class="hero"><div><div class="eyebrow" id="h_eye"></div><h1 class="big" id="h_say"></h1><p id="h_d"></p></div><div class="more" id="h_more"></div></div>
+  <div class="card tl"><div class="tlh" id="tl_pills"></div><div id="tl_svg"></div></div>
+  <div class="duty" id="duty"></div>
+  <div class="needs" id="needs"></div>
+  <div class="tiles">
+    <div class="card t" id="t_wallet"></div><div class="card t" id="t_load"></div><div class="card t" id="t_cb"></div>
+  </div>
+  <div class="keys" id="keys"></div>
+</section>
+<section data-page="wallet" class="page"><div class="g2"><div><div class="card bal" id="w_bal"></div><div class="card split" id="w_split"></div></div><div class="card list" id="w_list"></div></div></section>
+<section data-page="driver" class="page"><div class="card logc" id="d_log"></div><div class="g2b"><div class="card rings" id="d_rings"></div><div class="card sup" id="d_sup"></div></div></section>
+<section data-page="truck" class="page"><div class="g2c"><div class="card" id="k_job"></div><div class="card" id="k_wear"></div></div></section>
+<section data-page="map" class="page"><div class="mapg"><div class="card mapbox" id="m_map"></div><div class="card mside" id="m_side"></div></div></section>
+<section data-page="calendar" class="page"><div id="c_cal"></div></section>
+<section data-page="fleet" class="page"><div id="c_fleet"></div></section>
+<section data-page="addons" class="page"><div id="c_addons"></div></section>
+<section data-page="settings" class="page"><div id="s_main" class="sfwrap"></div></section>
+</main>
+<div class="scrim" id="scrim"><div class="pal"><div class="q"><span class="mute">⌕</span><input id="q" autocomplete="off"><kbd>Esc</kbd></div><div id="res"></div></div></div>
+<div class="toast" id="toast"></div>
+<div class="walk" id="walk"><div class="wcard card"><div class="eyebrow" id="w_t"></div><div class="wg"><div id="w_svg"></div><div><h2 class="big" id="w_step"></h2><p class="soft" id="w_sub"></p><ol id="wk_list"></ol><div class="bar" style="margin-top:18px"><i id="w_bar" style="width:0;background:var(--go)"></i></div></div></div></div></div>
+<script src="../common/core.js"></script><script src="../common/map.js"></script><script src="../common/settings.js"></script><script src="../common/overlay.js"></script><script src="../common/calendar.js"></script><script src="../common/fleet.js"></script><script src="v6.js"></script></body></html>

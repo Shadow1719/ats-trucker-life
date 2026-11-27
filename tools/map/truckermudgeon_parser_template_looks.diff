@@ -1,0 +1,13 @@
+--- /c/ade/work/maps/sector-parser.ts.orig	2026-10-11 22:17:42.315043800 +0300
++++ /c/ade/work/maps/maps-main/packages/clis/parser/game-files/sector-parser.ts	2026-10-11 22:17:42.407950800 +0300
+@@ -725,6 +725,10 @@
+     //                             ┌─ bit 16 (0-based)
+     secret: (rawItem.flags & 0x00_01_00_00) !== 0 ? true : undefined,
+     roadLookToken: rawItem.roadLook,
++    // ATS Trucker Life: which surface look of the road template (asph_fresh, asph_gran, asph_con, ...)
++    rightTemplateLook: rawItem.rightTemplateLook || undefined,
++    leftTemplateLook: rawItem.leftTemplateLook || undefined,
++    material: rawItem.material || undefined,
+     startNodeUid: rawItem.startNodeUid,
+     endNodeUid: rawItem.endNodeUid,
+     length: rawItem.length,

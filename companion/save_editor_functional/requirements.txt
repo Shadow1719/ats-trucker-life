@@ -1,0 +1,2 @@
+# Runtime dependencies: none.
+# The Windows build bundles scs_tool.exe.

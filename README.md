@@ -1,64 +1,59 @@
-<div align="center">
+# Trucker Life
 
-# TRUCKER LIFE
-### More than the miles.
+A companion for American Truck Simulator: a driver's life around the truck - expenses and a ledger, hours of service
+and a tachograph, needs (sleep, food, coffee), a CB radio full of voices, live weather and skies, traffic by the hour,
+walking around the truck and the yard, refuelling on foot, a phone drawn in the cab, and more.
 
-A companion experience for **American Truck Simulator**, bringing the everyday life of a truck driver into the journey.
+**Status: no longer developed.** The project is released as it is, free, under the GPL-3.0, so anyone can use it, learn
+from it, fix it or carry it on. Issues and pull requests are welcome, but there is no maintainer schedule.
+The last build was 0.83.0 (core 0.9.75), made for ATS 1.61 / 1.62. There is no guaranteed response to issues or pull requests.
 
-**Driver life · Live weather · Local radio · A world beyond the delivery**
+## What is here
 
-</div>
+- `companion/` - the app (Python): the host, the settings, every addon (the formerly paid ones too: needs, mechanical,
+  CB, law), the web pages, the data, the sounds and the pictures.
+- `tools/spf-probe/` - the in-game core (C++, a plugin for the SPF framework; `TruckerLifeCore.dll`).
+- `tools/look-plugin/` - the graphics plugin (`TruckerLifeLook.dll`).
+- `tools/reshade-addon/` - the ReShade addon and its shaders.
+- `tools/` - the build and packaging scripts; `docs/` - design notes, addon cards, protocols.
 
----
+## Building
 
-## Life between deliveries
+- App: Python 3.12+, `run.bat` runs it from source; the Windows builds use Nuitka (`tools/deploy/build_base_nuitka.bat`).
+  This is a source release. The legacy Base build scripts produce the old Base edition; use the full source tree
+  to run the complete application. A new full Windows installer is not included or verified by this source release.
+- The generated `companion/data/cabin_catalog.json` is excluded: it contains definitions extracted from a local
+  game and mod installation. Before running the application or the cabin-detection tests, generate a local copy:
+  `python tools/scs-defs/extract_cabins.py --game "C:/path/to/American Truck Simulator"`.
+  Do not commit the generated catalog. Optional `--mods` and `--workshop` arguments read your own installed mods.
+- Tests: after generating the local catalog, run `python tools/run_tests.py`. This loads the tests as members of
+  the `companion` namespace package, including tests that use relative imports.
+- Core: Visual Studio 2022 (MSVC, x64) + CMake against the SPF framework headers
+  (https://github.com/TrackAndTruckDevs/SPF-Framework, Apache-2.0); see `tools/spf-probe/CMakeLists.txt`.
+- Game versions: the core reads the game's memory at addresses found per game build (per-build tables in the core);
+  a new ATS version needs its rows added before those features work again.
+- Signing: addons and updates are checked against a public Ed25519 key in the app. The private keys are not here:
+  to ship your own builds, generate your own pair and replace the public key.
+- The update and licence server is not part of this release; the app keeps working without it.
 
-Trucker Life is being developed around the parts of trucking that happen before, during and after the drive: looking after the driver, planning stops, managing everyday expenses and responding to conditions along the route.
+## Store and support
 
-It runs on the player's Windows PC alongside American Truck Simulator.
+The paid-addon store is closed. All formerly paid addon source modules are included here and run from the full
+source checkout without purchasing an addon. The original 0.83.0 code still contains legacy store, licence and
+Patreon membership interfaces; these do not grant new benefits or constitute an offer to sell anything.
+Patreon tiers are optional donations only, with no early access, LAB access, discounts or other promised benefits.
 
-## The experience
+## Assets in this source distribution
 
-| Part of the journey | What Trucker Life brings |
-| --- | --- |
-| **Driver life** | Food, rest, accommodation and everyday purchases give stops a purpose beyond the fuel gauge. |
-| **Weather along the route** | Real-world weather for the truck's mapped location helps connect the simulated journey to conditions outside the game. |
-| **An in-app map** | A place to view weather layers and follow conditions around the route. |
-| **Weather alerts** | Regional warnings add context to changing conditions. |
-| **Local radio** | Listen to stations while travelling, with availability depending on each broadcaster. |
-| **Everyday costs** | Driver expenses add another layer to the decisions made between jobs. |
+Third-party assets retain their own licences. Original sound recordings used during development are excluded from
+`tools/sfx/sources/`; the app's processed sounds remain where their notices identify them. The flat-tyre rolling
+sound is replaced by the project's own procedural synthesis (`tools/sfx/make_tyre.py`) because the development
+recording's provenance was incomplete. This replacement is a packaging change to the original 0.83.0 snapshot.
 
-**Development is ongoing.** Availability and behavior can change between builds. This overview describes the project's direction and does not announce a public release date.
+## Licence
 
-## A free Base, with optional extras
+GPL-3.0 (LICENSE). Files from other projects keep their own licence - their header and THIRD_PARTY_NOTICES.md /
+docs/BASE_THIRD_PARTY_NOTICES.md (CityHash64 MIT, the RFC 8032 Ed25519 code BSD-3-Clause, SII_Decrypt's layout
+MPL-2.0, the SPF headers Apache-2.0, the ReShade headers BSD-3-Clause; sounds and pictures as listed there).
 
-The plan is to keep the Base app free. **Local radio, live weather, the radar map and weather alerts are intended to remain free for all players.**
-
-Optional gameplay addons are planned for distribution through Patreon. They are separate from access to those free features. Details will be published as the project develops.
-
-## Weather and map integrations
-
-Trucker Life requests external data from the player's PC. Weather locations correspond to the truck's mapped position in the game.
-
-- **MET Norway** — weather forecasts used by the app.
-- **RainViewer** — past-radar imagery integration; permission for the planned commercial arrangement is being clarified with the provider.
-- **NOAA / National Weather Service** — US alerts and an alternative US radar layer.
-- **NASA GIBS** — satellite imagery layers, subject to the selected dataset's terms.
-- **OpenStreetMap** — map background.
-- **Radio Browser** — station discovery; individual broadcasts remain subject to the broadcaster's terms.
-
-Third-party services have their own coverage, update intervals and availability. Provider acknowledgement does not imply endorsement or a partnership.
-
-## About this page
-
-This is the **public project presentation** for Trucker Life. Application source code and development history are maintained privately and are not included here. A free application does not necessarily have publicly available source code.
-
-**Developer:** Bogdan / [Shadow1719](https://github.com/Shadow1719)
-
-Questions about the project can be raised through this repository's [issues](https://github.com/Shadow1719/ats-trucker-life/issues).
-
----
-
-*An independent project for American Truck Simulator. Not affiliated with or endorsed by SCS Software or the data providers named above.*
-
-*Project overview updated 31 October 2026.*
+Not affiliated with or endorsed by SCS Software. American Truck Simulator is a trademark of SCS Software.

@@ -1,0 +1,18 @@
+CC0 1.0 Universal — Public Domain Dedication
+
+To the extent possible under law, the contributor of this  asset pack
+waives all copyright and related or neighbouring rights in the pack.
+
+You may copy, modify, distribute and perform the work, including commercially,
+without asking permission. Attribution is not required. Commercial games,
+paid mods and Patreon projects are permitted.
+
+The complete CC0 1.0 legal text applies:
+https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+This dedication applies only to rights the contributor is entitled to waive.
+No trademark, publicity, privacy, game publisher or other third-party rights
+are granted. The pack is supplied without warranties.
+
+Created 2026-10-23. Images generated with OpenAI's built-in image generation;
+sounds synthesized from original code without external samples.

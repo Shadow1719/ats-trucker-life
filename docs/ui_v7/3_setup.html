@@ -1,0 +1,45 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+.board{position:absolute;left:60px;top:26px;width:860px;height:860px;border-radius:26px;background:linear-gradient(135deg,#8a5a33,#6b4325);
+ box-shadow:0 30px 60px rgba(0,0,0,.6),inset 0 0 0 2px rgba(255,255,255,.08)}
+.clip{position:absolute;left:330px;top:-6px;width:200px;height:74px;border-radius:12px 12px 20px 20px;background:linear-gradient(180deg,#e6e8ea,#9da2a6 60%,#7d8286);box-shadow:0 8px 14px rgba(0,0,0,.45);z-index:3}
+.clip:after{content:"";position:absolute;left:70px;top:14px;width:60px;height:20px;border-radius:10px;background:#5d6266;box-shadow:inset 0 2px 4px #0008}
+.sheet{left:40px;top:40px;width:780px;height:800px;padding:70px 46px 0}
+.title{font:700 25px FreeMono;letter-spacing:1px}
+.sec{margin-top:20px;font:700 11px "DejaVu Sans";letter-spacing:2px;color:#C2412D;border-bottom:1.5px solid #C2412D;padding-bottom:4px}
+.it{display:flex;gap:16px;align-items:flex-start;padding:10px 0 8px;border-bottom:1px solid var(--rule)}
+.cb{position:relative;flex:none;width:22px;height:22px;border:1.6px solid #3b372f;margin-top:2px}
+.tx{font:15.5px FreeMono;line-height:1.45} .val{display:inline-block;min-width:70px;margin:0 6px;border-bottom:1.3px solid #8b7e63;text-align:center;font-size:20px;line-height:1}
+.nt{font:12px "DejaVu Sans";color:#7a705c;margin-top:3px}
+.dev{left:990px;top:60px;width:404px;height:330px}
+.lcd2{left:26px;top:56px;width:352px;height:150px;padding:14px 18px;font-size:16px;line-height:1.6}
+.knob{position:absolute;left:150px;top:222px;width:96px;height:96px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#6c665d,#24211d 70%);box-shadow:0 6px 12px #000a,inset 0 2px 2px #fff2}
+.knob:after{content:"";position:absolute;left:46px;top:8px;width:4px;height:26px;border-radius:2px;background:var(--amber);transform-origin:2px 40px;transform:rotate(55deg)}
+.kl{position:absolute;top:252px;font:700 10px "DejaVu Sans";letter-spacing:1.5px;color:#a49b89}
+.rs{position:absolute;left:1010px;top:470px;transform:rotate(-8deg)}
+.rubber{width:150px;height:80px;border-radius:12px 12px 6px 6px;background:linear-gradient(180deg,#7b4a2a,#4f2e18);box-shadow:0 12px 20px #000a}
+.handle{width:70px;height:70px;margin:0 auto -8px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#d14a3a,#7b1e14);box-shadow:0 6px 10px #0008}
+.pad{margin-top:14px;width:150px;height:14px;background:#2a1a0f;border-radius:3px}
+.press{position:absolute;left:1000px;top:690px;transform:rotate(-5deg)}
+</style></head><body>
+<div class="board"><div class="clip"></div>
+<div class="paper sheet"><img class="noise" src="noise.svg" style="width:100%;height:100%;object-fit:cover;position:absolute;left:0;top:0">
+<div class="title">PRE-TRIP SETUP — ROADS &amp; TRAFFIC</div><div class="lbl" style="margin-top:6px">Tick what you want. Write the numbers. Hand it in with ATS closed.</div>
+<div class="sec">LIGHTS &amp; SIGNS</div>
+<div class="it"><span class="cb"><svg width="30" height="30" style="position:absolute;left:-4px;top:-10px"><path d="M4,16 L11,24 L28,2" fill="none" stroke="#1D3F8F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="tx">Traffic lights stay green<span class="val pen">1.30 ×</span><div class="nt">a 20 s green becomes 27 s · yellow stays 4 s · rail crossings untouched</div></div></div>
+<div class="it"><span class="cb"><svg width="30" height="30" style="position:absolute;left:-4px;top:-10px"><path d="M4,16 L11,24 L28,2" fill="none" stroke="#1D3F8F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="tx">Stop signs: rolling stop under<span class="val pen">18 km/h</span><div class="nt">then wait 1.0 s — like Workshop 3032249211</div></div></div>
+<div class="sec">TRAFFIC</div>
+<div class="it"><span class="cb"><svg width="30" height="30" style="position:absolute;left:-4px;top:-10px"><path d="M4,16 L11,24 L28,2" fill="none" stroke="#1D3F8F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="tx">Rush hour follows the in-game clock, up to<span class="val pen">250</span><div class="nt">AI vehicles · more costs CPU</div></div></div>
+<div class="it"><span class="cb"></span><div class="tx">Reckless drivers (0 careful — 100 crazy)<span class="val pen">50</span></div></div>
+<div class="sec">CHECKS</div>
+<div class="it"><span class="cb"><svg width="30" height="30" style="position:absolute;left:-4px;top:-10px"><path d="M4,16 L11,24 L28,2" fill="none" stroke="#1D3F8F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="tx">Weigh stations call me in<span class="val pen">10 %</span><div class="nt">real life: most trucks are bypassed with a transponder</div></div></div>
+<div class="it"><span class="cb"></span><div class="tx">Police check my hours when I drive over the limit<span class="val pen">6 %</span><div class="nt">per hour over the limit</div></div></div>
+<div class="sec">DAYLIGHT</div>
+<div class="it"><span class="cb"><svg width="30" height="30" style="position:absolute;left:-4px;top:-10px"><path d="M4,16 L11,24 L28,2" fill="none" stroke="#1D3F8F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="tx">Real daylight from the in-game date; storms<span class="val pen">real</span><div class="nt">from the climate of where you are</div></div></div>
+</div></div>
+<div class="dev"><span class="screw" style="left:12px;top:12px"></span><span class="screw" style="right:12px;top:12px"></span><span class="screw" style="left:12px;bottom:12px"></span><span class="screw" style="right:12px;bottom:12px"></span>
+<div class="brand">TRUCKER <b>LIFE</b></div><div class="model">MODE</div>
+<div class="lcd lcd2"><div>MODE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; REAL LIFE</div><div>CHANGED&nbsp;&nbsp;&nbsp; 2 LINES</div><div>NEEDS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ATS CLOSED</div><div>▶ APPLY ON QUIT</div></div>
+<div class="kl" style="left:42px">EASY</div><div class="kl" style="left:170px;top:206px">MEDIUM</div><div class="kl" style="left:300px">REAL</div><div class="knob"></div></div>
+<div class="rs"><div class="handle"></div><div class="rubber"></div><div class="pad"></div></div>
+<div class="press"><div class="stamp" style="font-size:20px;background:rgba(243,234,211,.0)">RESTORE DEFAULTS</div><div class="lbl" style="color:#bfb39b;margin-top:10px;letter-spacing:1.5px">click the stamp = Restore defaults</div></div>
+</body></html>

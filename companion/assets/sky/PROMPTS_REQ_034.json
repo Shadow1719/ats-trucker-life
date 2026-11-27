@@ -1,0 +1,25 @@
+{
+  "mode": "built-in image_gen",
+  "bases": [
+    "Use case: photorealistic-natural. Asset type: original ATS 360-degree upper-hemisphere sky atlas, widest landscape composition, ideally 2048x768. A single continuous panoramic sky only, no land, objects, text, lightning or tornado. Top is zenith and lower horizon is at 96 percent of image height. Whole azimuth 360 degrees, left/right edges should join naturally; not a normal landscape photo and not full-sphere equirectangular. Upper third is smooth uniform softly shaded gray overcast with NO directional filaments, spokes or streaks. Daytime diffuse realistic storm light, atmospheric distance, rich natural gray cloud detail in lower half, no orange sunset or saturated fantasy colors. Original art, no copied mods. PAIR 2: a long horizontal turbulent shelf cloud and low rolling storm front stretches across the lower sky. Muted silver-gray daylight, distant rain curtain concentrated on the right half, open pale gray hazy horizon. At x=28 percent, y=78 percent, a small low dark lowering under the shelf cloud has a clear corridor of haze below it to the horizon; this will receive a narrow rope tornado later, but there is NO funnel now. Broad horizontal shelf layers, distinctly different from a circular supercell, realistic Great Plains storm.",
+    "Use case: photorealistic-natural. Asset type: original ATS 360-degree upper-hemisphere sky atlas, widest landscape composition, ideally 2048x768. A single continuous panoramic sky only, no land, objects, text, lightning or tornado. Top is zenith and lower horizon is at 96 percent of image height. Whole azimuth 360 degrees, left/right edges should join naturally; not a normal landscape photo and not full-sphere equirectangular. Upper third is smooth uniform softly shaded gray overcast with NO directional filaments, spokes or streaks. Daytime diffuse realistic storm light, atmospheric distance, rich natural gray cloud detail in lower half, no orange sunset or saturated fantasy colors. Original art, no copied mods. PAIR 3: a massive dark low wall cloud dominating the RIGHT part of the panorama, with a lighter luminous cold-gray horizon below and a broad rain shaft on the LEFT. Threatening but still visible daytime details. At x=77 percent and y=76 percent, a broad dark lowering has unobstructed haze beneath it to the horizon; this will receive a wide cone tornado later, but NO tornado now. More compact chunky billowing wall-cloud structure than a shelf front, moody charcoal and muted blue-gray, no crushed black, no sun disk."
+  ],
+  "edits": [
+    {
+      "target": "sources/storm2_generated_a.png",
+      "prompt": "Use case: lighting-weather. Edit target is this storm sky panorama. Keep dimensions and all cloud structures and colors unchanged. Add ONE distant thin rope tornado under the small low cloud lowering at x=28 percent of image width. At native 2048x768: top x=566,y=625; tip x=602,y=741 at the horizon. A sinuous S-shaped very narrow rope funnel, top width about 12 pixels tapering to 3 pixels, small faint dust plume at horizon, photorealistic and atmospheric, connected to existing cloud underside. Limit all changes to x=520..650,y=604..752. No other tornadoes, lightning, ground, objects or text. Preserve everything outside that small region exactly."
+    },
+    {
+      "target": "sources/storm3_generated_a.png",
+      "prompt": "Use case: lighting-weather. Edit target is this storm sky panorama. Keep dimensions, every existing cloud and exposure unchanged. Add ONE distant broad cone tornado under the dark wall cloud around 77 percent image width. At native 2048x768: cloud attachment centered x=1565,y=631, broad funnel about 76 pixels wide at the top, tapering to 24 pixels at x=1590,y=739 at horizon. Substantial but distant cone, rough soft condensation edges, muted gray-brown dusty base, realistic diffuse storm daylight. Restrict all changes to x=1480..1670,y=602..752. No other tornadoes, no lightning, no terrain, objects or text. Preserve everything outside the specified region exactly."
+    }
+  ],
+  "seamRepair": {
+    "targets": [
+      "work/storm2_seam_target.png",
+      "work/storm3_seam_target.png"
+    ],
+    "prompt": "Use case: precise-object-edit. This is a 2048x768 sky panorama rolled horizontally so the 360-degree wrap seam is in the exact middle. Repair the central vertical join at x=1024: make clouds and horizon brightness flow naturally and continuously across x=820..1230, from top to bottom. Photorealistic cohesive storm clouds, no visible vertical line, band or mirror symmetry. Preserve all image content outside x=780..1270. Do not change the horizon around y=740. No tornado, no lightning, no objects, no terrain, no text. Same image size, colors and exposure. This repair will be locally blended into the original panorama."
+  },
+  "notes": "Pair 3 model placed the cone at U~0.69 rather than the prompted 0.77; mask and previews follow the inspected output. Pair 1 reuses original REQ_033 art; its prompts remain in that delivery."
+}

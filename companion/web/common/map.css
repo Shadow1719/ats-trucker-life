@@ -1,0 +1,48 @@
+.tlmap{position:relative;overflow:hidden;cursor:grab;background:#0b0e14;user-select:none;isolation:isolate}
+.tlmap:active{cursor:grabbing}
+.tlm-layer{position:absolute;inset:0;pointer-events:none} .tlm-layer img{position:absolute;width:256px;height:256px}
+.tlm-svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none} .tlm-svg polygon{pointer-events:auto}
+.tlm-pin{position:absolute;transform:translate(0,-50%);display:flex;align-items:center;gap:6px;white-space:nowrap;font:600 12px "Segoe UI",Inter,sans-serif;color:#fff;text-shadow:0 1px 3px #000}
+/* 0.80.0: only the mark on the point (it was the mark + the label, centered: the arrow half a label off) */
+.tlm-pin > .tlm-arrow{margin-left:-13px;flex:none}.tlm-pin > i{margin-left:-8px;flex:none}
+.tlm-pin i{display:block;width:12px;height:12px;border-radius:50%;border:2px solid #fff;background:#7AA7FF;box-shadow:0 0 0 3px rgba(0,0,0,.35)}
+.tlm-truck i{width:16px;height:16px;background:#4FE3A6;box-shadow:0 0 0 6px rgba(79,227,166,.25),0 0 18px #4FE3A6;animation:tlmp 1.6s infinite}
+.tlm-to i{background:#FF6B57} @keyframes tlmp{50%{box-shadow:0 0 0 12px rgba(79,227,166,.05),0 0 18px #4FE3A6}}
+.tlm-info{position:absolute;left:12px;top:12px;padding:6px 10px;border-radius:9px;background:rgba(0,0,0,.6);color:#eee;font:12.5px "Segoe UI",Inter,sans-serif}
+.tlm-attr{position:absolute;left:0;right:0;bottom:0;text-align:right;font:10px "Segoe UI",sans-serif;color:#aaa;background:rgba(0,0,0,.45);padding:2px 10px}
+.tlm-clouds{mix-blend-mode:screen;opacity:.55;filter:grayscale(1) contrast(1.8) brightness(.8)}
+/* 0.74.25.36: Meteosat's greys are darker than GOES's - brought near them so the seams over the oceans fade */
+.tlm-clouds img.tlm-eum{filter:contrast(.85) brightness(1.3)}
+.tlm-water{font:italic 12px "Segoe UI",sans-serif;fill:#b9e7ff;stroke:#15212d;stroke-width:3px;paint-order:stroke;stroke-linejoin:round}
+.tlm-layer{transition:filter 1s ease,opacity 1s ease}
+.tlm-bar{position:absolute;left:12px;top:44px;display:flex;gap:4px;padding:5px;border-radius:12px;background:rgba(15,18,24,.88);box-shadow:0 6px 18px rgba(0,0,0,.4);z-index:3}
+.tlm-bar button{width:34px;height:32px;border-radius:9px;border:0;background:transparent;color:#cfd6e0;font-size:16px;cursor:pointer}
+.tlm-bar button.on{background:#FFB547;color:#111} .tlm-bar button:hover{background:rgba(255,255,255,.08)} .tlm-bar button.on:hover{background:#ffc66e}
+.tlm-sep{width:1px;background:rgba(255,255,255,.15);margin:4px 2px}
+.tlm-legend{position:absolute;left:12px;bottom:26px;display:flex;gap:12px;padding:6px 10px;border-radius:9px;background:rgba(15,18,24,.8);font:12px "Segoe UI",Inter,sans-serif;color:#e8ecf1}
+.tlm-legend:empty{display:none} .tlm-legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+
+/* 0.59: severe weather alert (all web looks) */
+#tl-alert { position: fixed; inset: 0; z-index: 9999; display: grid; place-items: center; background: rgba(20, 0, 0, .55); }
+#tl-alert .tla-box { max-width: min(560px, calc(100vw - 32px)); background: #b3121f; color: #fff; border-radius: 14px;
+  padding: 22px 24px; box-shadow: 0 20px 60px rgba(0, 0, 0, .5); font: 15px/1.45 system-ui, "Segoe UI", sans-serif;
+  animation: tla-pulse 1.2s ease-in-out 3; }
+#tl-alert .tla-t { font-weight: 800; font-size: 18px; letter-spacing: .02em; }
+#tl-alert .tla-b { margin-top: 10px; }
+#tl-alert .tla-s { margin-top: 10px; font-size: 12px; color: #ffd7d9; }
+#tl-alert .tla-ok { float: right; margin-top: 14px; background: #fff; color: #b3121f; border: 0; border-radius: 8px;
+  padding: 7px 26px; font-weight: 800; cursor: pointer; }
+@keyframes tla-pulse { 50% { box-shadow: 0 0 0 8px rgba(255, 60, 60, .45), 0 20px 60px rgba(0, 0, 0, .5); } }
+.tlm-arrow{width:26px;height:26px;overflow:visible;filter:drop-shadow(0 0 6px rgba(79,227,166,.7)) drop-shadow(0 1px 2px #000)}
+.tlm-arrow path{fill:#4FE3A6;stroke:#fff;stroke-width:2;stroke-linejoin:round}
+
+/* 0.74.26: wind / temperature (NOAA GFS) */
+.tlm-canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;display:none}
+.tlm-temp{opacity:.85}   /* 2026-11-03: over the terrain's relief, blended (map.js) - the MSN look: the land shows through */
+.tlm-outlined{filter:drop-shadow(0 0 1px #000) drop-shadow(0 0 1px #000) drop-shadow(0 0 2px rgba(0,0,0,.8))}   /* the names, outlined */
+.tlm-tip{position:absolute;display:none;z-index:4;pointer-events:none;padding:3px 8px;border-radius:6px;background:rgba(10,12,16,.85);
+  color:#fff;font:600 12px "Segoe UI",Inter,sans-serif;white-space:nowrap;box-shadow:0 2px 8px rgba(0,0,0,.4)}
+.tlm-tscale{position:relative;display:inline-block;width:220px;height:26px}
+.tlm-tscale b{position:absolute;left:0;right:0;top:2px;height:8px;border-radius:4px}
+.tlm-tscale em{position:absolute;top:12px;transform:translateX(-50%);font-style:normal;font-size:10.5px;color:#e8ecf1}
+.tlm-wnote{color:#cfd6e0;font-size:11.5px}

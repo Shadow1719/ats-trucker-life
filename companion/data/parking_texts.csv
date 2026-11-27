@@ -1,0 +1,61 @@
+kind,title,text
+lot_full,No Room,Lot is full. Try the {next} in {dist}.
+lot_full,Full Tonight,No spaces here; the {next} is {dist} away.
+lot_full,Keep Rolling,This lot is packed. The {next} is {dist} ahead.
+lot_full,Parking Update,"No open spots. Head for the {next}, {dist} from here."
+lot_full,Try Another Stop,"Full lot. Your next option, the {next}, is {dist}."
+lot_full,No Open Spaces,The lot is full; the {next} is about {dist} away.
+lot_full,Next Option,Parking’s gone here. A {next} is {dist} along.
+lot_full,Lot At Capacity,No room tonight. The {next} is {dist} down the road.
+lot_full,Move Along,This stop is full. Try the {next} after {dist}.
+lot_full,Find A Spot,No parking left. The {next} is your next try at {dist}.
+lot_full,Space Check,Every spot is taken; the {next} is {dist} ahead.
+lot_full,Onward,This lot filled up. You can try the {next} in {dist}.
+lot_full,Parking’s Full,No spaces available. The {next} is roughly {dist} away.
+lot_full,Another Choice,This stop is full; the {next} is waiting {dist} ahead.
+lot_full,Keep Moving,No opening here. There’s a {next} in {dist}.
+lot_full,Spot Not Found,Lot’s full. Your map shows a {next} {dist} away.
+lot_full,Full Lot,Nothing open here. The next {next} is {dist} out.
+lot_full,Route Update,"This lot has filled. Continue to the {next}, {dist} away."
+lot_full,Parking’s Gone,No spots left; try a {next} about {dist} from here.
+lot_full,No Vacancy,This stop is packed. The {next} is {dist} farther on.
+lot_full,Next Stop,No space at this lot. A {next} is {dist} ahead.
+lot_full,Try Down The Road,All spots are taken. The {next} is {dist} away.
+lot_full,Stop Is Full,"You’ll need another option: the {next}, {dist} ahead."
+lot_full,Space Update,No legal spots remain. Try the {next} in {dist}.
+lot_full,Parking Alert,"This lot is full; your next choice is the {next}, {dist} away."
+lot_filling,Few Spots Left,Only a handful of spaces remain.
+lot_filling,Getting Busy,The lot is filling up as you arrive.
+lot_filling,Arrive Soon,A few spots are still open right now.
+lot_filling,Limited Parking,Space is getting tight at this stop.
+lot_filling,Nearly Full,The lot has just a little room left.
+lot_filling,Busy Lot,Several trucks are pulling in; spots are dwindling.
+lot_filling,Space Check,"Parking is limited, but not gone yet."
+lot_filling,Move Quick,A few openings remain in the lot.
+lot_filling,Filling Fast,The open spaces are going quickly.
+lot_filling,Almost Packed,You’re arriving as the lot gets busy.
+lot_filling,Parking Update,"There’s still room, though not much."
+lot_filling,Heads Up,This stop is close to capacity.
+lot_filling,Last Openings,Only a few spaces show as available.
+lot_filling,Busy Arrival,The lot is filling while you pull in.
+lot_filling,Room For Now,Some parking remains; expect a crowded lot.
+illegal_warning,Unsafe Parking,This spot is marked no parking.
+illegal_warning,Move To A Lot,You’re stopped in a restricted area.
+illegal_warning,Parking Notice,This location is not a legal parking space.
+illegal_warning,Restricted Spot,Move to a designated truck space.
+illegal_warning,No Parking Here,This shoulder is not for overnight parking.
+illegal_warning,Find Legal Parking,You’re in a prohibited spot.
+illegal_warning,Safety Alert,This ramp is not a designated parking area.
+illegal_warning,Parking Violation,Your current spot is marked restricted.
+illegal_warning,Location Warning,Choose a legal space before resting.
+illegal_warning,Please Relocate,Move the truck to an approved parking area.
+ticket,Ticket Issued,A parking citation was added to your record.
+ticket,Citation Received,You received a ticket for this parking spot.
+ticket,Parking Fine,A citation is now listed in your expenses.
+ticket,Notice On Truck,A ticket was issued while you were parked.
+ticket,Violation Recorded,The parking citation has been added.
+ticket,Ticket Added,Your stop resulted in a parking ticket.
+ticket,Citation Alert,A parking fine was added to your balance.
+ticket,Parking Citation,You’ve been cited for this parking location.
+ticket,Fine Recorded,The app has added a parking ticket.
+ticket,Ticket Notice,A citation was issued during your rest.

@@ -1,0 +1,32 @@
+build/
+bin/
+obj/
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.pdb
+*.dll
+*.exe
+*.log
+runtime/
+data/local/
+saves/
+backups/
+
+__pycache__/
+*.pyc
+dist/
+*.spec.bak
+
+
+# test runs that copied scene voices from the NAS into the work folder
+/knock_audio/
+version_info.txt
+
+# 0.74.25.54: marks the sandbox development folder (updater.is_dev_tree) - never shipped
+/.dev_source
+
+# Generated locally from the player's game; never distribute.
+companion/data/cabin_catalog.json

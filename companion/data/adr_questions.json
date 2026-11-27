@@ -1,0 +1,77 @@
+{
+ "about": "ADR course test (the maintainer 2026-11-07: 1-2-3 real questions with choices; a wrong answer fails it). US hazmat rules (49 CFR) as a driver learns them for the hazmat endorsement. 'right' = the index of the right answer before the shuffle.",
+ "general": [
+  {"q": "How many placards must a vehicle with placarded hazardous materials show?",
+   "a": ["Four - front, rear and each side", "Two - front and rear", "One, on the rear"], "right": 0},
+  {"q": "While you drive, where must the shipping papers be?",
+   "a": ["Within your reach with the seat belt on, or in the driver's door pouch", "In the sleeper, in a locked box", "With the cargo, in the trailer"], "right": 0},
+  {"q": "You leave the cab. Where do the shipping papers go?",
+   "a": ["On the driver's seat or in the driver's door pouch", "With you, in your pocket", "In the glove box, locked"], "right": 0},
+  {"q": "A hazardous material entry on the shipping paper must give...",
+   "a": ["The UN number, the proper shipping name, the hazard class and the packing group", "Only the shipper's phone number", "The weight of the whole load only"], "right": 0},
+  {"q": "What is the Emergency Response Guidebook (ERG) for?",
+   "a": ["Helping responders identify the material and act in the first minutes of an incident", "Planning a hazmat route", "Calculating how much you may load"], "right": 0}
+ ],
+ "classes": {
+  "1": [
+   {"q": "Within how many feet of a vehicle carrying explosives must nobody smoke?",
+    "a": ["25 feet", "5 feet", "There is no rule"], "right": 0},
+   {"q": "Loading Division 1.1, 1.2 or 1.3 explosives, the engine must be...",
+    "a": ["Stopped", "Running, to keep the air pressure up", "Idling with the parking brake off"], "right": 0},
+   {"q": "Before loading Division 1.1 - 1.3 explosives, the cargo space floor must...",
+    "a": ["Have a lining with no exposed metal that could make sparks", "Be wet", "Have the ventilation closed"], "right": 0},
+   {"q": "A vehicle with Division 1.1 - 1.3 explosives, outside a safe haven, must be...",
+    "a": ["Attended at all times", "Left locked at a truck stop overnight", "Parked next to a building to hide it"], "right": 0}
+  ],
+  "2": [
+   {"q": "Division 2.1 is...",
+    "a": ["Flammable gas", "Poison gas", "Non-flammable gas"], "right": 0},
+   {"q": "Division 2.3 is...",
+    "a": ["Poison gas", "Flammable gas", "Non-flammable gas"], "right": 0},
+   {"q": "What color is the placard for a non-flammable gas (Division 2.2)?",
+    "a": ["Green", "Red", "Yellow"], "right": 0},
+   {"q": "Compressed gas cylinders without a rack must be loaded...",
+    "a": ["Upright or braced lying down, so they cannot roll or fall", "Loose, so they can move with the load", "Stacked on top of other cargo"], "right": 0}
+  ],
+  "3": [
+   {"q": "A flammable liquid (Class 3) has a flash point of...",
+    "a": ["60 C (140 F) or less", "Over 93 C (200 F)", "Any temperature - all liquids are Class 3"], "right": 0},
+   {"q": "Unloading a cargo tank of flammable liquid, who must watch it?",
+    "a": ["A qualified person within 25 feet who can see the tank", "Nobody - the valves close by themselves", "The receiver, from the office"], "right": 0},
+   {"q": "Before fuel or a flammable liquid moves in or out of a tank, the tank must be...",
+    "a": ["Bonded and grounded", "Painted red", "Fully emptied of air"], "right": 0},
+   {"q": "The identification number for gasoline is...",
+    "a": ["1203", "1005", "1993"], "right": 0}
+  ],
+  "4": [
+   {"q": "Division 4.3 means...",
+    "a": ["Dangerous when wet", "Spontaneously combustible", "A flammable solid"], "right": 0},
+   {"q": "Division 4.2 means...",
+    "a": ["Spontaneously combustible", "Dangerous when wet", "An oxidizer"], "right": 0},
+   {"q": "What color is the Dangerous When Wet (Division 4.3) placard?",
+    "a": ["Blue", "Green", "White and black"], "right": 0},
+   {"q": "The Division 4.1 flammable solid placard has...",
+    "a": ["Red and white vertical stripes", "A yellow top and a white bottom", "A plain orange field"], "right": 0}
+  ],
+  "6": [
+   {"q": "Division 6.1 is...",
+    "a": ["Poisonous (toxic) material", "Infectious substances", "Radioactive material"], "right": 0},
+   {"q": "Division 6.2 is...",
+    "a": ["Infectious substances", "Poisonous material", "Corrosive material"], "right": 0},
+   {"q": "May you carry a Division 6.1 poison in the same vehicle as food for people or animals?",
+    "a": ["No - poisons stay away from foodstuffs", "Yes, if the food is boxed", "Yes, if the trip is short"], "right": 0},
+   {"q": "A poison that is dangerous to breathe is marked...",
+    "a": ["Inhalation Hazard", "Keep Dry", "This Side Up only"], "right": 0}
+  ],
+  "8": [
+   {"q": "Class 8 is...",
+    "a": ["Corrosive material", "Explosives", "Poison gas"], "right": 0},
+   {"q": "The corrosive (Class 8) placard is...",
+    "a": ["White on top, black on the bottom", "All red", "Blue with a flame"], "right": 0},
+   {"q": "Carboys of nitric acid may be loaded...",
+    "a": ["Never above other cargo, and never more than two high", "On top of any cargo", "Five high, if strapped"], "right": 0},
+   {"q": "A corrosive liquid splashes on your skin. First...",
+    "a": ["Flush it with plenty of water", "Wipe it with a dry rag and drive on", "Cover it with a bandage"], "right": 0}
+  ]
+ }
+}

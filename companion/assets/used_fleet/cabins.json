@@ -1,0 +1,2684 @@
+{
+  "schema": 1,
+  "source_branch": "wip/0.55.12-handoff",
+  "source_commit": "06923a34ceb6f6112fbaca16ca352ac8fadd4bee",
+  "entries": [
+    {
+      "model": "volvo.vnl2025",
+      "cabin": "42m.volvo.vnl2025.cabin",
+      "key": "c2958cbcec",
+      "status": "plain only",
+      "reason": "Paint UV aliases 0/1/2 are not a single unambiguous stream",
+      "uv_source": "dlc_volvo_vnl2025.scs:/vehicle/truck/volvo_vnl2025/cabin/s42m.pmg",
+      "model_sha256": "adce4d1bab4d8d9876f82fbf57d74af9be94e066f131ee34865af3fa1b6e9cca",
+      "geometry_sha256": "a19e59e50c9f6845d0ca290e921d559f064df1138919b10c23fce714c612c00e",
+      "alternate_uvset": false,
+      "variants": {}
+    },
+    {
+      "model": "volvo.vnl2025",
+      "cabin": "74h.volvo.vnl2025.cabin",
+      "key": "112e41fc7a",
+      "status": "plain only",
+      "reason": "Paint UV aliases 0/1/2 are not a single unambiguous stream",
+      "uv_source": "dlc_volvo_vnl2025.scs:/vehicle/truck/volvo_vnl2025/cabin/s74h.pmg",
+      "model_sha256": "ecd26208b4d5b32674e40837aa3e1260b4c30621ffac4f5ec1ff2a8e0d126721",
+      "geometry_sha256": "97dfdf733451fb8b01a299ad8ed3e1afc1d4409f720a22a82b25c2fbe3de445a",
+      "alternate_uvset": false,
+      "variants": {}
+    },
+    {
+      "model": "volvo.vnl2025",
+      "cabin": "74m.volvo.vnl2025.cabin",
+      "key": "a29b197379",
+      "status": "plain only",
+      "reason": "Paint UV aliases 0/1/2 are not a single unambiguous stream",
+      "uv_source": "dlc_volvo_vnl2025.scs:/vehicle/truck/volvo_vnl2025/cabin/s74m.pmg",
+      "model_sha256": "91ec85b74a8ac0ae8d27eab901fa8917529b826ae67dd984b68418a4381bb291",
+      "geometry_sha256": "c4cf8b21108a4b97bec97307cb219584675f903c4554f0996e6ee92e9ded44b3",
+      "alternate_uvset": false,
+      "variants": {}
+    },
+    {
+      "model": "freightliner.cascadia2019",
+      "cabin": "day.freightliner.cascadia2019.cabin",
+      "key": "8b5c3ec07a",
+      "status": "ok",
+      "reason": "",
+      "uv_source": "dlc_freightliner_cascadia2019.scs:/vehicle/truck/freightliner_cascadia2019/cabin/dc.pmg",
+      "model_sha256": "1a4ba3f24728cae56c6838637105492540f1590f59e47744589a6b72b5ef5bad",
+      "geometry_sha256": "7a052b64d8d1bf44facd4e3866ec9689f1f645902e8b0d1fc9948aa9bdbe04b9",
+      "alternate_uvset": false,
+      "variants": {
+        "ghost": {
+          "file": "cabins/8b5c3ec07a/ghost.dds",
+          "sha256": "3cf4dfb7194dda77b6e4b5356a09f0ac7345bbe021d047a0671b65259e30a943",
+          "name": "Silt Lantern Haulage",
+          "design": {
+            "name": "Silt Lantern Haulage",
+            "layout": "sunburst",
+            "palette": 0,
+            "emblem": 0,
+            "wear": "sun-bleached enamel",
+            "seed": 598548070522,
+            "serial": 0,
+            "design_id": "fleet-000"
+          }
+        },
+        "orange": {
+          "file": "cabins/8b5c3ec07a/orange.dds",
+          "sha256": "bc3749b4595a6969322651758a01aea0c80929bf2441275fbf81699e657fa106",
+          "name": "Dust Compass Cartage",
+          "design": {
+            "name": "Dust Compass Cartage",
+            "layout": "scalloped belt",
+            "palette": 5,
+            "emblem": 5,
+            "wear": "retired decal ghosts",
+            "seed": 598548070623,
+            "serial": 1,
+            "design_id": "fleet-001"
+          }
+        },
+        "blue": {
+          "file": "cabins/8b5c3ec07a/blue.dds",
+          "sha256": "5533e316abea15463d48cbc88338e3928d848c039ffce849596818ea57b8fe2c",
+          "name": "Amber Needle Freight",
+          "design": {
+            "name": "Amber Needle Freight",
+            "layout": "orbit sweep",
+            "palette": 10,
+            "emblem": 0,
+            "wear": "dust tide",
+            "seed": 598548070724,
+            "serial": 2,
+            "design_id": "fleet-002"
+          }
+        },
+        "rust": {
+          "file": "cabins/8b5c3ec07a/rust.dds",
+          "sha256": "3ff0dcc5faf2721efc47d294080aa6548a075e93c959161b7f19db774655ff2b",
+          "name": "Unmarked Silt oxide",
+          "design": {
+            "name": "Unmarked Silt oxide",
+            "layout": "unbranded",
+            "palette": 2,
+            "emblem": -1,
+            "wear": "sun-bleached enamel",
+            "seed": 598548070829,
+            "serial": 3,
+            "design_id": "oxide-8b5c3ec07a"
+          }
+        }
+      },
+      "uv_aliases": [
+        0,
+        1,
+        2
+      ],
+      "resolution": 1024
+    },
+    {
+      "model": "freightliner.cascadia2024",
+      "cabin": "day.freightliner.cascadia2024.cabin",
+      "key": "ea745241e9",
+      "status": "ok",
+      "reason": "",
+      "uv_source": "dlc_freightliner_cascadia2024.scs:/vehicle/truck/freightliner_cascadia2024/cabin/dc.pmg",
+      "model_sha256": "cfb7141ce322e8d3bb216b62c2bd4458da2a68c0274d937b5ac5d311ce146f13",
+      "geometry_sha256": "86813948d8efe52879940dc8ff58ba0b9ed208b14b575db0e27cf10caa96defa",
+      "alternate_uvset": false,
+      "variants": {
+        "ghost": {
+          "file": "cabins/ea745241e9/ghost.dds",
+          "sha256": "3ba57b8cbfb8dca56caf558c4010207c39ebb831159e94f4410a0802bc26f6be",
+          "name": "Coyote Meridian Haulage",
+          "design": {
+            "name": "Coyote Meridian Haulage",
+            "layout": "contour waves",
+            "palette": 7,
+            "emblem": 3,
+            "wear": "salt freckles",
+            "seed": 1006973895145,
+            "serial": 3,
+            "design_id": "fleet-003"
+          }
+        },
+        "orange": {
+          "file": "cabins/ea745241e9/orange.dds",
+          "sha256": "7d1d1185be81a983f6f723933319e60792fb3a41c0ae21dd782a6b81903afd83",
+          "name": "Fennel Comet Cartage",
+          "design": {
+            "name": "Fennel Comet Cartage",
+            "layout": "sawtooth",
+            "palette": 0,
+            "emblem": 8,
+            "wear": "oxidized edge runs",
+            "seed": 1006973895246,
+            "serial": 4,
+            "design_id": "fleet-004"
+          }
+        },
+        "blue": {
+          "file": "cabins/ea745241e9/blue.dds",
+          "sha256": "45cbbdf4e0babcb179693c32bcfa6e68941b22f77c866af225addf2e5b97d51f",
+          "name": "Cobalt Tern Freight",
+          "design": {
+            "name": "Cobalt Tern Freight",
+            "layout": "stepped sash",
+            "palette": 5,
+            "emblem": 3,
+            "wear": "patch-primer repairs",
+            "seed": 1006973895347,
+            "serial": 5,
+            "design_id": "fleet-005"
+          }
+        },
+        "rust": {
+          "file": "cabins/ea745241e9/rust.dds",
+          "sha256": "c35391edfa747dd3b1628c2c7ae470cd6524372bd369f3522cf834dd2e02db85",
+          "name": "Unmarked Coyote oxide",
+          "design": {
+            "name": "Unmarked Coyote oxide",
+            "layout": "unbranded",
+            "palette": 7,
+            "emblem": -1,
+            "wear": "salt freckles",
+            "seed": 1006973895452,
+            "serial": 6,
+            "design_id": "oxide-ea745241e9"
+          }
+        }
+      },
+      "uv_aliases": [
+        0,
+        1,
+        2
+      ],
+      "resolution": 1024
+    },
+    {
+      "model": "intnational.9900i",
+      "cabin": "day.intnational.9900i.cabin",
+      "key": "a6bcb8dc16",
+      "status": "plain only",
+      "reason": "Paint UV extends outside the unit atlas; tiling requires manual review",
+      "uv_source": "dlc_international_9900i.scs:/vehicle/truck/intnational_9900i/cabin/day.pmg",
+      "model_sha256": "596fe8b97000adb2b1057f0a3bb2931c58dc74c16eb3fcbdd30891c1651185bd",
+      "geometry_sha256": "9c369eb487516c11a7bcca5d0dd9e0fe654edf8c13c690004bc3b45dd6675e88",
+      "alternate_uvset": false,
+      "variants": {}
+    },
+    {
+      "model": "intnational.lonestar",
+      "cabin": "day.intnational.lonestar.cabin",
+      "key": "522d1e5d2e",
+      "status": "ok",
+      "reason": "",
+      "uv_source": "dlc_international_lonestar.scs:/vehicle/truck/intnational_lonestar/cabin/day.pmg",
+      "model_sha256": "884b9d8fadc596b8a4947ec708fdd6c49b3c7d8e5ea244e2824c0e4a5fe8449a",
+      "geometry_sha256": "913cc19568c4a3943cec595f78bbcdf7aaa2e711ad3f8371f2f8989e01a763b2",
+      "alternate_uvset": false,
+      "variants": {
+        "ghost": {
+          "file": "cabins/522d1e5d2e/ghost.dds",
+          "sha256": "9be85110e4970e96264d1f0271fea92356ae87842ede52afb72d0742fb70f663",
+          "name": "Bramble Relay Haulage",
+          "design": {
+            "name": "Bramble Relay Haulage",
+            "layout": "crown pinstripes",
+            "palette": 2,
+            "emblem": 6,
+            "wear": "retired decal ghosts",
+            "seed": 352944282926,
+            "serial": 6,
+            "design_id": "fleet-006"
+          }
+        },
+        "orange": {
+          "file": "cabins/522d1e5d2e/orange.dds",
+          "sha256": "a78b2edf1182d09f0b8b60ef0de438d15db5da913f871c62eb7d7bc4e47d1c7a",
+          "name": "Ochre Current Cartage",
+          "design": {
+            "name": "Ochre Current Cartage",
+            "layout": "twin rails",
+            "palette": 7,
+            "emblem": 1,
+            "wear": "dust tide",
+            "seed": 352944283027,
+            "serial": 7,
+            "design_id": "fleet-007"
+          }
+        },
+        "blue": {
+          "file": "cabins/522d1e5d2e/blue.dds",
+          "sha256": "f8416295ced7b5ad1f4a137f792b393a8d610514d9e0603c886fb5cab59e671a",
+          "name": "Iron Marigold Freight",
+          "design": {
+            "name": "Iron Marigold Freight",
+            "layout": "racing blocks",
+            "palette": 0,
+            "emblem": 6,
+            "wear": "sun-bleached enamel",
+            "seed": 352944283128,
+            "serial": 8,
+            "design_id": "fleet-008"
+          }
+        },
+        "rust": {
+          "file": "cabins/522d1e5d2e/rust.dds",
+          "sha256": "34a674687a09af0e2f0983ff3d84b6d9ec40cb252967f498e5cb9cbf1bf1e57c",
+          "name": "Unmarked Bramble oxide",
+          "design": {
+            "name": "Unmarked Bramble oxide",
+            "layout": "unbranded",
+            "palette": 0,
+            "emblem": -1,
+            "wear": "retired decal ghosts",
+            "seed": 352944283233,
+            "serial": 9,
+            "design_id": "oxide-522d1e5d2e"
+          }
+        }
+      },
+      "uv_aliases": [
+        0,
+        1,
+        2
+      ],
+      "resolution": 1024
+    },
+    {
+      "model": "intnational.lt",
+      "cabin": "day.intnational.lt.cabin",
+      "key": "9ae06a81d1",
+      "status": "plain only",
+      "reason": "Paint UV aliases 0/1/2 are not a single unambiguous stream",
+      "uv_source": "dlc_international_lt.scs:/vehicle/truck/intnational_lt/cabin/day.pmg",
+      "model_sha256": "b9a9624c572ff0221ac790a36c0f443fb7d249ca9d3cb82737667911860e740f",
+      "geometry_sha256": "8cce33b5278d67f397878b95be05685c919fcfeb752251450029a04b9699dc5e",
+      "alternate_uvset": false,
+      "variants": {}
+    },
+    {
+      "model": "kenworth.t680_2022",
+      "cabin": "day.kenworth.t680_2022.cabin",
+      "key": "1e0573ad2d",
+      "status": "plain only",
+      "reason": "Paint UV aliases 0/1/2 are not a single unambiguous stream",
+      "uv_source": "dlc_kenworth_t680_2022.scs:/vehicle/truck/kenworth_t680_2022/cabin/dc.pmg",
+      "model_sha256": "a5a4c58e5c5b825edebea01d553201f3d48e1adb3c5cc9f1d18cbd2574d3a93f",
+      "geometry_sha256": "80a20ccc3090743fe28f75667ca2eb1983174791adabbd98b973c949f75d2d54",
+      "alternate_uvset": false,
+      "variants": {}
+    },
+    {
+      "model": "kenworth.w900",
+      "cabin": "day.kenworth.w900.cabin",
+      "key": "4af47467e5",
+      "status": "plain only",
+      "reason": "Paint UV aliases 0/1/2 are not a single unambiguous stream",
+      "uv_source": "dlc_kenworth_w900.scs:/vehicle/truck/kenworth_w900/cabin/daycab.pmg",
+      "model_sha256": "afdb3282009c2d248eeb6b8dcf98ea6ff20afd8d1d9e5343f34984315a09dbbb",
+      "geometry_sha256": "89a06d3a4b1e175b6cdebdb42857069d328ddfcc9fd36942ec0deffafc1f8c03",
+      "alternate_uvset": false,
+      "variants": {}
+    },
+    {
+      "model": "mack.anthem",
+      "cabin": "day.mack.anthem.cabin",
+      "key": "71559447eb",
+      "status": "ok",
+      "reason": "",
+      "uv_source": "dlc_mack_anthem.scs:/vehicle/truck/mack_anthem/cabin/cabin_dcb.pmg",
+      "model_sha256": "a7a12fefbd3cdb82cd523caf9ce958361d62a28f22bbba42a07238faed18900b",
+      "geometry_sha256": "5a4eeb97f7b8a80e45658d27db5c5b32b712ea5cf662a08851f68ccc466b2f18",
+      "alternate_uvset": false,
+      "variants": {
+        "ghost": {
+          "file": "cabins/71559447eb/ghost.dds",
+          "sha256": "ddd9a7cf3cead3b64aa7661d924f8ee31854c30ff2beade41146ee9ffaaf3305",
+          "name": "Quartz Heron Haulage",
+          "design": {
+            "name": "Quartz Heron Haulage",
+            "layout": "chevron fan",
+            "palette": 9,
+            "emblem": 9,
+            "wear": "oxidized edge runs",
+            "seed": 486767085547,
+            "serial": 9,
+            "design_id": "fleet-009"
+          }
+        },
+        "orange": {
+          "file": "cabins/71559447eb/orange.dds",
+          "sha256": "2aef9bba62b846c5250b91abaeb6ad02434305d1663b4295763a3157bb918528",
+          "name": "Hollow Larch Cartage",
+          "design": {
+            "name": "Hollow Larch Cartage",
+            "layout": "mountain cut",
+            "palette": 2,
+            "emblem": 4,
+            "wear": "patch-primer repairs",
+            "seed": 486767085648,
+            "serial": 10,
+            "design_id": "fleet-010"
+          }
+        },
+        "blue": {
+          "file": "cabins/71559447eb/blue.dds",
+          "sha256": "6d18b1b30eb83313457f458089599e48a065d04a8038abb81035a679a725c67d",
+          "name": "Fern Badger Freight",
+          "design": {
+            "name": "Fern Badger Freight",
+            "layout": "broken arrow",
+            "palette": 7,
+            "emblem": 9,
+            "wear": "salt freckles",
+            "seed": 486767085749,
+            "serial": 11,
+            "design_id": "fleet-011"
+          }
+        },
+        "rust": {
+          "file": "cabins/71559447eb/rust.dds",
+          "sha256": "c96ba7086bd8512a09548f2e8e2da37aea352c265d65192492da553ab7a49db0",
+          "name": "Unmarked Quartz oxide",
+          "design": {
+            "name": "Unmarked Quartz oxide",
+            "layout": "unbranded",
+            "palette": 5,
+            "emblem": -1,
+            "wear": "oxidized edge runs",
+            "seed": 486767085854,
+            "serial": 12,
+            "design_id": "oxide-71559447eb"
+          }
+        }
+      },
+      "uv_aliases": [
+        0,
+        1,
+        2
+      ],
+      "resolution": 1024
+    },
+    {
+      "model": "mack.pinnacle",
+      "cabin": "day.mack.pinnacle.cabin",
+      "key": "e880263f2f",
+      "status": "ok",
+      "reason": "",
+      "uv_source": "dlc_mack_pinnacle.scs:/vehicle/truck/mack_pinnacle/cabin/cabin_dcb.pmg",
+      "model_sha256": "4ec793a0ab4f9fbcc92220c3120789702feccb188edff91f781ef6ef24e56ca4",
+      "geometry_sha256": "1147c355da6720ef62592943373694ebca032133444932bf6224c8727eb1a412",
+      "alternate_uvset": false,
+      "variants": {
+        "ghost": {
+          "file": "cabins/e880263f2f/ghost.dds",
+          "sha256": "81cc44e34a3f71440dde60c3974a351f8b38f00b1810a0804a26ba1ac5c0c7b9",
+          "name": "Copper Orchard Haulage",
+          "design": {
+            "name": "Copper Orchard Haulage",
+            "layout": "orbit sweep",
+            "palette": 4,
+            "emblem": 2,
+            "wear": "dust tide",
+            "seed": 998582402863,
+            "serial": 12,
+            "design_id": "fleet-012"
+          }
+        },
+        "orange": {
+          "file": "cabins/e880263f2f/orange.dds",
+          "sha256": "d2dbd019618f45d28b6df0feefae166ac21b33140fd36d903f42cf84f3557277",
+          "name": "Juniper Crown Cartage",
+          "design": {
+            "name": "Juniper Crown Cartage",
+            "layout": "sunburst",
+            "palette": 9,
+            "emblem": 7,
+            "wear": "sun-bleached enamel",
+            "seed": 998582402964,
+            "serial": 13,
+            "design_id": "fleet-013"
+          }
+        },
+        "blue": {
+          "file": "cabins/e880263f2f/blue.dds",
+          "sha256": "3fd2025180019ff2fc146812693da46a84930eaabff6258bb3eb06040c42f976",
+          "name": "Saffron Drift Freight",
+          "design": {
+            "name": "Saffron Drift Freight",
+            "layout": "scalloped belt",
+            "palette": 2,
+            "emblem": 2,
+            "wear": "retired decal ghosts",
+            "seed": 998582403065,
+            "serial": 14,
+            "design_id": "fleet-014"
+          }
+        },
+        "rust": {
+          "file": "cabins/e880263f2f/rust.dds",
+          "sha256": "3cdd05d93e5a525252a9c137cf57146828dc45fefdec0d76c005ed0795f222d4",
+          "name": "Unmarked Copper oxide",
+          "design": {
+            "name": "Unmarked Copper oxide",
+            "layout": "unbranded",
+            "palette": 10,
+            "emblem": -1,
+            "wear": "dust tide",
+            "seed": 998582403170,
+            "serial": 15,
+            "design_id": "oxide-e880263f2f"
+          }
+        }
+      },
+      "uv_aliases": [
+        0,
+        1,
+        2
+      ],
+      "resolution": 1024
+    },
+    {
+      "model": "volvo.vnl2018",
+      "cabin": "day.volvo.vnl2018.cabin",
+      "key": "b323547aad",
+      "status": "ok",
+      "reason": "",
+      "uv_source": "dlc_volvo_vnl2018.scs:/vehicle/truck/volvo_vnl2018/cabin/day.pmg",
+      "model_sha256": "6d2cdca2b415ba92ce70085855317515471917a7118508041b15866410b76660",
+      "geometry_sha256": "988cd1f1e1c96988aa9621acd80fe9872dc7fb0cd9c9f04a7956b9f9aea4fd78",
+      "alternate_uvset": false,
+      "variants": {
+        "ghost": {
+          "file": "cabins/b323547aad/ghost.dds",
+          "sha256": "8ce01fd1ab1239a46413a256d621f5dace772cb683de6cbd4b26c2a97760d83c",
+          "name": "Tamarack Signal Haulage",
+          "design": {
+            "name": "Tamarack Signal Haulage",
+            "layout": "stepped sash",
+            "palette": 11,
+            "emblem": 5,
+            "wear": "patch-primer repairs",
+            "seed": 769391884973,
+            "serial": 15,
+            "design_id": "fleet-015"
+          }
+        },
+        "orange": {
+          "file": "cabins/b323547aad/orange.dds",
+          "sha256": "7ffa7f453caebf10337203e8779143ec211a2de380bb1258e40431b021504812",
+          "name": "Mica Jackrabbit Cartage",
+          "design": {
+            "name": "Mica Jackrabbit Cartage",
+            "layout": "contour waves",
+            "palette": 4,
+            "emblem": 0,
+            "wear": "salt freckles",
+            "seed": 769391885074,
+            "serial": 16,
+            "design_id": "fleet-016"
+          }
+        },
+        "blue": {
+          "file": "cabins/b323547aad/blue.dds",
+          "sha256": "921a339fd13beae13b03cb7074d41dcc516016444f58f4bb718c96831279452b",
+          "name": "Velvet Quarry Freight",
+          "design": {
+            "name": "Velvet Quarry Freight",
+            "layout": "sawtooth",
+            "palette": 9,
+            "emblem": 5,
+            "wear": "oxidized edge runs",
+            "seed": 769391885175,
+            "serial": 17,
+            "design_id": "fleet-017"
+          }
+        },
+        "rust": {
+          "file": "cabins/b323547aad/rust.dds",
+          "sha256": "d26218271fff780d21a3cc67d5ca749f534614f5b2c756c5716b7f32b8fdfdc9",
+          "name": "Unmarked Tamarack oxide",
+          "design": {
+            "name": "Unmarked Tamarack oxide",
+            "layout": "unbranded",
+            "palette": 3,
+            "emblem": -1,
+            "wear": "patch-primer repairs",
+            "seed": 769391885280,
+            "serial": 18,
+            "design_id": "oxide-b323547aad"
+          }
+        }
+      },
+      "uv_aliases": [
+        0,
+        1,
+        2
+      ],
+      "resolution": 1024
+    },
+    {
+      "model": "volvo.vnr_e",
+      "cabin": "day.volvo.vnr_e.cabin",
+      "key": "e3667c325c",
+      "status": "plain only",
+      "reason": "Paint UV aliases 0/1/2 are not a single unambiguous stream",
+      "uv_source": "dlc_volvo_vnr_e.scs:/vehicle/truck/volvo_vnr_e/cabin/day.pmg",
+      "model_sha256": "ccf09f20ebbac9c082a2ef91808eb34ffa8204f485abef05a249ebbba0826535",
+      "geometry_sha256": "ebefc2f6ec749a5c2bfa0429de78de03942a345a2d81c01638115ec3ae252cb2",
+      "alternate_uvset": false,
+      "variants": {}
+    },
+    {
+      "model": "westernstar.49x",
+      "cabin": "day.westernstar.49x.cabin",
+      "key": "5167b3bfc7",
+      "status": "ok",
+      "reason": "",
+      "uv_source": "dlc_westernstar_49x.scs:/vehicle/truck/westernstar_49x/cabin/day.pmg",
+      "model_sha256": "ac6bb51566dbf9de7d68cb853f45d0702d81e019ecb3f5a3fff110f9738674ad",
+      "geometry_sha256": "cbd333511172ddf5fcd39c332593682ad70111d60fb9c39ee66faa1ddaa353f2",
+      "alternate_uvset": false,
+      "variants": {
+        "ghost": {
+          "file": "cabins/5167b3bfc7/ghost.dds",
+          "sha256": "b5a5d1927902b24fbd08ab24a1729c074fef3140718816d3c5c1d20cb41e1bfd",
+          "name": "Dusk Kestrel Haulage",
+          "design": {
+            "name": "Dusk Kestrel Haulage",
+            "layout": "racing blocks",
+            "palette": 6,
+            "emblem": 8,
+            "wear": "sun-bleached enamel",
+            "seed": 349632184263,
+            "serial": 18,
+            "design_id": "fleet-018"
+          }
+        },
+        "orange": {
+          "file": "cabins/5167b3bfc7/orange.dds",
+          "sha256": "4101cb620656a1ada7c1f4a4a1c0c9e32090e424a9fc9730a8ede171fb0badb8",
+          "name": "Ember Causeway Cartage",
+          "design": {
+            "name": "Ember Causeway Cartage",
+            "layout": "crown pinstripes",
+            "palette": 11,
+            "emblem": 3,
+            "wear": "retired decal ghosts",
+            "seed": 349632184364,
+            "serial": 19,
+            "design_id": "fleet-019"
+          }
+        },
+        "blue": {
+          "file": "cabins/5167b3bfc7/blue.dds",
+          "sha256": "cea84a5f12a2e4f77910152f47664af7356b5e5686a984e02b6a3b136255d277",
+          "name": "Willow Circuit Freight",
+          "design": {
+            "name": "Willow Circuit Freight",
+            "layout": "twin rails",
+            "palette": 4,
+            "emblem": 8,
+            "wear": "dust tide",
+            "seed": 349632184465,
+            "serial": 20,
+            "design_id": "fleet-020"
+          }
+        },
+        "rust": {
+          "file": "cabins/5167b3bfc7/rust.dds",
+          "sha256": "1d9704154df8ba6bf756e1f1b006dbfee4427f0ca53239001e8b5a64866d510a",
+          "name": "Unmarked Dusk oxide",
+          "design": {
+            "name": "Unmarked Dusk oxide",
+            "layout": "unbranded",
+            "palette": 8,
+            "emblem": -1,
+            "wear": "sun-bleached enamel",
+            "seed": 349632184570,
+            "serial": 21,
+            "design_id": "oxide-5167b3bfc7"
+          }
+        }
+      },
+      "uv_aliases": [
+        0,
+        1,
+        2
+      ],
+      "resolution": 1024
+    },
+    {
+      "model": "westernstar.5700xe",
+      "cabin": "day.westernstar.5700xe.cabin",
+      "key": "45cee92b96",
+      "status": "ok",
+      "reason": "",
+      "uv_source": "dlc_westernstar_5700xe.scs:/vehicle/truck/westernstar_5700xe/cabin/day.pmg",
+      "model_sha256": "e508658c362c1e2d42a1560054c7421a490d4e87e98d99e5c3e3d24dbff0fa84",
+      "geometry_sha256": "1266eaa5adae97a90f2827c99ec5056bf9f3951e0a4d8a17bd703e57e54a6603",
+      "alternate_uvset": false,
+      "variants": {
+        "ghost": {
+          "file": "cabins/45cee92b96/ghost.dds",
+          "sha256": "41a990375bada5e9ce1bb4c73a7e75c4882f0afd8baa8b3165ae96b7ef735bec",
+          "name": "Cinder Atlas Haulage",
+          "design": {
+            "name": "Cinder Atlas Haulage",
+            "layout": "broken arrow",
+            "palette": 1,
+            "emblem": 1,
+            "wear": "salt freckles",
+            "seed": 299824130966,
+            "serial": 21,
+            "design_id": "fleet-021"
+          }
+        },
+        "orange": {
+          "file": "cabins/45cee92b96/orange.dds",
+          "sha256": "a7a0007e17a353350c754e8f081c1b22696cda39cade924c19835ae7315ae4a0",
+          "name": "Silver Saguaro Cartage",
+          "design": {
+            "name": "Silver Saguaro Cartage",
+            "layout": "chevron fan",
+            "palette": 6,
+            "emblem": 6,
+            "wear": "oxidized edge runs",
+            "seed": 299824131067,
+            "serial": 22,
+            "design_id": "fleet-022"
+          }
+        },
+        "blue": {
+          "file": "cabins/45cee92b96/blue.dds",
+          "sha256": "7aa847d0a4377d52f52670c35b1c262ad25c6baa8eea0380507379b937dbcd6b",
+          "name": "Silt Lantern Freight",
+          "design": {
+            "name": "Silt Lantern Freight",
+            "layout": "mountain cut",
+            "palette": 11,
+            "emblem": 1,
+            "wear": "patch-primer repairs",
+            "seed": 299824131168,
+            "serial": 23,
+            "design_id": "fleet-023"
+          }
+        },
+        "rust": {
+          "file": "cabins/45cee92b96/rust.dds",
+          "sha256": "71b57475229baa1269d146581154968e96e6308c77d1fcf28d0c534a9a87f419",
+          "name": "Unmarked Cinder oxide",
+          "design": {
+            "name": "Unmarked Cinder oxide",
+            "layout": "unbranded",
+            "palette": 1,
+            "emblem": -1,
+            "wear": "salt freckles",
+            "seed": 299824131273,
+            "serial": 24,
+            "design_id": "oxide-45cee92b96"
+          }
+        }
+      },
+      "uv_aliases": [
+        0,
+        1,
+        2
+      ],
+      "resolution": 1024
+    },
+    {
+      "model": "westernstar.57x",
+      "cabin": "day.westernstar.57x.cabin",
+      "key": "6e612150a9",
+      "status": "plain only",
+      "reason": "Paint UV aliases 0/1/2 are not a single unambiguous stream",
+      "uv_source": "dlc_westernstar_57x.scs:/vehicle/truck/westernstar_57x/cabin/dc.pmg",
+      "model_sha256": "d58e760699ce89501a7bc1f64f2de7436740772a27ff1d358a6b41164cae2973",
+      "geometry_sha256": "06c5baa01790fbd0f4ee443f19744b7d460fe6ef7393ffed4c0ab389824980dd",
+      "alternate_uvset": false,
+      "variants": {}
+    },
+    {
+      "model": "westernstar.49x",
+      "cabin": "daysb.westernstar.49x.cabin",
+      "key": "0b4da408b8",
+      "status": "ok",
+      "reason": "",
+      "uv_source": "dlc_westernstar_49x.scs:/vehicle/truck/westernstar_49x/cabin/day.pmg",
+      "model_sha256": "ac6bb51566dbf9de7d68cb853f45d0702d81e019ecb3f5a3fff110f9738674ad",
+      "geometry_sha256": "cbd333511172ddf5fcd39c332593682ad70111d60fb9c39ee66faa1ddaa353f2",
+      "alternate_uvset": false,
+      "variants": {
+        "ghost": {
+          "file": "cabins/0b4da408b8/ghost.dds",
+          "sha256": "2fa0cc13c337a3f5c26ee23b963fd0c4c2469a8bbd7939fc09620a169d984c28",
+          "name": "Blue Thistle Haulage",
+          "design": {
+            "name": "Blue Thistle Haulage",
+            "layout": "scalloped belt",
+            "palette": 8,
+            "emblem": 4,
+            "wear": "retired decal ghosts",
+            "seed": 48547236024,
+            "serial": 24,
+            "design_id": "fleet-024"
+          }
+        },
+        "orange": {
+          "file": "cabins/0b4da408b8/orange.dds",
+          "sha256": "108ad7df154392b22748b95e1df1ba641bff72e2bac498fab7d3789d4f7d316d",
+          "name": "Wren Hollow Cartage",
+          "design": {
+            "name": "Wren Hollow Cartage",
+            "layout": "orbit sweep",
+            "palette": 1,
+            "emblem": 9,
+            "wear": "dust tide",
+            "seed": 48547236125,
+            "serial": 25,
+            "design_id": "fleet-025"
+          }
+        },
+        "blue": {
+          "file": "cabins/0b4da408b8/blue.dds",
+          "sha256": "45e29f2684135abf0f3c0c520e95989b641141cf9ea31cdd931a732371d5f81d",
+          "name": "Coyote Meridian Freight",
+          "design": {
+            "name": "Coyote Meridian Freight",
+            "layout": "sunburst",
+            "palette": 6,
+            "emblem": 4,
+            "wear": "sun-bleached enamel",
+            "seed": 48547236226,
+            "serial": 26,
+            "design_id": "fleet-026"
+          }
+        },
+        "rust": {
+          "file": "cabins/0b4da408b8/rust.dds",
+          "sha256": "0993c48b7e73ad57e96ad4635bb00fad39aa5a1cdac91bb24d38c2f6de3f8f89",
+          "name": "Unmarked Blue oxide",
+          "design": {
+            "name": "Unmarked Blue oxide",
+            "layout": "unbranded",
+            "palette": 6,
+            "emblem": -1,
+            "wear": "retired decal ghosts",
+            "seed": 48547236331,
+            "serial": 27,
+            "design_id": "oxide-0b4da408b8"
+          }
+        }
+      },
+      "uv_aliases": [
+        0,
+        1,
+        2
+      ],
+      "resolution": 1024
+    },
+    {
+      "model": "volvo.vnl2025",
+      "cabin": "dc.volvo.vnl2025.cabin",
+      "key": "49890b5f65",
+      "status": "plain only",
+      "reason": "Paint UV aliases 0/1/2 are not a single unambiguous stream",
+      "uv_source": "dlc_volvo_vnl2025.scs:/vehicle/truck/volvo_vnl2025/cabin/dc.pmg",
+      "model_sha256": "759cbfee9d4580ff0671ed17766a0c32763ccbc9d68d6160b01dad7a94a39403",
+      "geometry_sha256": "b55d357d648b2f7a61b440f4b6b59b3645d361689d37c12749ea8f643051ee0a",
+      "alternate_uvset": false,
+      "variants": {}
+    },
+    {
+      "model": "kenworth.t680",
+      "cabin": "duty.kenworth.t680.cabin",
+      "key": "183576abaf",
+      "status": "plain only",
+      "reason": "Paint UV aliases 0/1/2 are not a single unambiguous stream",
+      "uv_source": "dlc_kenworth_t680.scs:/vehicle/truck/kenworth_t680/truck.pmg",
+      "model_sha256": "fd0692ee3677be7b79a95d4755b642d0b448837eebac6622f47586fe51b38368",
+      "geometry_sha256": "28fc9ed18c648c5d5b7f9fcac61fad83ad4db1601a828bdf288f56b093e97c5c",
+      "alternate_uvset": false,
+      "variants": {}
+    },
+    {
+      "model": "peterbilt.389",
+      "cabin": "duty.peterbilt.389.cabin",
+      "key": "dabe7c0306",
+      "status": "plain only",
+      "reason": "Paint UV aliases 0/1/2 are not a single unambiguous stream",
+      "uv_source": "dlc_peterbilt_389.scs:/vehicle/truck/peterbilt_389/truck.pmg",
+      "model_sha256": "e4fd244ef05d646f56902376e308777b1a111252842dfb82bf948bd90cfb73c6",
+      "geometry_sha256": "788a274cf813cf2782bdfff1990e8d31adf1e72bc0a96ebbb884d9032f3eeea1",
+      "alternate_uvset": false,
+      "variants": {}
+    },
+    {
+      "model": "peterbilt.579",
+      "cabin": "duty.peterbilt.579.cabin",
+      "key": "a3ed43aae7",
+      "status": "plain only",
+      "reason": "Paint UV aliases 0/1/2 are not a single unambiguous stream",
+      "uv_source": "dlc_peterbilt_579.scs:/vehicle/truck/peterbilt_579/truck.pmg",
+      "model_sha256": "25adb7adf2a674dc6006c04bb0e62626e4f612704ffd56b437d1f0ec1f5ed81b",
+      "geometry_sha256": "1b5a0440ad83c344a90e27b098725e2f87b34deaf0d7fdb3c51ed72ea1131698",
+      "alternate_uvset": false,
+      "variants": {}
+    },
+    {
+      "model": "volvo.vnl",
+      "cabin": "duty.volvo.vnl.cabin",
+      "key": "e55dcd5971",
+      "status": "plain only",
+      "reason": "Paint UV aliases 0/1/2 are not a single unambiguous stream",
+      "uv_source": "dlc_volvo_vnl.scs:/vehicle/truck/volvo_vnl/truck.pmg",
+      "model_sha256": "dcfce808d0b04661fc3edb1456dc1fcd7e123ded320b0b68dad6f427eb791881",
+      "geometry_sha256": "b3a780345bb2b6e5469a23e49123eca874e958ad393896da1839d122de38e293",
+      "alternate_uvset": false,
+      "variants": {}
+    },
+    {
+      "model": "kenworth.t680",
+      "cabin": "exclusive.kenworth.t680.cabin",
+      "key": "c2d30ede2c",
+      "status": "plain only",
+      "reason": "Paint UV aliases 0/1/2 are not a single unambiguous stream",
+      "uv_source": "dlc_kenworth_t680.scs:/vehicle/truck/kenworth_t680/truck.pmg",
+      "model_sha256": "fd0692ee3677be7b79a95d4755b642d0b448837eebac6622f47586fe51b38368",
+      "geometry_sha256": "28fc9ed18c648c5d5b7f9fcac61fad83ad4db1601a828bdf288f56b093e97c5c",
+      "alternate_uvset": false,
+      "variants": {}
+    },
+    {
+      "model": "peterbilt.389",
+      "cabin": "exclusive.peterbilt.389.cabin",
+      "key": "25d529361e",
+      "status": "plain only",
+      "reason": "Paint UV aliases 0/1/2 are not a single unambiguous stream",
+      "uv_source": "dlc_peterbilt_389.scs:/vehicle/truck/peterbilt_389/truck.pmg",
+      "model_sha256": "e4fd244ef05d646f56902376e308777b1a111252842dfb82bf948bd90cfb73c6",
+      "geometry_sha256": "788a274cf813cf2782bdfff1990e8d31adf1e72bc0a96ebbb884d9032f3eeea1",
+      "alternate_uvset": false,
+      "variants": {}
+    },
+    {
+      "model": "peterbilt.579",
+      "cabin": "exclusive.peterbilt.579.cabin",
+      "key": "3dc678e4e5",
+      "status": "plain only",
+      "reason": "Paint UV aliases 0/1/2 are not a single unambiguous stream",
+      "uv_source": "dlc_peterbilt_579.scs:/vehicle/truck/peterbilt_579/truck.pmg",
+      "model_sha256": "25adb7adf2a674dc6006c04bb0e62626e4f612704ffd56b437d1f0ec1f5ed81b",
+      "geometry_sha256": "1b5a0440ad83c344a90e27b098725e2f87b34deaf0d7fdb3c51ed72ea1131698",
+      "alternate_uvset": false,
+      "variants": {}
+    },
+    {
+      "model": "volvo.vnl",
+      "cabin": "exclusive.volvo.vnl.cabin",
+      "key": "47fdab21ee",
+      "status": "plain only",
+      "reason": "Paint UV aliases 0/1/2 are not a single unambiguous stream",
+      "uv_source": "dlc_volvo_vnl.scs:/vehicle/truck/volvo_vnl/truck.pmg",
+      "model_sha256": "dcfce808d0b04661fc3edb1456dc1fcd7e123ded320b0b68dad6f427eb791881",
+      "geometry_sha256": "b3a780345bb2b6e5469a23e49123eca874e958ad393896da1839d122de38e293",
+      "alternate_uvset": false,
+      "variants": {}
+    },
+    {
+      "model": "intnational.lonestar",
+      "cabin": "hirise.intnational.lonestar.cabin",
+      "key": "b971bd8615",
+      "status": "ok",
+      "reason": "",
+      "uv_source": "dlc_international_lonestar.scs:/vehicle/truck/intnational_lonestar/cabin/hirise.pmg",
+      "model_sha256": "f07503304ffcbd3a49819a3ce3e20b93b4845cb3a5f2696044d646f9378e9932",
+      "geometry_sha256": "8e3aad8a048e0901cafb09dee40330715f0b959820f0cd3681940934924b2642",
+      "alternate_uvset": false,
+      "variants": {
+        "ghost": {
+          "file": "cabins/b971bd8615/ghost.dds",
+          "sha256": "c94bb026e3a9a6bf9fb9bb023ce80e7958be1415d75d71a3ee174141c334ca21",
+          "name": "Garnet Switch Haulage",
+          "design": {
+            "name": "Garnet Switch Haulage",
+            "layout": "sawtooth",
+            "palette": 3,
+            "emblem": 7,
+            "wear": "oxidized edge runs",
+            "seed": 796477195797,
+            "serial": 27,
+            "design_id": "fleet-027"
+          }
+        },
+        "orange": {
+          "file": "cabins/b971bd8615/orange.dds",
+          "sha256": "1c827119d1eaf2f72a71dd035b6e1477d50bbaad2b129577ec8afea118190344",
+          "name": "Rust Petrel Cartage",
+          "design": {
+            "name": "Rust Petrel Cartage",
+            "layout": "stepped sash",
+            "palette": 8,
+            "emblem": 2,
+            "wear": "patch-primer repairs",
+            "seed": 796477195898,
+            "serial": 28,
+            "design_id": "fleet-028"
+          }
+        },
+        "blue": {
+          "file": "cabins/b971bd8615/blue.dds",
+          "sha256": "7b7e387ecefe7426f8b58754e3f20339ff1b73be8e21614687530b024386180c",
+          "name": "Bramble Relay Freight",
+          "design": {
+            "name": "Bramble Relay Freight",
+            "layout": "contour waves",
+            "palette": 1,
+            "emblem": 7,
+            "wear": "salt freckles",
+            "seed": 796477195999,
+            "serial": 29,
+            "design_id": "fleet-029"
+          }
+        },
+        "rust": {
+          "file": "cabins/b971bd8615/rust.dds",
+          "sha256": "1d56dc692df0386db68f1d8251901622e753978bc64af6b08416ded6ef5615f2",
+          "name": "Unmarked Garnet oxide",
+          "design": {
+            "name": "Unmarked Garnet oxide",
+            "layout": "unbranded",
+            "palette": 11,
+            "emblem": -1,
+            "wear": "oxidized edge runs",
+            "seed": 796477196104,
+            "serial": 30,
+            "design_id": "oxide-b971bd8615"
+          }
+        }
+      },
+      "uv_aliases": [
+        0,
+        1,
+        2
+      ],
+      "resolution": 1024
+    },
+    {
+      "model": "intnational.lt",
+      "cabin": "hirise.intnational.lt.cabin",
+      "key": "3680cd74f4",
+      "status": "plain only",
+      "reason": "Paint UV aliases 0/1/2 are not a single unambiguous stream",
+      "uv_source": "dlc_international_lt.scs:/vehicle/truck/intnational_lt/cabin/hirise.pmg",
+      "model_sha256": "8df8cf79d6e4e36d24a6c1a9bf4dd35de1a4d6b5cddff7f691f7302d2cb99e72",
+      "geometry_sha256": "a13b11893f506f81264f2c0f87e1b53a6f3c6b7ceb0fa5c5b06094e46933d82b",
+      "alternate_uvset": false,
+      "variants": {}
+    },
+    {
+      "model": "freightliner.cascadia2019",
+      "cabin": "s48.freightliner.cascadia2019.cabin",
+      "key": "a7dc6c945c",
+      "status": "ok",
+      "reason": "",
+      "uv_source": "dlc_freightliner_cascadia2019.scs:/vehicle/truck/freightliner_cascadia2019/cabin/sl_48.pmg",
+      "model_sha256": "9ecc83f0a22895611cb9beaa92b55d124cae0e2316aa19c4b4ef69660b610884",
+      "geometry_sha256": "c566b8445e3300e439ce7d1a32866a89c814a3e7670ca064389be1b197a23843",
+      "alternate_uvset": false,
+      "variants": {
+        "ghost": {
+          "file": "cabins/a7dc6c945c/ghost.dds",
+          "sha256": "2bead5fb4378fe3bf89e6c8e9b4b1d1b041d92df1d61d91fb0fb87eb726a4a76",
+          "name": "Alder Orbit Haulage",
+          "design": {
+            "name": "Alder Orbit Haulage",
+            "layout": "twin rails",
+            "palette": 10,
+            "emblem": 0,
+            "wear": "dust tide",
+            "seed": 720957641820,
+            "serial": 30,
+            "design_id": "fleet-030"
+          }
+        },
+        "orange": {
+          "file": "cabins/a7dc6c945c/orange.dds",
+          "sha256": "ebf884add1d679efc4bec757491e35bcd9a5064913515552f3ac82bae2125b27",
+          "name": "Marsh Sundial Cartage",
+          "design": {
+            "name": "Marsh Sundial Cartage",
+            "layout": "racing blocks",
+            "palette": 3,
+            "emblem": 5,
+            "wear": "sun-bleached enamel",
+            "seed": 720957641921,
+            "serial": 31,
+            "design_id": "fleet-031"
+          }
+        },
+        "blue": {
+          "file": "cabins/a7dc6c945c/blue.dds",
+          "sha256": "abfd856442a52310c97296e44a4db8c6edca8a4be9d495fa7797c0440cf161ed",
+          "name": "Quartz Heron Freight",
+          "design": {
+            "name": "Quartz Heron Freight",
+            "layout": "crown pinstripes",
+            "palette": 8,
+            "emblem": 0,
+            "wear": "retired decal ghosts",
+            "seed": 720957642022,
+            "serial": 32,
+            "design_id": "fleet-032"
+          }
+        },
+        "rust": {
+          "file": "cabins/a7dc6c945c/rust.dds",
+          "sha256": "7178207f76f6512fad309fd43364046ffe504ed84bdbce55800de09064af8cb5",
+          "name": "Unmarked Alder oxide",
+          "design": {
+            "name": "Unmarked Alder oxide",
+            "layout": "unbranded",
+            "palette": 4,
+            "emblem": -1,
+            "wear": "dust tide",
+            "seed": 720957642127,
+            "serial": 33,
+            "design_id": "oxide-a7dc6c945c"
+          }
+        }
+      },
+      "uv_aliases": [
+        0,
+        1,
+        2
+      ],
+      "resolution": 1024
+    },
+    {
+      "model": "freightliner.cascadia2024",
+      "cabin": "s48.freightliner.cascadia2024.cabin",
+      "key": "f4779c7bab",
+      "status": "ok",
+      "reason": "",
+      "uv_source": "dlc_freightliner_cascadia2024.scs:/vehicle/truck/freightliner_cascadia2024/cabin/sl_48.pmg",
+      "model_sha256": "356a64b39fb07b98972aac7c29f5e84eb7da2c3f7b8180f15ae4b57d99c1b6ba",
+      "geometry_sha256": "cfc5784c8091b3c930ac14e0fe5726c288492dd041d2b78d49b56bd17279dec2",
+      "alternate_uvset": false,
+      "variants": {
+        "ghost": {
+          "file": "cabins/f4779c7bab/ghost.dds",
+          "sha256": "a6bc1d9469db8d9b2678387c500457bb6be770e23749b850ae2be61ee9ec1f9e",
+          "name": "Dust Compass Haulage",
+          "design": {
+            "name": "Dust Compass Haulage",
+            "layout": "mountain cut",
+            "palette": 5,
+            "emblem": 3,
+            "wear": "patch-primer repairs",
+            "seed": 1049978764203,
+            "serial": 33,
+            "design_id": "fleet-033"
+          }
+        },
+        "orange": {
+          "file": "cabins/f4779c7bab/orange.dds",
+          "sha256": "40b6e7fb954ecb0da75db9d86cba35948d6ac38de0d663550e1d3c2a5cffaead",
+          "name": "Amber Needle Cartage",
+          "design": {
+            "name": "Amber Needle Cartage",
+            "layout": "broken arrow",
+            "palette": 10,
+            "emblem": 8,
+            "wear": "salt freckles",
+            "seed": 1049978764304,
+            "serial": 34,
+            "design_id": "fleet-034"
+          }
+        },
+        "blue": {
+          "file": "cabins/f4779c7bab/blue.dds",
+          "sha256": "8786f6d573d507d7f6f577f675f48006c7c84680e81bb9a35e9c1ef9714eb075",
+          "name": "Copper Orchard Freight",
+          "design": {
+            "name": "Copper Orchard Freight",
+            "layout": "chevron fan",
+            "palette": 3,
+            "emblem": 3,
+            "wear": "oxidized edge runs",
+            "seed": 1049978764405,
+            "serial": 35,
+            "design_id": "fleet-035"
+          }
+        },
+        "rust": {
+          "file": "cabins/f4779c7bab/rust.dds",
+          "sha256": "05d17d3b6aad242dfa668008cd167084e10d25c769fab35b4f70cb5ebfac0e6a",
+          "name": "Unmarked Dust oxide",
+          "design": {
+            "name": "Unmarked Dust oxide",
+            "layout": "unbranded",
+            "palette": 9,
+            "emblem": -1,
+            "wear": "patch-primer repairs",
+            "seed": 1049978764510,
+            "serial": 36,
+            "design_id": "oxide-f4779c7bab"
+          }
+        }
+      },
+      "uv_aliases": [
+        0,
+        1,
+        2
+      ],
+      "resolution": 1024
+    },
+    {
+      "model": "mack.anthem",
+      "cabin": "s48.mack.anthem.cabin",
+      "key": "4e18e55f9e",
+      "status": "ok",
+      "reason": "",
+      "uv_source": "dlc_mack_anthem.scs:/vehicle/truck/mack_anthem/cabin/cabin_s48.pmg",
+      "model_sha256": "a4771e77dca202af497fff82b94b2b4fd8e02217b9432c0bfdcb8b8055454fed",
+      "geometry_sha256": "e2987054561e1090e520fe8804fb2e85558d44c640d4fd0ccc2cfd24990352ac",
+      "alternate_uvset": false,
+      "variants": {
+        "ghost": {
+          "file": "cabins/4e18e55f9e/ghost.dds",
+          "sha256": "6b5bbaff1d345fd57184d276c10253c5919c4f63b971e516dfa93359e5d356b4",
+          "name": "Fennel Comet Haulage",
+          "design": {
+            "name": "Fennel Comet Haulage",
+            "layout": "sunburst",
+            "palette": 0,
+            "emblem": 6,
+            "wear": "sun-bleached enamel",
+            "seed": 335425134494,
+            "serial": 36,
+            "design_id": "fleet-036"
+          }
+        },
+        "orange": {
+          "file": "cabins/4e18e55f9e/orange.dds",
+          "sha256": "5518d81892d950496003d6f21da7ee3a3835956395b21261033ccdd7d25f57c9",
+          "name": "Cobalt Tern Cartage",
+          "design": {
+            "name": "Cobalt Tern Cartage",
+            "layout": "scalloped belt",
+            "palette": 5,
+            "emblem": 1,
+            "wear": "retired decal ghosts",
+            "seed": 335425134595,
+            "serial": 37,
+            "design_id": "fleet-037"
+          }
+        },
+        "blue": {
+          "file": "cabins/4e18e55f9e/blue.dds",
+          "sha256": "c748b7892f23f97c311d89813e7cc399a733cbae53dd2ff58c28a308076d64e7",
+          "name": "Tamarack Signal Freight",
+          "design": {
+            "name": "Tamarack Signal Freight",
+            "layout": "orbit sweep",
+            "palette": 10,
+            "emblem": 6,
+            "wear": "dust tide",
+            "seed": 335425134696,
+            "serial": 38,
+            "design_id": "fleet-038"
+          }
+        },
+        "rust": {
+          "file": "cabins/4e18e55f9e/rust.dds",
+          "sha256": "f7d2d9bcc3bec27a3eb95e8b92b5787a427fc2333ed0a80800709e81304de2f9",
+          "name": "Unmarked Fennel oxide",
+          "design": {
+            "name": "Unmarked Fennel oxide",
+            "layout": "unbranded",
+            "palette": 2,
+            "emblem": -1,
+            "wear": "sun-bleached enamel",
+            "seed": 335425134801,
+            "serial": 39,
+            "design_id": "oxide-4e18e55f9e"
+          }
+        }
+      },
+      "uv_aliases": [
+        0,
+        1,
+        2
+      ],
+      "resolution": 1024
+    },
+    {
+      "model": "mack.pinnacle",
+      "cabin": "s48.mack.pinnacle.cabin",
+      "key": "a068d67d98",
+      "status": "ok",
+      "reason": "",
+      "uv_source": "dlc_mack_pinnacle.scs:/vehicle/truck/mack_pinnacle/cabin/cabin_s48.pmg",
+      "model_sha256": "e43c8f9b6a0d4522ea5c7c37cf5692b34925453684efa67be3aee12dd892904d",
+      "geometry_sha256": "d1991e13c839b42db89d0220fd36e90a7bef13bbba974c6cb597259eb79066fc",
+      "alternate_uvset": false,
+      "variants": {
+        "ghost": {
+          "file": "cabins/a068d67d98/ghost.dds",
+          "sha256": "14268632d3231ef37b365fe4f163ffa0e954278ab2d838fa7f3f97bda3fa8022",
+          "name": "Ochre Current Haulage",
+          "design": {
+            "name": "Ochre Current Haulage",
+            "layout": "contour waves",
+            "palette": 7,
+            "emblem": 9,
+            "wear": "salt freckles",
+            "seed": 688953654680,
+            "serial": 39,
+            "design_id": "fleet-039"
+          }
+        },
+        "orange": {
+          "file": "cabins/a068d67d98/orange.dds",
+          "sha256": "06c87325582ea3fe33407beff305be234bf15536cdbe418d880842dde788969e",
+          "name": "Iron Marigold Cartage",
+          "design": {
+            "name": "Iron Marigold Cartage",
+            "layout": "sawtooth",
+            "palette": 0,
+            "emblem": 4,
+            "wear": "oxidized edge runs",
+            "seed": 688953654781,
+            "serial": 40,
+            "design_id": "fleet-040"
+          }
+        },
+        "blue": {
+          "file": "cabins/a068d67d98/blue.dds",
+          "sha256": "80fc47267f10e6b495eb0b87db262f170bd5707b22a182f7164a68b72d4aa935",
+          "name": "Dusk Kestrel Freight",
+          "design": {
+            "name": "Dusk Kestrel Freight",
+            "layout": "stepped sash",
+            "palette": 5,
+            "emblem": 9,
+            "wear": "patch-primer repairs",
+            "seed": 688953654882,
+            "serial": 41,
+            "design_id": "fleet-041"
+          }
+        },
+        "rust": {
+          "file": "cabins/a068d67d98/rust.dds",
+          "sha256": "9b56f3390cf455b143625c5ab243e1e58ae1a5faf0ebe8dcf93416bf98756fd8",
+          "name": "Unmarked Ochre oxide",
+          "design": {
+            "name": "Unmarked Ochre oxide",
+            "layout": "unbranded",
+            "palette": 7,
+            "emblem": -1,
+            "wear": "salt freckles",
+            "seed": 688953654987,
+            "serial": 42,
+            "design_id": "oxide-a068d67d98"
+          }
+        }
+      },
+      "uv_aliases": [
+        0,
+        1,
+        2
+      ],
+      "resolution": 1024
+    },
+    {
+      "model": "westernstar.49x",
+      "cabin": "s48.westernstar.49x.cabin",
+      "key": "7335e5821e",
+      "status": "ok",
+      "reason": "",
+      "uv_source": "dlc_westernstar_49x.scs:/vehicle/truck/westernstar_49x/cabin/s48.pmg",
+      "model_sha256": "e721b057acca209b10458ac5a4686055ae3e0567d361368d4ab693725f36a0d7",
+      "geometry_sha256": "039cdec1f12f1ef8bb716e59519f16c2214ed912a6585ce6b7481438167fbaeb",
+      "alternate_uvset": false,
+      "variants": {
+        "ghost": {
+          "file": "cabins/7335e5821e/ghost.dds",
+          "sha256": "af3ac426ec44cf9c7803c4af172bca8509db67e562adcf8acdaca4380ba9c048",
+          "name": "Hollow Larch Haulage",
+          "design": {
+            "name": "Hollow Larch Haulage",
+            "layout": "crown pinstripes",
+            "palette": 2,
+            "emblem": 2,
+            "wear": "retired decal ghosts",
+            "seed": 494825472542,
+            "serial": 42,
+            "design_id": "fleet-042"
+          }
+        },
+        "orange": {
+          "file": "cabins/7335e5821e/orange.dds",
+          "sha256": "28b2e2ba3bc2dc4ec5066fb3e600dcb15ee8d5f15ea28964a7ece798c157a16a",
+          "name": "Fern Badger Cartage",
+          "design": {
+            "name": "Fern Badger Cartage",
+            "layout": "twin rails",
+            "palette": 7,
+            "emblem": 7,
+            "wear": "dust tide",
+            "seed": 494825472643,
+            "serial": 43,
+            "design_id": "fleet-043"
+          }
+        },
+        "blue": {
+          "file": "cabins/7335e5821e/blue.dds",
+          "sha256": "c5cd9f5ae15e62752f41eb8eb23aa804f4f49778cb5e3211efb4b1a39b81f9b1",
+          "name": "Cinder Atlas Freight",
+          "design": {
+            "name": "Cinder Atlas Freight",
+            "layout": "racing blocks",
+            "palette": 0,
+            "emblem": 2,
+            "wear": "sun-bleached enamel",
+            "seed": 494825472744,
+            "serial": 44,
+            "design_id": "fleet-044"
+          }
+        },
+        "rust": {
+          "file": "cabins/7335e5821e/rust.dds",
+          "sha256": "a6497c73b4a25626ac13b3a60cd2c34046b1508a57d6fd84dfea0704e3055ccf",
+          "name": "Unmarked Hollow oxide",
+          "design": {
+            "name": "Unmarked Hollow oxide",
+            "layout": "unbranded",
+            "palette": 0,
+            "emblem": -1,
+            "wear": "retired decal ghosts",
+            "seed": 494825472849,
+            "serial": 45,
+            "design_id": "oxide-7335e5821e"
+          }
+        }
+      },
+      "uv_aliases": [
+        0,
+        1,
+        2
+      ],
+      "resolution": 1024
+    },
+    {
+      "model": "westernstar.49x",
+      "cabin": "s48sb.westernstar.49x.cabin",
+      "key": "9cf06c862c",
+      "status": "ok",
+      "reason": "",
+      "uv_source": "dlc_westernstar_49x.scs:/vehicle/truck/westernstar_49x/cabin/s48.pmg",
+      "model_sha256": "e721b057acca209b10458ac5a4686055ae3e0567d361368d4ab693725f36a0d7",
+      "geometry_sha256": "039cdec1f12f1ef8bb716e59519f16c2214ed912a6585ce6b7481438167fbaeb",
+      "alternate_uvset": false,
+      "variants": {
+        "ghost": {
+          "file": "cabins/9cf06c862c/ghost.dds",
+          "sha256": "30686f3fdb733dac6cb4494e743ac5210ac6433c292948c9610547455e31fddd",
+          "name": "Juniper Crown Haulage",
+          "design": {
+            "name": "Juniper Crown Haulage",
+            "layout": "chevron fan",
+            "palette": 9,
+            "emblem": 5,
+            "wear": "oxidized edge runs",
+            "seed": 674048542252,
+            "serial": 45,
+            "design_id": "fleet-045"
+          }
+        },
+        "orange": {
+          "file": "cabins/9cf06c862c/orange.dds",
+          "sha256": "e231091e22c4d4433352715c648c2720a22cb0dc9e28d2062d72b33986f6f8a2",
+          "name": "Saffron Drift Cartage",
+          "design": {
+            "name": "Saffron Drift Cartage",
+            "layout": "mountain cut",
+            "palette": 2,
+            "emblem": 0,
+            "wear": "patch-primer repairs",
+            "seed": 674048542353,
+            "serial": 46,
+            "design_id": "fleet-046"
+          }
+        },
+        "blue": {
+          "file": "cabins/9cf06c862c/blue.dds",
+          "sha256": "6f65ab20014f7f08d27fb64083d53f71f03fc59d0e2cd4d2035df3bb2abb861f",
+          "name": "Blue Thistle Freight",
+          "design": {
+            "name": "Blue Thistle Freight",
+            "layout": "broken arrow",
+            "palette": 7,
+            "emblem": 5,
+            "wear": "salt freckles",
+            "seed": 674048542454,
+            "serial": 47,
+            "design_id": "fleet-047"
+          }
+        },
+        "rust": {
+          "file": "cabins/9cf06c862c/rust.dds",
+          "sha256": "1a8bdca44d91ea4a2444e2d1e87c62281c7515595f0772c40f258723ec000804",
+          "name": "Unmarked Juniper oxide",
+          "design": {
+            "name": "Unmarked Juniper oxide",
+            "layout": "unbranded",
+            "palette": 5,
+            "emblem": -1,
+            "wear": "oxidized edge runs",
+            "seed": 674048542559,
+            "serial": 48,
+            "design_id": "oxide-9cf06c862c"
+          }
+        }
+      },
+      "uv_aliases": [
+        0,
+        1,
+        2
+      ],
+      "resolution": 1024
+    },
+    {
+      "model": "intnational.9900i",
+      "cabin": "s51.intnational.9900i.cabin",
+      "key": "a39996b52c",
+      "status": "plain only",
+      "reason": "Paint UV extends outside the unit atlas; tiling requires manual review",
+      "uv_source": "dlc_international_9900i.scs:/vehicle/truck/intnational_9900i/cabin/s51.pmg",
+      "model_sha256": "8a18b2b1708d9fc3ae630084bc8ec03cf134d2cf76aa64e0d6f323546c892fa1",
+      "geometry_sha256": "12d49d77f0fdf48aa22cc91d68a7985cb3ce7a211358ce2a7a67ec104d786b62",
+      "alternate_uvset": false,
+      "variants": {}
+    },
+    {
+      "model": "kenworth.t680_2022",
+      "cabin": "s52m.kenworth.t680_2022.cabin",
+      "key": "95eef5ade2",
+      "status": "plain only",
+      "reason": "Paint UV aliases 0/1/2 are not a single unambiguous stream",
+      "uv_source": "dlc_kenworth_t680_2022.scs:/vehicle/truck/kenworth_t680_2022/cabin/s52m.pmg",
+      "model_sha256": "06ae8f0551486a259e09f976a3235a664966d2fd62b41ef5f1287375566cce9c",
+      "geometry_sha256": "ed971adf0a2a34714d3d6a9607746ebee370298c6e1a455c22895320635ce674",
+      "alternate_uvset": false,
+      "variants": {}
+    },
+    {
+      "model": "westernstar.5700xe",
+      "cabin": "s54.westernstar.5700xe.cabin",
+      "key": "83a7bbf010",
+      "status": "ok",
+      "reason": "",
+      "uv_source": "dlc_westernstar_5700xe.scs:/vehicle/truck/westernstar_5700xe/cabin/s54.pmg",
+      "model_sha256": "56330158db232e4c67455bfb00fcae2513fcb851d0a772163774c9e157408b15",
+      "geometry_sha256": "983d814818125a73b5d68ffa46cd6626759bea2567e42630b4cf415873aa5eaa",
+      "alternate_uvset": false,
+      "variants": {
+        "ghost": {
+          "file": "cabins/83a7bbf010/ghost.dds",
+          "sha256": "32329db88390e747ff965e51c5fd738ed6d557f20529598d691c69c5d3d68d5c",
+          "name": "Mica Jackrabbit Haulage",
+          "design": {
+            "name": "Mica Jackrabbit Haulage",
+            "layout": "orbit sweep",
+            "palette": 4,
+            "emblem": 8,
+            "wear": "dust tide",
+            "seed": 565454827536,
+            "serial": 48,
+            "design_id": "fleet-048"
+          }
+        },
+        "orange": {
+          "file": "cabins/83a7bbf010/orange.dds",
+          "sha256": "47943d230d4345168d5f062edbd0b3c867e5ec5a6361f46c5804df91441c8abb",
+          "name": "Velvet Quarry Cartage",
+          "design": {
+            "name": "Velvet Quarry Cartage",
+            "layout": "sunburst",
+            "palette": 9,
+            "emblem": 3,
+            "wear": "sun-bleached enamel",
+            "seed": 565454827637,
+            "serial": 49,
+            "design_id": "fleet-049"
+          }
+        },
+        "blue": {
+          "file": "cabins/83a7bbf010/blue.dds",
+          "sha256": "e0b2dd915c25c91c68fe6a6960a49b770b2b25c9bf5dabced6f607ed1105af0c",
+          "name": "Garnet Switch Freight",
+          "design": {
+            "name": "Garnet Switch Freight",
+            "layout": "scalloped belt",
+            "palette": 2,
+            "emblem": 8,
+            "wear": "retired decal ghosts",
+            "seed": 565454827738,
+            "serial": 50,
+            "design_id": "fleet-050"
+          }
+        },
+        "rust": {
+          "file": "cabins/83a7bbf010/rust.dds",
+          "sha256": "00e4ed78d74fd3837d47085f4b8605149dec7619bfd825f01efb20647d5cede2",
+          "name": "Unmarked Mica oxide",
+          "design": {
+            "name": "Unmarked Mica oxide",
+            "layout": "unbranded",
+            "palette": 10,
+            "emblem": -1,
+            "wear": "dust tide",
+            "seed": 565454827843,
+            "serial": 51,
+            "design_id": "oxide-83a7bbf010"
+          }
+        }
+      },
+      "uv_aliases": [
+        0,
+        1,
+        2
+      ],
+      "resolution": 1024
+    },
+    {
+      "model": "mack.anthem",
+      "cabin": "s70.mack.anthem.cabin",
+      "key": "be65df2761",
+      "status": "ok",
+      "reason": "",
+      "uv_source": "dlc_mack_anthem.scs:/vehicle/truck/mack_anthem/cabin/cabin_s70.pmg",
+      "model_sha256": "e2a8385be00efaa50871565154a25268b9d50fd5e357226ee9bcb5cc75df0bc8",
+      "geometry_sha256": "61a229b5c2682d8bad680c7926527d36a364d2b12295a2d285c82e59d84a7bc1",
+      "alternate_uvset": false,
+      "variants": {
+        "ghost": {
+          "file": "cabins/be65df2761/ghost.dds",
+          "sha256": "e9afd38136f04ea4a0c57aaeda5445530e9818e231d6cfe4b62d53ec7ed1143c",
+          "name": "Ember Causeway Haulage",
+          "design": {
+            "name": "Ember Causeway Haulage",
+            "layout": "stepped sash",
+            "palette": 11,
+            "emblem": 1,
+            "wear": "patch-primer repairs",
+            "seed": 817752909665,
+            "serial": 51,
+            "design_id": "fleet-051"
+          }
+        },
+        "orange": {
+          "file": "cabins/be65df2761/orange.dds",
+          "sha256": "b522d5e4ffa03b84a8cf07e2f3e6c5f19be63db4fd8a965fae3e60107a165cbd",
+          "name": "Willow Circuit Cartage",
+          "design": {
+            "name": "Willow Circuit Cartage",
+            "layout": "contour waves",
+            "palette": 4,
+            "emblem": 6,
+            "wear": "salt freckles",
+            "seed": 817752909766,
+            "serial": 52,
+            "design_id": "fleet-052"
+          }
+        },
+        "blue": {
+          "file": "cabins/be65df2761/blue.dds",
+          "sha256": "5b357b12b23bc26363eeb74dca33ee95292d9eee5409c11cd21746677c4f9a32",
+          "name": "Alder Orbit Freight",
+          "design": {
+            "name": "Alder Orbit Freight",
+            "layout": "sawtooth",
+            "palette": 9,
+            "emblem": 1,
+            "wear": "oxidized edge runs",
+            "seed": 817752909867,
+            "serial": 53,
+            "design_id": "fleet-053"
+          }
+        },
+        "rust": {
+          "file": "cabins/be65df2761/rust.dds",
+          "sha256": "b07fc28096d9140b6bf11affb7201227ffb5b9fc0f7245eb959a759c9897d348",
+          "name": "Unmarked Ember oxide",
+          "design": {
+            "name": "Unmarked Ember oxide",
+            "layout": "unbranded",
+            "palette": 3,
+            "emblem": -1,
+            "wear": "patch-primer repairs",
+            "seed": 817752909972,
+            "serial": 54,
+            "design_id": "oxide-be65df2761"
+          }
+        }
+      },
+      "uv_aliases": [
+        0,
+        1,
+        2
+      ],
+      "resolution": 1024
+    },
+    {
+      "model": "mack.pinnacle",
+      "cabin": "s70.mack.pinnacle.cabin",
+      "key": "6ec2fa5273",
+      "status": "ok",
+      "reason": "",
+      "uv_source": "dlc_mack_pinnacle.scs:/vehicle/truck/mack_pinnacle/cabin/cabin_s70.pmg",
+      "model_sha256": "623a53427bbe1b4b259319df868f2477b9c849290dd20fb06370f3d12d68711d",
+      "geometry_sha256": "b0aff517ed321674c9869911338d9dcf0b877ec16ea83c70e0cc8f1523196c3f",
+      "alternate_uvset": false,
+      "variants": {
+        "ghost": {
+          "file": "cabins/6ec2fa5273/ghost.dds",
+          "sha256": "d39ccd6282b6a6805c8c4e5576c8a5a5496c8071908350bc2d00d5320f31c965",
+          "name": "Silver Saguaro Haulage",
+          "design": {
+            "name": "Silver Saguaro Haulage",
+            "layout": "racing blocks",
+            "palette": 6,
+            "emblem": 4,
+            "wear": "sun-bleached enamel",
+            "seed": 475717587571,
+            "serial": 54,
+            "design_id": "fleet-054"
+          }
+        },
+        "orange": {
+          "file": "cabins/6ec2fa5273/orange.dds",
+          "sha256": "b1dbf0cdebf377388cf527feb919bdba3348871b2922adabd4dfdfe8e2a9ef02",
+          "name": "Silt Lantern Cartage",
+          "design": {
+            "name": "Silt Lantern Cartage",
+            "layout": "crown pinstripes",
+            "palette": 11,
+            "emblem": 9,
+            "wear": "retired decal ghosts",
+            "seed": 475717587672,
+            "serial": 55,
+            "design_id": "fleet-055"
+          }
+        },
+        "blue": {
+          "file": "cabins/6ec2fa5273/blue.dds",
+          "sha256": "28a951481975863ee56eaf1d00283daa621e02f40d3ad03cf1b07d5f2bb5fb96",
+          "name": "Dust Compass Freight",
+          "design": {
+            "name": "Dust Compass Freight",
+            "layout": "twin rails",
+            "palette": 4,
+            "emblem": 4,
+            "wear": "dust tide",
+            "seed": 475717587773,
+            "serial": 56,
+            "design_id": "fleet-056"
+          }
+        },
+        "rust": {
+          "file": "cabins/6ec2fa5273/rust.dds",
+          "sha256": "4178ffc164dd462d903786e34fb9516102ca8389bc8f327095042437ba34e41c",
+          "name": "Unmarked Silver oxide",
+          "design": {
+            "name": "Unmarked Silver oxide",
+            "layout": "unbranded",
+            "palette": 8,
+            "emblem": -1,
+            "wear": "sun-bleached enamel",
+            "seed": 475717587878,
+            "serial": 57,
+            "design_id": "oxide-6ec2fa5273"
+          }
+        }
+      },
+      "uv_aliases": [
+        0,
+        1,
+        2
+      ],
+      "resolution": 1024
+    },
+    {
+      "model": "intnational.9900i",
+      "cabin": "s72.intnational.9900i.cabin",
+      "key": "9dbc7fd192",
+      "status": "plain only",
+      "reason": "Paint UV extends outside the unit atlas; tiling requires manual review",
+      "uv_source": "dlc_international_9900i.scs:/vehicle/truck/intnational_9900i/cabin/s72.pmg",
+      "model_sha256": "fae459cbd69ef7d073e30ff51e7e2e39c97bf1e6e37a518a367eaac94f99025e",
+      "geometry_sha256": "a8cc7f83a1ffde64c2f46298a5d777a6b83c2c15a927470fb12249e7a55aa155",
+      "alternate_uvset": false,
+      "variants": {}
+    },
+    {
+      "model": "kenworth.w900",
+      "cabin": "s72.kenworth.w900.cabin",
+      "key": "0342aeb4f2",
+      "status": "plain only",
+      "reason": "Paint UV aliases 0/1/2 are not a single unambiguous stream",
+      "uv_source": "dlc_kenworth_w900.scs:/vehicle/truck/kenworth_w900/cabin/sleeper_72.pmg",
+      "model_sha256": "857fff798ede820a62a98b970f81c5821c2c4405e736fd63dd87d5aee6c49acc",
+      "geometry_sha256": "0377d352bf7e2330ab2ec252b974b45196bd20b5fd86ae8b8cf45e383ffb6a12",
+      "alternate_uvset": false,
+      "variants": {}
+    },
+    {
+      "model": "westernstar.49x",
+      "cabin": "s72.westernstar.49x.cabin",
+      "key": "1b5f6c347e",
+      "status": "ok",
+      "reason": "",
+      "uv_source": "dlc_westernstar_49x.scs:/vehicle/truck/westernstar_49x/cabin/s72.pmg",
+      "model_sha256": "e721b057acca209b10458ac5a4686055ae3e0567d361368d4ab693725f36a0d7",
+      "geometry_sha256": "da26489a5c25dd379c1a377884e223f0f80a60a37f8f7a7c7bc2950d94ea2127",
+      "alternate_uvset": false,
+      "variants": {
+        "ghost": {
+          "file": "cabins/1b5f6c347e/ghost.dds",
+          "sha256": "16de7225d7048ef56bfd36dc4dfa08c62af7f7e97d317eff4bda6860d7002739",
+          "name": "Wren Hollow Haulage",
+          "design": {
+            "name": "Wren Hollow Haulage",
+            "layout": "broken arrow",
+            "palette": 1,
+            "emblem": 7,
+            "wear": "salt freckles",
+            "seed": 117565043838,
+            "serial": 57,
+            "design_id": "fleet-057"
+          }
+        },
+        "orange": {
+          "file": "cabins/1b5f6c347e/orange.dds",
+          "sha256": "a48e593b51a821e700dbce08e7580bab894ec2ef97023020347ea398c2dacc29",
+          "name": "Coyote Meridian Cartage",
+          "design": {
+            "name": "Coyote Meridian Cartage",
+            "layout": "chevron fan",
+            "palette": 6,
+            "emblem": 2,
+            "wear": "oxidized edge runs",
+            "seed": 117565043939,
+            "serial": 58,
+            "design_id": "fleet-058"
+          }
+        },
+        "blue": {
+          "file": "cabins/1b5f6c347e/blue.dds",
+          "sha256": "56fa9cf4486902a4d6b231b65113938068a2219260075141ea6ec2c3a019de6b",
+          "name": "Fennel Comet Freight",
+          "design": {
+            "name": "Fennel Comet Freight",
+            "layout": "mountain cut",
+            "palette": 11,
+            "emblem": 7,
+            "wear": "patch-primer repairs",
+            "seed": 117565044040,
+            "serial": 59,
+            "design_id": "fleet-059"
+          }
+        },
+        "rust": {
+          "file": "cabins/1b5f6c347e/rust.dds",
+          "sha256": "64d72b8270d2e9de201109bb85fdeb88279e2568904a504efa4763a8b3d4a5af",
+          "name": "Unmarked Wren oxide",
+          "design": {
+            "name": "Unmarked Wren oxide",
+            "layout": "unbranded",
+            "palette": 1,
+            "emblem": -1,
+            "wear": "salt freckles",
+            "seed": 117565044145,
+            "serial": 60,
+            "design_id": "oxide-1b5f6c347e"
+          }
+        }
+      },
+      "uv_aliases": [
+        0,
+        1,
+        2
+      ],
+      "resolution": 1024
+    },
+    {
+      "model": "freightliner.cascadia2019",
+      "cabin": "s72_rr.freightliner.cascadia2019.cabin",
+      "key": "882bad8e9e",
+      "status": "ok",
+      "reason": "",
+      "uv_source": "dlc_freightliner_cascadia2019.scs:/vehicle/truck/freightliner_cascadia2019/cabin/sl_72rr.pmg",
+      "model_sha256": "5c84f2186e82cfd4722f94f10dcd4a25894172404a864a63f7518f395f413114",
+      "geometry_sha256": "e36cea0795436173217244e48b9163ca0f0b882bcfb954b2a112998a2b73d9df",
+      "alternate_uvset": false,
+      "variants": {
+        "ghost": {
+          "file": "cabins/882bad8e9e/ghost.dds",
+          "sha256": "fbd54a6e133954f504c8e5d09ee48342a79f2749bfccb9b52b89d3920c661fba",
+          "name": "Rust Petrel Haulage",
+          "design": {
+            "name": "Rust Petrel Haulage",
+            "layout": "scalloped belt",
+            "palette": 8,
+            "emblem": 0,
+            "wear": "retired decal ghosts",
+            "seed": 584848346782,
+            "serial": 60,
+            "design_id": "fleet-060"
+          }
+        },
+        "orange": {
+          "file": "cabins/882bad8e9e/orange.dds",
+          "sha256": "30fcdb06ff8844bf743481f5559b2760381a8505eb3cff030cb907159b017a89",
+          "name": "Bramble Relay Cartage",
+          "design": {
+            "name": "Bramble Relay Cartage",
+            "layout": "orbit sweep",
+            "palette": 1,
+            "emblem": 5,
+            "wear": "dust tide",
+            "seed": 584848346883,
+            "serial": 61,
+            "design_id": "fleet-061"
+          }
+        },
+        "blue": {
+          "file": "cabins/882bad8e9e/blue.dds",
+          "sha256": "25fce853a7339d7121b909daa6be79d2d233c59e7bf3d4bc60e6a61a99da14e1",
+          "name": "Ochre Current Freight",
+          "design": {
+            "name": "Ochre Current Freight",
+            "layout": "sunburst",
+            "palette": 6,
+            "emblem": 0,
+            "wear": "sun-bleached enamel",
+            "seed": 584848346984,
+            "serial": 62,
+            "design_id": "fleet-062"
+          }
+        },
+        "rust": {
+          "file": "cabins/882bad8e9e/rust.dds",
+          "sha256": "b75a542f2873bb2e79d32ba852a21c1ead39ce81109d0722f71b40e7a8568999",
+          "name": "Unmarked Rust oxide",
+          "design": {
+            "name": "Unmarked Rust oxide",
+            "layout": "unbranded",
+            "palette": 6,
+            "emblem": -1,
+            "wear": "retired decal ghosts",
+            "seed": 584848347089,
+            "serial": 63,
+            "design_id": "oxide-882bad8e9e"
+          }
+        }
+      },
+      "uv_aliases": [
+        0,
+        1,
+        2
+      ],
+      "resolution": 1024
+    },
+    {
+      "model": "freightliner.cascadia2024",
+      "cabin": "s72_rr.freightliner.cascadia2024.cabin",
+      "key": "114d47c054",
+      "status": "ok",
+      "reason": "",
+      "uv_source": "dlc_freightliner_cascadia2024.scs:/vehicle/truck/freightliner_cascadia2024/cabin/sl_72rr.pmg",
+      "model_sha256": "6c858252959e386b9ab153631a7a46edd95b04710506dca4d49c3a36eebf0caa",
+      "geometry_sha256": "11925d492279aa3dc22b0f2ddba40ef2f7bffaab3b55da9de90fb8548be52378",
+      "alternate_uvset": false,
+      "variants": {
+        "ghost": {
+          "file": "cabins/114d47c054/ghost.dds",
+          "sha256": "74a048bc43f11ba112ddbbd7178ad4f2f66f329f9383d286f1de60c9a162f5ce",
+          "name": "Marsh Sundial Haulage",
+          "design": {
+            "name": "Marsh Sundial Haulage",
+            "layout": "sawtooth",
+            "palette": 3,
+            "emblem": 3,
+            "wear": "oxidized edge runs",
+            "seed": 74310991956,
+            "serial": 63,
+            "design_id": "fleet-063"
+          }
+        },
+        "orange": {
+          "file": "cabins/114d47c054/orange.dds",
+          "sha256": "393b9471f9af79bef00486dab482396d20af333836aa3f68dfb94bb04e4edc74",
+          "name": "Quartz Heron Cartage",
+          "design": {
+            "name": "Quartz Heron Cartage",
+            "layout": "stepped sash",
+            "palette": 8,
+            "emblem": 8,
+            "wear": "patch-primer repairs",
+            "seed": 74310992057,
+            "serial": 64,
+            "design_id": "fleet-064"
+          }
+        },
+        "blue": {
+          "file": "cabins/114d47c054/blue.dds",
+          "sha256": "0aadc196344a64bbc44dcd17d173868e1185d94dd387f518e307e403c4b25582",
+          "name": "Hollow Larch Freight",
+          "design": {
+            "name": "Hollow Larch Freight",
+            "layout": "contour waves",
+            "palette": 1,
+            "emblem": 3,
+            "wear": "salt freckles",
+            "seed": 74310992158,
+            "serial": 65,
+            "design_id": "fleet-065"
+          }
+        },
+        "rust": {
+          "file": "cabins/114d47c054/rust.dds",
+          "sha256": "9cde381434cd2b17b84b958cb605ada0256c1da58580319526f334314632d991",
+          "name": "Unmarked Marsh oxide",
+          "design": {
+            "name": "Unmarked Marsh oxide",
+            "layout": "unbranded",
+            "palette": 11,
+            "emblem": -1,
+            "wear": "oxidized edge runs",
+            "seed": 74310992263,
+            "serial": 66,
+            "design_id": "oxide-114d47c054"
+          }
+        }
+      },
+      "uv_aliases": [
+        0,
+        1,
+        2
+      ],
+      "resolution": 1024
+    },
+    {
+      "model": "westernstar.57x",
+      "cabin": "s72_rr.westernstar.57x.cabin",
+      "key": "3ce9ba09f1",
+      "status": "plain only",
+      "reason": "Paint UV aliases 0/1/2 are not a single unambiguous stream",
+      "uv_source": "dlc_westernstar_57x.scs:/vehicle/truck/westernstar_57x/cabin/sl_72rr.pmg",
+      "model_sha256": "93d2af24a02100920278f01c9623d3fb5af06f1f4ddafc077c7b50c1c6446da9",
+      "geometry_sha256": "f79935cf7492e7e263fa8b24d35c16dc634294177cbb2881f966cd96ce66d54c",
+      "alternate_uvset": false,
+      "variants": {}
+    },
+    {
+      "model": "freightliner.cascadia2019",
+      "cabin": "s72_xt.freightliner.cascadia2019.cabin",
+      "key": "a7d9742af4",
+      "status": "ok",
+      "reason": "",
+      "uv_source": "dlc_freightliner_cascadia2019.scs:/vehicle/truck/freightliner_cascadia2019/cabin/sl_72xt.pmg",
+      "model_sha256": "fc6c17106289577cc34b58947f0d446b24e254dca44bb025c933f477d233f4c8",
+      "geometry_sha256": "7f03dcedb5899c44ff2ebd1ac829e4f6fc2fd26201199f0cdde5015ef765e7b0",
+      "alternate_uvset": false,
+      "variants": {
+        "ghost": {
+          "file": "cabins/a7d9742af4/ghost.dds",
+          "sha256": "630c35de701179870206c456a32dc8a417376a7f78791cd236cd41ae639289f8",
+          "name": "Amber Needle Haulage",
+          "design": {
+            "name": "Amber Needle Haulage",
+            "layout": "twin rails",
+            "palette": 10,
+            "emblem": 6,
+            "wear": "dust tide",
+            "seed": 720907807476,
+            "serial": 66,
+            "design_id": "fleet-066"
+          }
+        },
+        "orange": {
+          "file": "cabins/a7d9742af4/orange.dds",
+          "sha256": "f635329f31bc05f04d8d641b720cc61fc2b26cfe33a066bb3a1a34e155cc77d3",
+          "name": "Copper Orchard Cartage",
+          "design": {
+            "name": "Copper Orchard Cartage",
+            "layout": "racing blocks",
+            "palette": 3,
+            "emblem": 1,
+            "wear": "sun-bleached enamel",
+            "seed": 720907807577,
+            "serial": 67,
+            "design_id": "fleet-067"
+          }
+        },
+        "blue": {
+          "file": "cabins/a7d9742af4/blue.dds",
+          "sha256": "c6ad6be80c1972dfd599b98f549758db417f48cb65e290eb32d4dfef06d0873c",
+          "name": "Juniper Crown Freight",
+          "design": {
+            "name": "Juniper Crown Freight",
+            "layout": "crown pinstripes",
+            "palette": 8,
+            "emblem": 6,
+            "wear": "retired decal ghosts",
+            "seed": 720907807678,
+            "serial": 68,
+            "design_id": "fleet-068"
+          }
+        },
+        "rust": {
+          "file": "cabins/a7d9742af4/rust.dds",
+          "sha256": "287e8199de9d40199584df005877d9d868cc40286a25f9494388bb1753946dbd",
+          "name": "Unmarked Amber oxide",
+          "design": {
+            "name": "Unmarked Amber oxide",
+            "layout": "unbranded",
+            "palette": 4,
+            "emblem": -1,
+            "wear": "dust tide",
+            "seed": 720907807783,
+            "serial": 69,
+            "design_id": "oxide-a7d9742af4"
+          }
+        }
+      },
+      "uv_aliases": [
+        0,
+        1,
+        2
+      ],
+      "resolution": 1024
+    },
+    {
+      "model": "freightliner.cascadia2024",
+      "cabin": "s72_xt.freightliner.cascadia2024.cabin",
+      "key": "0069c163c4",
+      "status": "ok",
+      "reason": "",
+      "uv_source": "dlc_freightliner_cascadia2024.scs:/vehicle/truck/freightliner_cascadia2024/cabin/sl_72xt.pmg",
+      "model_sha256": "bd3c12d20e4a2fdcdd785dd32b7bf0170f14f903ee4052e270705c43c4638b70",
+      "geometry_sha256": "85fa6fb626dc78fd6f92ff7266889527549069a0aa8af3d4c6f3dcff7a68fcf1",
+      "alternate_uvset": false,
+      "variants": {
+        "ghost": {
+          "file": "cabins/0069c163c4/ghost.dds",
+          "sha256": "e818ab07fff418382f86ad2db5c205ce6c61337557b915b533958003738349f1",
+          "name": "Cobalt Tern Haulage",
+          "design": {
+            "name": "Cobalt Tern Haulage",
+            "layout": "mountain cut",
+            "palette": 5,
+            "emblem": 9,
+            "wear": "patch-primer repairs",
+            "seed": 1774281668,
+            "serial": 69,
+            "design_id": "fleet-069"
+          }
+        },
+        "orange": {
+          "file": "cabins/0069c163c4/orange.dds",
+          "sha256": "30b443cdf35112b07f0f35993a3b2c93293c7ace1ffa03b54d754bc409ad76a1",
+          "name": "Tamarack Signal Cartage",
+          "design": {
+            "name": "Tamarack Signal Cartage",
+            "layout": "broken arrow",
+            "palette": 10,
+            "emblem": 4,
+            "wear": "salt freckles",
+            "seed": 1774281769,
+            "serial": 70,
+            "design_id": "fleet-070"
+          }
+        },
+        "blue": {
+          "file": "cabins/0069c163c4/blue.dds",
+          "sha256": "fa4d9504139cb6664ac2150228c41bcf8c3b759df396b432d71cab2e61887b8f",
+          "name": "Mica Jackrabbit Freight",
+          "design": {
+            "name": "Mica Jackrabbit Freight",
+            "layout": "chevron fan",
+            "palette": 3,
+            "emblem": 9,
+            "wear": "oxidized edge runs",
+            "seed": 1774281870,
+            "serial": 71,
+            "design_id": "fleet-071"
+          }
+        },
+        "rust": {
+          "file": "cabins/0069c163c4/rust.dds",
+          "sha256": "ff961b44a05aed9eb3ab6a1398b18280ad9384fa7f66b33dcfde513e406e9a79",
+          "name": "Unmarked Cobalt oxide",
+          "design": {
+            "name": "Unmarked Cobalt oxide",
+            "layout": "unbranded",
+            "palette": 9,
+            "emblem": -1,
+            "wear": "patch-primer repairs",
+            "seed": 1774281975,
+            "serial": 72,
+            "design_id": "oxide-0069c163c4"
+          }
+        }
+      },
+      "uv_aliases": [
+        0,
+        1,
+        2
+      ],
+      "resolution": 1024
+    },
+    {
+      "model": "kenworth.w900",
+      "cabin": "s72f.kenworth.w900.cabin",
+      "key": "882763c4cf",
+      "status": "plain only",
+      "reason": "Paint UV aliases 0/1/2 are not a single unambiguous stream",
+      "uv_source": "dlc_kenworth_w900.scs:/vehicle/truck/kenworth_w900/cabin/sleeper_72f.pmg",
+      "model_sha256": "6a79d4058223a4cdc45589e7095bba54fb17b86bcca1b9fd46dcbe90013317c1",
+      "geometry_sha256": "603249444b2acddcfc15a4fb8fc219115807f5f876d72698c792e0d41132db2a",
+      "alternate_uvset": false,
+      "variants": {}
+    },
+    {
+      "model": "westernstar.49x",
+      "cabin": "s72sb.westernstar.49x.cabin",
+      "key": "a91ee4e66a",
+      "status": "ok",
+      "reason": "",
+      "uv_source": "dlc_westernstar_49x.scs:/vehicle/truck/westernstar_49x/cabin/s72.pmg",
+      "model_sha256": "e721b057acca209b10458ac5a4686055ae3e0567d361368d4ab693725f36a0d7",
+      "geometry_sha256": "da26489a5c25dd379c1a377884e223f0f80a60a37f8f7a7c7bc2950d94ea2127",
+      "alternate_uvset": false,
+      "variants": {
+        "ghost": {
+          "file": "cabins/a91ee4e66a/ghost.dds",
+          "sha256": "b664164d26707b67dc555b90625f25b9e45d7834986e1a35ae88d277e54a1c6c",
+          "name": "Iron Marigold Haulage",
+          "design": {
+            "name": "Iron Marigold Haulage",
+            "layout": "sunburst",
+            "palette": 0,
+            "emblem": 2,
+            "wear": "sun-bleached enamel",
+            "seed": 726367790698,
+            "serial": 72,
+            "design_id": "fleet-072"
+          }
+        },
+        "orange": {
+          "file": "cabins/a91ee4e66a/orange.dds",
+          "sha256": "de4f97aae797d1c830eda72f10d8b7840088209f819aa9f8b3094061f579d20f",
+          "name": "Dusk Kestrel Cartage",
+          "design": {
+            "name": "Dusk Kestrel Cartage",
+            "layout": "scalloped belt",
+            "palette": 5,
+            "emblem": 7,
+            "wear": "retired decal ghosts",
+            "seed": 726367790799,
+            "serial": 73,
+            "design_id": "fleet-073"
+          }
+        },
+        "blue": {
+          "file": "cabins/a91ee4e66a/blue.dds",
+          "sha256": "5733c685719b9770d3fc209e3463c92da47c5c4ab60ed6126420ca6f433347d8",
+          "name": "Ember Causeway Freight",
+          "design": {
+            "name": "Ember Causeway Freight",
+            "layout": "orbit sweep",
+            "palette": 10,
+            "emblem": 2,
+            "wear": "dust tide",
+            "seed": 726367790900,
+            "serial": 74,
+            "design_id": "fleet-074"
+          }
+        },
+        "rust": {
+          "file": "cabins/a91ee4e66a/rust.dds",
+          "sha256": "0ea88a7a892f4842fd061df923c3a0f57f52c64109e5e87d83db98519ae9588d",
+          "name": "Unmarked Iron oxide",
+          "design": {
+            "name": "Unmarked Iron oxide",
+            "layout": "unbranded",
+            "palette": 2,
+            "emblem": -1,
+            "wear": "sun-bleached enamel",
+            "seed": 726367791005,
+            "serial": 75,
+            "design_id": "oxide-a91ee4e66a"
+          }
+        }
+      },
+      "uv_aliases": [
+        0,
+        1,
+        2
+      ],
+      "resolution": 1024
+    },
+    {
+      "model": "volvo.vnl2018",
+      "cabin": "s740.volvo.vnl2018.cabin",
+      "key": "12a9aadc6d",
+      "status": "ok",
+      "reason": "",
+      "uv_source": "dlc_volvo_vnl2018.scs:/vehicle/truck/volvo_vnl2018/cabin/s740.pmg",
+      "model_sha256": "054722a7e9107f7c730795b7d448fe6cae9ca9be7b82608fe4692f7656c08832",
+      "geometry_sha256": "8fa66a26c902bfae6b0cd23985241ddc55b2219b25211b92d7e319c2dcb0cc71",
+      "alternate_uvset": false,
+      "variants": {
+        "ghost": {
+          "file": "cabins/12a9aadc6d/ghost.dds",
+          "sha256": "35fcd20865d1cc98eaeb8252ae12a46d8b464931f830850f767e3aad5349c014",
+          "name": "Fern Badger Haulage",
+          "design": {
+            "name": "Fern Badger Haulage",
+            "layout": "contour waves",
+            "palette": 7,
+            "emblem": 5,
+            "wear": "salt freckles",
+            "seed": 80155958381,
+            "serial": 75,
+            "design_id": "fleet-075"
+          }
+        },
+        "orange": {
+          "file": "cabins/12a9aadc6d/orange.dds",
+          "sha256": "39479d866e20559e83583aaa51689f128442ee217b47254adbcd1a4acde15ed5",
+          "name": "Cinder Atlas Cartage",
+          "design": {
+            "name": "Cinder Atlas Cartage",
+            "layout": "sawtooth",
+            "palette": 0,
+            "emblem": 0,
+            "wear": "oxidized edge runs",
+            "seed": 80155958482,
+            "serial": 76,
+            "design_id": "fleet-076"
+          }
+        },
+        "blue": {
+          "file": "cabins/12a9aadc6d/blue.dds",
+          "sha256": "23829d30079884603e0222471b260093a1825f41d1d20fe88ad5b1a5c605b148",
+          "name": "Silver Saguaro Freight",
+          "design": {
+            "name": "Silver Saguaro Freight",
+            "layout": "stepped sash",
+            "palette": 5,
+            "emblem": 5,
+            "wear": "patch-primer repairs",
+            "seed": 80155958583,
+            "serial": 77,
+            "design_id": "fleet-077"
+          }
+        },
+        "rust": {
+          "file": "cabins/12a9aadc6d/rust.dds",
+          "sha256": "74299c8ab80919de7abd2898064ab0e2e55956bf2d387907eaa0537d78c72ce2",
+          "name": "Unmarked Fern oxide",
+          "design": {
+            "name": "Unmarked Fern oxide",
+            "layout": "unbranded",
+            "palette": 7,
+            "emblem": -1,
+            "wear": "salt freckles",
+            "seed": 80155958688,
+            "serial": 78,
+            "design_id": "oxide-12a9aadc6d"
+          }
+        }
+      },
+      "uv_aliases": [
+        0,
+        1,
+        2
+      ],
+      "resolution": 1024
+    },
+    {
+      "model": "kenworth.t680_2022",
+      "cabin": "s76h.kenworth.t680_2022.cabin",
+      "key": "3acf10b7b6",
+      "status": "plain only",
+      "reason": "Paint UV aliases 0/1/2 are not a single unambiguous stream",
+      "uv_source": "dlc_kenworth_t680_2022.scs:/vehicle/truck/kenworth_t680_2022/cabin/s76h.pmg",
+      "model_sha256": "49f12d717d3d9b5a70d174a8346a87257fa59e8c65a61aca39e6b5cc677ea892",
+      "geometry_sha256": "6e46da919050782f62b88e805db869bcfc73e058697ab8cfdc2f62ecdebb24a4",
+      "alternate_uvset": false,
+      "variants": {}
+    },
+    {
+      "model": "westernstar.5700xe",
+      "cabin": "s82.westernstar.5700xe.cabin",
+      "key": "76d87168de",
+      "status": "ok",
+      "reason": "",
+      "uv_source": "dlc_westernstar_5700xe.scs:/vehicle/truck/westernstar_5700xe/cabin/s82.pmg",
+      "model_sha256": "d7f141eaccb36d0c3543b37c995a96bbc43004aced671c92def434387a1bc71e",
+      "geometry_sha256": "6f995517e274293d02dfce257d498ac548c1575891fe91019ff8329bbb8b2729",
+      "alternate_uvset": false,
+      "variants": {
+        "ghost": {
+          "file": "cabins/76d87168de/ghost.dds",
+          "sha256": "1291a35c127886939dc58fbfbf607c847f8b1845021ba2d861aca8a55688e930",
+          "name": "Saffron Drift Haulage",
+          "design": {
+            "name": "Saffron Drift Haulage",
+            "layout": "crown pinstripes",
+            "palette": 2,
+            "emblem": 8,
+            "wear": "retired decal ghosts",
+            "seed": 510437451998,
+            "serial": 78,
+            "design_id": "fleet-078"
+          }
+        },
+        "orange": {
+          "file": "cabins/76d87168de/orange.dds",
+          "sha256": "528c098bdbdd485007852c6c508aff51280529a677fda88d1495b9914bf6cb43",
+          "name": "Blue Thistle Cartage",
+          "design": {
+            "name": "Blue Thistle Cartage",
+            "layout": "twin rails",
+            "palette": 7,
+            "emblem": 3,
+            "wear": "dust tide",
+            "seed": 510437452099,
+            "serial": 79,
+            "design_id": "fleet-079"
+          }
+        },
+        "blue": {
+          "file": "cabins/76d87168de/blue.dds",
+          "sha256": "0f0a4b1dccdf31b578301a7455ecba634c6c305f6bba769f385135e610fa9584",
+          "name": "Wren Hollow Freight",
+          "design": {
+            "name": "Wren Hollow Freight",
+            "layout": "racing blocks",
+            "palette": 0,
+            "emblem": 8,
+            "wear": "sun-bleached enamel",
+            "seed": 510437452200,
+            "serial": 80,
+            "design_id": "fleet-080"
+          }
+        },
+        "rust": {
+          "file": "cabins/76d87168de/rust.dds",
+          "sha256": "1c4f23430ec8075e4456e4d466309a221dd5fe88a21e51467524ff3f7f532d81",
+          "name": "Unmarked Saffron oxide",
+          "design": {
+            "name": "Unmarked Saffron oxide",
+            "layout": "unbranded",
+            "palette": 0,
+            "emblem": -1,
+            "wear": "retired decal ghosts",
+            "seed": 510437452305,
+            "serial": 81,
+            "design_id": "oxide-76d87168de"
+          }
+        }
+      },
+      "uv_aliases": [
+        0,
+        1,
+        2
+      ],
+      "resolution": 1024
+    },
+    {
+      "model": "kenworth.w900",
+      "cabin": "s86.kenworth.w900.cabin",
+      "key": "013009bbcc",
+      "status": "plain only",
+      "reason": "Paint UV aliases 0/1/2 are not a single unambiguous stream",
+      "uv_source": "dlc_kenworth_w900.scs:/vehicle/truck/kenworth_w900/cabin/sleeper_86.pmg",
+      "model_sha256": "03fe76def1fed75760f10776fe79013165461f30df17f5c9305496d3941c0f71",
+      "geometry_sha256": "2bb49cd8f675890b9dbfb96bc3ef656fbb3484daa6980562169a12df5fe1d2b1",
+      "alternate_uvset": false,
+      "variants": {}
+    },
+    {
+      "model": "volvo.vnl2018",
+      "cabin": "s860.volvo.vnl2018.cabin",
+      "key": "1543e8c55c",
+      "status": "ok",
+      "reason": "",
+      "uv_source": "dlc_volvo_vnl2018.scs:/vehicle/truck/volvo_vnl2018/cabin/s860.pmg",
+      "model_sha256": "ff1525c54fb4a3ea44e5f24bbf96e5aeda35d1f6ce6a8c1b0be7e5d7c3327ae7",
+      "geometry_sha256": "3006afe2c9bb6c67b6c20164c702f9668f1295f57d0a125c3054856ebb7a5ef6",
+      "alternate_uvset": false,
+      "variants": {
+        "ghost": {
+          "file": "cabins/1543e8c55c/ghost.dds",
+          "sha256": "b80f9fbf8c9ab82b28e651bde536b4a81503006e4b8485ceb0baecc39e7fbc44",
+          "name": "Velvet Quarry Haulage",
+          "design": {
+            "name": "Velvet Quarry Haulage",
+            "layout": "chevron fan",
+            "palette": 9,
+            "emblem": 1,
+            "wear": "oxidized edge runs",
+            "seed": 91333641564,
+            "serial": 81,
+            "design_id": "fleet-081"
+          }
+        },
+        "orange": {
+          "file": "cabins/1543e8c55c/orange.dds",
+          "sha256": "e3e939c2e72ba546799f30637d3c96f9b9beb287c48f92d4c8923b9b5942d0aa",
+          "name": "Garnet Switch Cartage",
+          "design": {
+            "name": "Garnet Switch Cartage",
+            "layout": "mountain cut",
+            "palette": 2,
+            "emblem": 6,
+            "wear": "patch-primer repairs",
+            "seed": 91333641665,
+            "serial": 82,
+            "design_id": "fleet-082"
+          }
+        },
+        "blue": {
+          "file": "cabins/1543e8c55c/blue.dds",
+          "sha256": "5a31ae811da0c1c8725d395211f5b7650538550c7309340fd22599f18e200e1d",
+          "name": "Rust Petrel Freight",
+          "design": {
+            "name": "Rust Petrel Freight",
+            "layout": "broken arrow",
+            "palette": 7,
+            "emblem": 1,
+            "wear": "salt freckles",
+            "seed": 91333641766,
+            "serial": 83,
+            "design_id": "fleet-083"
+          }
+        },
+        "rust": {
+          "file": "cabins/1543e8c55c/rust.dds",
+          "sha256": "06d645761ce1570d2635b76b6457e76a178933a73c864c30b0f5e48130e1c739",
+          "name": "Unmarked Velvet oxide",
+          "design": {
+            "name": "Unmarked Velvet oxide",
+            "layout": "unbranded",
+            "palette": 5,
+            "emblem": -1,
+            "wear": "oxidized edge runs",
+            "seed": 91333641871,
+            "serial": 84,
+            "design_id": "oxide-1543e8c55c"
+          }
+        }
+      },
+      "uv_aliases": [
+        0,
+        1,
+        2
+      ],
+      "resolution": 1024
+    },
+    {
+      "model": "intnational.lonestar",
+      "cabin": "skyrise.intnational.lonestar.cabin",
+      "key": "a0681c08a2",
+      "status": "ok",
+      "reason": "",
+      "uv_source": "dlc_international_lonestar.scs:/vehicle/truck/intnational_lonestar/cabin/skyrise.pmg",
+      "model_sha256": "f07503304ffcbd3a49819a3ce3e20b93b4845cb3a5f2696044d646f9378e9932",
+      "geometry_sha256": "07ac80e0c1414229889e8e3d89f1e58a375d38aa31f6dbf6c090bbb9563c813f",
+      "alternate_uvset": false,
+      "variants": {
+        "ghost": {
+          "file": "cabins/a0681c08a2/ghost.dds",
+          "sha256": "2a489e29a6c2ecd52abdd9e20ee7feb9e3bca2b320f3e9451750a8feac90591c",
+          "name": "Willow Circuit Haulage",
+          "design": {
+            "name": "Willow Circuit Haulage",
+            "layout": "orbit sweep",
+            "palette": 4,
+            "emblem": 4,
+            "wear": "dust tide",
+            "seed": 688941435042,
+            "serial": 84,
+            "design_id": "fleet-084"
+          }
+        },
+        "orange": {
+          "file": "cabins/a0681c08a2/orange.dds",
+          "sha256": "d68b6fb46f304681befcd9894f4a5c8f8a6ef9869c5de2926aca7674b89fd66a",
+          "name": "Alder Orbit Cartage",
+          "design": {
+            "name": "Alder Orbit Cartage",
+            "layout": "sunburst",
+            "palette": 9,
+            "emblem": 9,
+            "wear": "sun-bleached enamel",
+            "seed": 688941435143,
+            "serial": 85,
+            "design_id": "fleet-085"
+          }
+        },
+        "blue": {
+          "file": "cabins/a0681c08a2/blue.dds",
+          "sha256": "49144f7beab4c0ba7d73ef1d9feee69323daab7f1c2b0637480a4188db637273",
+          "name": "Marsh Sundial Freight",
+          "design": {
+            "name": "Marsh Sundial Freight",
+            "layout": "scalloped belt",
+            "palette": 2,
+            "emblem": 4,
+            "wear": "retired decal ghosts",
+            "seed": 688941435244,
+            "serial": 86,
+            "design_id": "fleet-086"
+          }
+        },
+        "rust": {
+          "file": "cabins/a0681c08a2/rust.dds",
+          "sha256": "f6ec3cbb1897540e09cff0913998463a86cba4d97c572edc94fb1bc4e4c6880e",
+          "name": "Unmarked Willow oxide",
+          "design": {
+            "name": "Unmarked Willow oxide",
+            "layout": "unbranded",
+            "palette": 10,
+            "emblem": -1,
+            "wear": "dust tide",
+            "seed": 688941435349,
+            "serial": 87,
+            "design_id": "oxide-a0681c08a2"
+          }
+        }
+      },
+      "uv_aliases": [
+        0,
+        1,
+        2
+      ],
+      "resolution": 1024
+    },
+    {
+      "model": "intnational.lt",
+      "cabin": "skyrise.intnational.lt.cabin",
+      "key": "e92ac7afd7",
+      "status": "plain only",
+      "reason": "Paint UV aliases 0/1/2 are not a single unambiguous stream",
+      "uv_source": "dlc_international_lt.scs:/vehicle/truck/intnational_lt/cabin/skyrise.pmg",
+      "model_sha256": "3e6c6ba83173107a4247ebf3108215c37910f46fbbd1549c800bf87668e5377c",
+      "geometry_sha256": "bbf08df217ef130cb94241d6510c0381b529e523b79d51d2ac88e878cafaa6f1",
+      "alternate_uvset": false,
+      "variants": {}
+    },
+    {
+      "model": "kenworth.t680",
+      "cabin": "standard.kenworth.t680.cabin",
+      "key": "6b6545f602",
+      "status": "plain only",
+      "reason": "Paint UV aliases 0/1/2 are not a single unambiguous stream",
+      "uv_source": "dlc_kenworth_t680.scs:/vehicle/truck/kenworth_t680/truck.pmg",
+      "model_sha256": "fd0692ee3677be7b79a95d4755b642d0b448837eebac6622f47586fe51b38368",
+      "geometry_sha256": "28fc9ed18c648c5d5b7f9fcac61fad83ad4db1601a828bdf288f56b093e97c5c",
+      "alternate_uvset": false,
+      "variants": {}
+    },
+    {
+      "model": "peterbilt.389",
+      "cabin": "standard.peterbilt.389.cabin",
+      "key": "013d2c5e14",
+      "status": "plain only",
+      "reason": "Paint UV aliases 0/1/2 are not a single unambiguous stream",
+      "uv_source": "dlc_peterbilt_389.scs:/vehicle/truck/peterbilt_389/truck.pmg",
+      "model_sha256": "e4fd244ef05d646f56902376e308777b1a111252842dfb82bf948bd90cfb73c6",
+      "geometry_sha256": "788a274cf813cf2782bdfff1990e8d31adf1e72bc0a96ebbb884d9032f3eeea1",
+      "alternate_uvset": false,
+      "variants": {}
+    },
+    {
+      "model": "peterbilt.579",
+      "cabin": "standard.peterbilt.579.cabin",
+      "key": "ab34bffee8",
+      "status": "plain only",
+      "reason": "Paint UV aliases 0/1/2 are not a single unambiguous stream",
+      "uv_source": "dlc_peterbilt_579.scs:/vehicle/truck/peterbilt_579/truck.pmg",
+      "model_sha256": "25adb7adf2a674dc6006c04bb0e62626e4f612704ffd56b437d1f0ec1f5ed81b",
+      "geometry_sha256": "1b5a0440ad83c344a90e27b098725e2f87b34deaf0d7fdb3c51ed72ea1131698",
+      "alternate_uvset": false,
+      "variants": {}
+    },
+    {
+      "model": "volvo.vnl",
+      "cabin": "standard.volvo.vnl.cabin",
+      "key": "ee628244b2",
+      "status": "plain only",
+      "reason": "Paint UV aliases 0/1/2 are not a single unambiguous stream",
+      "uv_source": "dlc_volvo_vnl.scs:/vehicle/truck/volvo_vnl/truck.pmg",
+      "model_sha256": "dcfce808d0b04661fc3edb1456dc1fcd7e123ded320b0b68dad6f427eb791881",
+      "geometry_sha256": "b3a780345bb2b6e5469a23e49123eca874e958ad393896da1839d122de38e293",
+      "alternate_uvset": false,
+      "variants": {}
+    }
+  ],
+  "art_revision": 2,
+  "art_direction": "87 independent fleet recipes + 29 unbranded oxide histories"
+}

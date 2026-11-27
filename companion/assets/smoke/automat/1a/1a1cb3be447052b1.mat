@@ -1,0 +1,11 @@
+effect : "eut2.particle.over.rfx" {
+	diffuse : { 1.000000 , 1.000000 , 1.000000 }
+	luminance_night : 0.000000
+	luminance_output : 0.000000
+	texture : "texture_base" {
+		source : "/model/particle/tl_pipe.tobj"
+		mip_filter : none
+		u_address : clamp
+		v_address : clamp
+	}
+}

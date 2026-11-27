@@ -1,0 +1,152 @@
+"""0.56: the air-ride seat - how the driver's seat moves up and down in the cab (a generated mod, the player's files).
+
+The game reads def/vehicle/physics_interior_camera.sii (unit `.picdata`) as ONE global file: the highest mod wins, keys
+are not merged. Like the brakes layer, this starts from the file in use (an "air seat" mod found in the mod folder or
+the Steam Workshop, e.g. Workshop 1341243564 by Momo, else the game's own) and changes only the three seat keys:
+
+* height_limit                       how far the seat can travel (m)            game 0.16  air seat 0.04
+* driver_height_stiffness_factor     how hard the spring pulls the seat back    game 0.55  air seat 3.0
+* driver_height_damping_factor       how quickly the bounce dies out            game 0.4   air seat 0.1
+
+(values compared from the game's file and Momo's mod, 2026-10-14). The pitch keys (limits 5/8, restitution 0.8,
+stiffness 1.0, damping 0.5) stay as the base has them. Output: zz_trucker_life_seat.scs, ABOVE any other seat mod.
+Preset "game" writes nothing (the mod is removed): the game's own seat.
+
+    python -m companion.seat_mod [--preset air|custom] [--dry-run]
+"""
+from __future__ import annotations
+
+from . import res  # 0.80.0: the Framework's / the addons' own files (res.find)
+import argparse
+import json
+import sys
+import zipfile
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from companion.game_files import ATS, MODS  # noqa: E402 - 2026-11-06: not through economy_mod
+from companion.sii_text import get_key, set_key  # noqa: E402
+
+OUT_NAME = "zz_trucker_life_seat.scs"
+SEAT = "def/vehicle/physics_interior_camera.sii"
+KEYS = ("height_limit", "driver_height_stiffness_factor", "driver_height_damping_factor")
+PRESETS = {
+    "game": {"height_limit": 0.16, "driver_height_stiffness_factor": 0.55, "driver_height_damping_factor": 0.4},
+    "air": {"height_limit": 0.04, "driver_height_stiffness_factor": 3.0, "driver_height_damping_factor": 0.1},
+}
+# custom limits for the sliders (a seat cannot travel more than ~25 cm; a 0 spring or damper is not a seat)
+LIMITS = {"height_limit": (0.0, 0.25), "driver_height_stiffness_factor": (0.05, 6.0),
+          "driver_height_damping_factor": (0.0, 2.0)}
+WORKSHOP_AIR_SEAT = "1341243564"
+
+
+def values_for(preset: str, custom: dict | None = None) -> dict:
+    """The three seat values for a preset; "custom" = the player's values (missing / bad ones: the air seat's),
+    each clamped to LIMITS."""
+    if preset in PRESETS:
+        return dict(PRESETS[preset])
+    out = dict(PRESETS["air"])
+    for k, v in (custom or {}).items():
+        if k in out:
+            try:
+                lo, hi = LIMITS[k]
+                out[k] = round(max(lo, min(hi, float(v))), 4)
+            except (TypeError, ValueError):
+                pass
+    return out
+
+
+def choose_base(mods: Path = MODS, ats: Path = ATS) -> tuple[str, str]:
+    """0.74.23.41 (an audit): the seat file of the highest-priority ACTIVE mod (profile order), else the game's."""
+    from companion.mod_sources import whole_file
+    name, text, how = whole_file(SEAT, mods, ats)
+    if WORKSHOP_AIR_SEAT in name:
+        name = f"Workshop {WORKSHOP_AIR_SEAT} ({name})"
+    return (name if how in ("profile order", "game") else f"{name} ({how})"), text
+
+
+def build(preset: str = "air", custom: dict | None = None, base: tuple[str, str] | None = None) -> tuple[str, dict]:
+    name, text = base or choose_base()
+    if not text:
+        raise RuntimeError("no physics_interior_camera.sii found (game folder?)")
+    want = values_for(preset, custom)
+    rep = {"preset": preset, "base": name, "changed": {}, "missing": []}
+    for key in KEYS:
+        old = get_key(text, key)
+        if old is None:
+            rep["missing"].append(key)                # never invent a key the game's file does not have
+            continue
+        text, n = set_key(text, key, float(want[key]))
+        if n:
+            rep["changed"][key] = f"{old} -> {want[key]:g}"
+    if len(rep["missing"]) == len(KEYS):
+        raise RuntimeError("the seat keys are not in the base file - nothing to change")
+    return text, rep
+
+
+MOD_ICON = res.find("assets", "mod_icon.jpg")
+MANIFEST = """SiiNunit
+{{
+mod_package : .package_name
+{{
+	package_version: "1.0"
+	display_name: "ATS Trucker Life - Seat ({preset})"
+	author: "ATS Trucker Life"
+	icon: "mod_icon.jpg"
+	category[]: "other"
+	description_file: "description.txt"
+}}
+}}
+"""
+
+
+def write(text: str, rep: dict, out: Path) -> Path:
+    out.parent.mkdir(parents=True, exist_ok=True)
+    tmp = out.with_suffix(".tmp")
+    with zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED) as z:
+        if MOD_ICON.is_file():
+            z.write(MOD_ICON, "mod_icon.jpg")
+        z.writestr("manifest.sii", MANIFEST.format(preset={"air": "Air seat"}.get(rep["preset"], "Custom")))
+        z.writestr("description.txt", f"Generated by ATS Trucker Life on top of: {rep['base']}\n"
+                                      "Put it ABOVE any other seat / camera physics mod in the Mod Manager.\n"
+                                      + json.dumps(rep["changed"], indent=1))
+        z.writestr(SEAT, text)
+    from companion.mod_sources import replace_file
+    replace_file(tmp, out)
+    from companion.mod_bundle import written
+    return written(out)
+
+
+def remove(mods: Path = MODS) -> bool:
+    from companion.mod_bundle import removed           # 0.69: one bundle (mod_bundle.py)
+    return removed(mods, OUT_NAME)
+
+
+def apply(preset: str, custom: dict | None = None, mods: Path = MODS, base: tuple[str, str] | None = None):
+    """What the Settings button does: "game" removes our mod, anything else (re)writes it. Returns (path|None, rep)."""
+    if preset == "game":
+        return None, {"preset": "game", "removed": remove(mods)}
+    text, rep = build(preset, custom, base)
+    return write(text, rep, _part(mods)), rep
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--preset", choices=("game", "air", "custom"), default="air")
+    ap.add_argument("--dry-run", action="store_true")
+    a = ap.parse_args()
+    if a.dry_run:
+        print(json.dumps(build(a.preset)[1], indent=1))
+        return 0
+    path, rep = apply(a.preset)
+    print(json.dumps(rep, indent=1), path or "")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
+
+
+def _part(mods: Path = MODS) -> Path:
+    from companion.mod_bundle import part
+    return part(mods, OUT_NAME)

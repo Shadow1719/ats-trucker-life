@@ -1,0 +1,38 @@
+/* 0.74.11: Fleet F1 (fleet.js) - the calendar's look (.tlc tokens), dark v6 and paper v7. */
+.tlf{--c-line:rgba(255,255,255,.08);--c-ink:#EEF0F4;--c-mute:#7B8496;--c-sel:#7AA7FF;--c-pos:#4FE3A6;--c-neg:#FF6B57;
+  --c-card:linear-gradient(180deg,rgba(255,255,255,.028),rgba(255,255,255,.012));
+  display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:20px;color:var(--c-ink);margin-top:14px;align-items:start}
+.tlf.v7{--c-line:#B9C9D6;--c-ink:#2B2A26;--c-mute:#6E6A5E;--c-sel:#C2412D;--c-pos:#2F7A3A;--c-card:rgba(255,255,255,.35);
+  font-family:"Courier New",FreeMono,monospace}
+.tlf .fmain{display:flex;flex-direction:column;gap:14px;min-width:0}
+.tlf .fc{background:var(--c-card);border:1px solid var(--c-line);border-radius:18px;padding:16px 18px}
+.tlf.v7 .fc{border-radius:4px}
+.tlf .fh{display:flex;justify-content:space-between;align-items:flex-start}
+.tlf h2{font-size:22px;font-weight:700} .tlf h3{font-size:21px;margin-top:4px} .tlf h4{font-size:16px;margin:2px 0 4px}
+.tlf .sub{font-size:12px;color:var(--c-mute);margin-top:3px}
+.tlf .chip{display:inline-block;margin-left:8px;font-size:10.5px;letter-spacing:.8px;padding:2px 7px;border:1px dashed var(--c-mute);border-radius:6px}
+.tlf .fm{text-align:right} .tlf .fm span{display:block;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--c-mute)}
+.tlf .fm b{font-size:24px;font-weight:600}
+.tlf .fg{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.tlf .eb{font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:var(--c-mute);font-weight:600;margin-bottom:6px}
+.tlf .kv{display:flex;justify-content:space-between;gap:10px;font-size:13px;margin-top:4px}
+.tlf .mu{color:var(--c-mute)} .tlf .pos{color:var(--c-pos)} .tlf .neg{color:var(--c-neg)} .tlf .sm{font-size:11.5px;line-height:1.45;margin-top:6px}
+.tlf table{width:100%;border-collapse:collapse;font-size:13px}
+.tlf th{font-size:11px;letter-spacing:.8px;text-transform:uppercase;color:var(--c-mute);text-align:left;font-weight:600;padding:6px 8px;border-bottom:1px solid var(--c-line)}
+.tlf td{padding:7px 8px;border-bottom:1px solid var(--c-line);white-space:nowrap}
+.tlf .ft tr[data-id]{cursor:pointer} .tlf .ft tr[data-id]:hover td{background:rgba(127,127,127,.06)}
+.tlf .ft tr.sel td{background:rgba(245,184,46,.16)} .tlf .ft tr.sel td:first-child{box-shadow:inset 3px 0 0 #F5B82E}
+.tlf .fd{position:sticky;top:12px}
+.tlf .fk{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+.tlf .fk div{border:1px solid var(--c-line);border-radius:12px;padding:8px 10px} .tlf .fk span{display:block;font-size:11px;color:var(--c-mute)}
+.tlf .fk b{font-size:17px;font-weight:600}
+.tlf .fsk .r{display:flex;justify-content:space-between;align-items:center;font-size:12.5px;margin-top:5px}
+.tlf .fsk i{display:flex;gap:3px} .tlf .fsk b{width:16px;height:9px;border-radius:2px;background:rgba(127,127,127,.25)}
+.tlf .fsk b.on{background:#F5B82E}
+.tlf .fdl{font-size:12px;margin-top:4px} .tlf .fdl td,.tlf .fdl th{padding:4px 6px}
+.tlf .fth{display:flex;justify-content:space-between;align-items:center}
+.tlf .fw{display:flex;gap:4px} .tlf .fw a{cursor:pointer;font-size:12px;padding:3px 9px;border:1px solid var(--c-line);border-radius:8px;color:var(--c-mute)}
+.tlf .fw a.on{color:var(--c-ink);border-color:#F5B82E}
+.tlf .fal .al{padding:8px 10px;border-radius:10px;margin-top:6px;border-left:3px solid var(--c-mute);background:rgba(127,127,127,.06);font-size:13px}
+.tlf .al-bad{border-left-color:var(--c-neg)} .tlf .al-warn{border-left-color:#F5B82E}
+@media (max-width:1000px){.tlf{grid-template-columns:1fr}.tlf .fd{position:static}}

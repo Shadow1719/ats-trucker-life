@@ -1,0 +1,813 @@
+{
+  "schema": 1,
+  "currency": "USD",
+  "_readme": "Prețuri implicite, de modificat din aplicație (tab-ul Prețuri). Sumele sunt în dolari.",
+  "cabs": {
+    "default": "unknown",
+    "by_truck_id": {},
+    "by_name": {}
+  },
+  "rules": [
+    {
+      "id": "sleep-daycab-motel",
+      "description": "Daycab-ul nu are pat: somnul înseamnă o noapte la motel.",
+      "on": "sleep",
+      "if": {
+        "var": "truck.cab",
+        "eq": "daycab"
+      },
+      "then": {
+        "charge": {
+          "category": "motel",
+          "amount": 89,
+          "label": "Motel night"
+        }
+      }
+    },
+    {
+      "id": "sleep-sleeper-shower",
+      "description": "Cabina cu pat doarme gratis, dar uneori plătește un duș.",
+      "on": "sleep",
+      "if": {
+        "var": "truck.cab",
+        "in": [
+          "small_sleeper",
+          "big_sleeper"
+        ]
+      },
+      "then": {
+        "charge": {
+          "category": "shower",
+          "amount": 15,
+          "chance": 0.5,
+          "label": "Truck stop shower"
+        }
+      }
+    },
+    {
+      "id": "refuel-commodities",
+      "description": "La alimentare, șoferul își cumpără ceva din magazin.",
+      "on": "refuel",
+      "if": {
+        "var": "truck.cab",
+        "eq": "daycab"
+      },
+      "then": {
+        "charge": {
+          "category": "commodities",
+          "min": 8,
+          "max": 20,
+          "chance": 0.7,
+          "label": "Gas station shopping"
+        }
+      },
+      "else": [
+        {
+          "charge": {
+            "category": "commodities",
+            "min": 15,
+            "max": 35,
+            "chance": 0.4,
+            "label": "Gas station shopping"
+          }
+        }
+      ]
+    },
+    {
+      "id": "refuel-meal",
+      "description": "A sit-down meal at the truck stop, at most once every few hours. Eaten at the next stop: takes all of the hunger (a snack 20-30 %, gas-station food 50-60 %).",
+      "on": "refuel",
+      "if": {
+        "var": "meal.minutes_since",
+        "gte": 240
+      },
+      "then": {
+        "charge": {
+          "category": "food",
+          "min": 18,
+          "max": 32,
+          "chance": 0.85,
+          "label": "Sit-down meal (restaurant / truck stop)"
+        }
+      }
+    },
+    {
+      "id": "supply-coffee",
+      "description": "Refills the cab stock at the gas station when it runs low (visible items on the dash plus what you store out of sight in your own truck); price per missing unit. Without the stock feature: on a timer when the cab shows the item.",
+      "on": "refuel",
+      "if": {
+        "any": [
+          {
+            "all": [
+              {
+                "var": "can_stock.coffee",
+                "eq": true
+              },
+              {
+                "var": "stock_low.coffee",
+                "eq": true
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "var": "acc.coffee",
+                "eq": true
+              },
+              {
+                "not": {
+                  "var": "stock.coffee",
+                  "exists": true
+                }
+              },
+              {
+                "var": "since.supply-coffee",
+                "gte": 360
+              }
+            ]
+          }
+        ]
+      },
+      "then": {
+        "charge": {
+          "category": "commodities",
+          "min": 2,
+          "max": 3,
+          "per": "stock_missing.coffee",
+          "label": "Coffee refill"
+        }
+      }
+    },
+    {
+      "id": "supply-water",
+      "description": "Refills the cab stock at the gas station when it runs low (visible items on the dash plus what you store out of sight in your own truck); price per missing unit. Without the stock feature: on a timer when the cab shows the item.",
+      "on": "refuel",
+      "if": {
+        "any": [
+          {
+            "all": [
+              {
+                "var": "can_stock.water",
+                "eq": true
+              },
+              {
+                "var": "stock_low.water",
+                "eq": true
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "var": "acc.water",
+                "eq": true
+              },
+              {
+                "not": {
+                  "var": "stock.water",
+                  "exists": true
+                }
+              },
+              {
+                "var": "since.supply-water",
+                "gte": 4320
+              }
+            ]
+          }
+        ]
+      },
+      "then": {
+        "charge": {
+          "category": "commodities",
+          "min": 1,
+          "max": 2,
+          "per": "stock_missing.water",
+          "label": "Water bottles"
+        }
+      }
+    },
+    {
+      "id": "supply-soda",
+      "description": "Refills the cab stock at the gas station when it runs low (visible items on the dash plus what you store out of sight in your own truck); price per missing unit. Without the stock feature: on a timer when the cab shows the item.",
+      "on": "refuel",
+      "if": {
+        "any": [
+          {
+            "all": [
+              {
+                "var": "can_stock.soda",
+                "eq": true
+              },
+              {
+                "var": "stock_low.soda",
+                "eq": true
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "var": "acc.soda",
+                "eq": true
+              },
+              {
+                "not": {
+                  "var": "stock.soda",
+                  "exists": true
+                }
+              },
+              {
+                "var": "since.supply-soda",
+                "gte": 1440
+              }
+            ]
+          }
+        ]
+      },
+      "then": {
+        "charge": {
+          "category": "commodities",
+          "min": 2,
+          "max": 3,
+          "per": "stock_missing.soda",
+          "label": "Soda cans"
+        }
+      }
+    },
+    {
+      "id": "supply-snacks",
+      "description": "Refills the cab stock at the gas station when it runs low (visible items on the dash plus what you store out of sight in your own truck); price per missing unit. Without the stock feature: on a timer when the cab shows the item.",
+      "on": "refuel",
+      "if": {
+        "any": [
+          {
+            "all": [
+              {
+                "var": "can_stock.snacks",
+                "eq": true
+              },
+              {
+                "var": "stock_low.snacks",
+                "eq": true
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "var": "acc.snacks",
+                "eq": true
+              },
+              {
+                "not": {
+                  "var": "stock.snacks",
+                  "exists": true
+                }
+              },
+              {
+                "var": "since.supply-snacks",
+                "gte": 720
+              }
+            ]
+          }
+        ]
+      },
+      "then": {
+        "charge": {
+          "category": "food",
+          "min": 2,
+          "max": 4,
+          "per": "stock_missing.snacks",
+          "label": "Snacks"
+        }
+      }
+    },
+    {
+      "id": "supply-toiletries",
+      "description": "Bought at the gas station when the truck has a toiletries accessory.",
+      "on": "refuel",
+      "if": {
+        "all": [
+          {
+            "var": "acc.toiletries",
+            "eq": true
+          },
+          {
+            "var": "since.supply-toiletries",
+            "gte": 10080
+          }
+        ]
+      },
+      "then": {
+        "charge": {
+          "category": "commodities",
+          "min": 8,
+          "max": 16,
+          "chance": 0.9,
+          "label": "Toiletries"
+        }
+      }
+    },
+    {
+      "id": "supply-air_freshener",
+      "description": "Bought at the gas station when the truck has an air freshener.",
+      "on": "refuel",
+      "if": {
+        "all": [
+          {
+            "var": "acc.air_freshener",
+            "eq": true
+          },
+          {
+            "var": "since.supply-air_freshener",
+            "gte": 20160
+          }
+        ]
+      },
+      "then": {
+        "charge": {
+          "category": "commodities",
+          "min": 3,
+          "max": 6,
+          "chance": 0.9,
+          "label": "Air freshener"
+        }
+      }
+    },
+    {
+      "id": "supply-reading",
+      "description": "Bought at the gas station when the truck has magazines, books or a map.",
+      "on": "refuel",
+      "if": {
+        "all": [
+          {
+            "var": "acc.reading",
+            "eq": true
+          },
+          {
+            "var": "since.supply-reading",
+            "gte": 10080
+          }
+        ]
+      },
+      "then": {
+        "charge": {
+          "category": "commodities",
+          "min": 4,
+          "max": 9,
+          "chance": 0.5,
+          "label": "Magazines"
+        }
+      }
+    },
+    {
+      "id": "supply-first_aid",
+      "description": "First-aid kit refilled at the gas station when the cab has one.",
+      "on": "refuel",
+      "if": {
+        "all": [
+          {
+            "var": "acc.first_aid",
+            "eq": true
+          },
+          {
+            "var": "since.supply-first_aid",
+            "gte": 43200
+          }
+        ]
+      },
+      "then": {
+        "charge": {
+          "category": "commodities",
+          "min": 15,
+          "max": 30,
+          "chance": 0.9,
+          "label": "First-aid refill"
+        }
+      }
+    },
+    {
+      "id": "supply-pet",
+      "description": "Cat food and litter at the gas station when there is a cat in the cab.",
+      "on": "refuel",
+      "if": {
+        "all": [
+          {
+            "var": "acc.pet",
+            "eq": true
+          },
+          {
+            "var": "since.supply-pet",
+            "gte": 4320
+          }
+        ]
+      },
+      "then": {
+        "charge": {
+          "category": "commodities",
+          "min": 6,
+          "max": 14,
+          "chance": 0.9,
+          "label": "Cat food & litter"
+        }
+      }
+    },
+    {
+      "id": "carry-water",
+      "description": "One water bottle for the road at every refuel, when the driver has none (not a stock).",
+      "on": "refuel",
+      "if": {
+        "var": "carry_missing.water",
+        "gte": 1
+      },
+      "then": {
+        "charge": {
+          "category": "commodities",
+          "min": 1,
+          "max": 2,
+          "label": "Water for the road"
+        }
+      },
+      "enabled": true,
+      "charge_later": true
+    },
+    {
+      "id": "carry-coffee",
+      "description": "One coffee to go at every refuel, when the driver has none (not a stock).",
+      "on": "refuel",
+      "if": {
+        "var": "carry_missing.coffee",
+        "gte": 1
+      },
+      "then": {
+        "charge": {
+          "category": "commodities",
+          "min": 2,
+          "max": 3,
+          "label": "Coffee to go"
+        }
+      },
+      "enabled": true,
+      "charge_later": true
+    },
+    {
+      "id": "carry-snacks",
+      "description": "One snack (a candy bar) for the road at every refuel, when the driver has none (not a stock).",
+      "on": "refuel",
+      "if": {
+        "var": "carry_missing.snacks",
+        "gte": 1
+      },
+      "then": {
+        "charge": {
+          "category": "food",
+          "min": 2,
+          "max": 3,
+          "label": "Snack for the road"
+        }
+      },
+      "enabled": true,
+      "charge_later": true
+    },
+    {
+      "id": "need-water",
+      "description": "Thirsty and nothing to drink in the cab: a drink at the gas station.",
+      "on": "refuel",
+      "if": {
+        "all": [
+          {
+            "var": "need.thirst",
+            "gte": 60
+          },
+          {
+            "any": [
+              {
+                "var": "stock.drinks",
+                "lte": 0
+              },
+              {
+                "not": {
+                  "var": "stock.drinks",
+                  "exists": true
+                }
+              }
+            ]
+          },
+          {
+            "not": {
+              "var": "carry.water",
+              "gte": 1
+            }
+          }
+        ]
+      },
+      "then": {
+        "charge": {
+          "category": "commodities",
+          "min": 2,
+          "max": 4,
+          "label": "Drink (thirsty)"
+        }
+      }
+    },
+    {
+      "id": "need-coffee",
+      "description": "Sleepy and no coffee in the cab: a coffee at the gas station.",
+      "on": "refuel",
+      "if": {
+        "all": [
+          {
+            "var": "need.fatigue",
+            "gte": 60
+          },
+          {
+            "any": [
+              {
+                "var": "stock.coffee",
+                "lte": 0
+              },
+              {
+                "not": {
+                  "var": "stock.coffee",
+                  "exists": true
+                }
+              }
+            ]
+          },
+          {
+            "not": {
+              "var": "carry.coffee",
+              "gte": 1
+            }
+          }
+        ]
+      },
+      "then": {
+        "charge": {
+          "category": "commodities",
+          "min": 2,
+          "max": 5,
+          "label": "Coffee (sleepy)"
+        }
+      }
+    },
+    {
+      "id": "need-food",
+      "description": "Hungry and no snacks in the cab: food at the gas station, eaten at the next stop (only when the regular meal rule does not apply).",
+      "on": "refuel",
+      "if": {
+        "all": [
+          {
+            "var": "need.hunger",
+            "gte": 60
+          },
+          {
+            "var": "meal.minutes_since",
+            "lt": 240
+          },
+          {
+            "any": [
+              {
+                "var": "stock.snacks",
+                "lte": 0
+              },
+              {
+                "not": {
+                  "var": "stock.snacks",
+                  "exists": true
+                }
+              }
+            ]
+          },
+          {
+            "not": {
+              "var": "carry.snacks",
+              "gte": 1
+            }
+          }
+        ]
+      },
+      "then": {
+        "charge": {
+          "category": "food",
+          "min": 6,
+          "max": 12,
+          "label": "Food (hungry)"
+        }
+      }
+    },
+    {
+      "id": "penalty-hunger",
+      "description": "Hunger reached 100%: an expensive fast-food meal at the next gas station.",
+      "on": "refuel",
+      "if": {
+        "var": "penalty.hunger",
+        "eq": true
+      },
+      "then": {
+        "charge": {
+          "category": "food",
+          "min": 15,
+          "max": 25,
+          "label": "Fast food (starving)"
+        }
+      }
+    },
+    {
+      "id": "penalty-thirst",
+      "description": "Thirst reached 100%: headache pills at the next gas station.",
+      "on": "refuel",
+      "if": {
+        "var": "penalty.thirst",
+        "eq": true
+      },
+      "then": {
+        "charge": {
+          "category": "misc",
+          "min": 6,
+          "max": 12,
+          "label": "Headache pills (dehydrated)"
+        }
+      }
+    },
+    {
+      "id": "penalty-fatigue",
+      "description": "Sleepiness reached 100%: insurance surcharge, charged at the next gas station.",
+      "on": "refuel",
+      "if": {
+        "var": "penalty.fatigue",
+        "eq": true
+      },
+      "then": {
+        "charge": {
+          "category": "misc",
+          "min": 40,
+          "max": 90,
+          "label": "Insurance surcharge (driving exhausted)"
+        }
+      }
+    },
+    {
+      "id": "penalty-stretch",
+      "description": "Stretching reached 100%: back-pain cream at the next gas station.",
+      "on": "refuel",
+      "if": {
+        "var": "penalty.stretch",
+        "eq": true
+      },
+      "then": {
+        "charge": {
+          "category": "misc",
+          "min": 10,
+          "max": 20,
+          "label": "Pharmacy: back pain"
+        }
+      }
+    },
+    {
+      "id": "inspection-hos",
+      "description": "Caught over your hours-of-service at an inspection or a police stop: a fine per started half hour over (hos.fine_units, 1-10). Only when somebody actually checked you.",
+      "on": "inspection",
+      "if": {
+        "var": "hos.over_minutes",
+        "gte": 1
+      },
+      "then": {
+        "charge": {
+          "category": "misc",
+          "min": 250,
+          "max": 350,
+          "per": "hos.fine_units",
+          "label": "DOT fine: hours of service"
+        }
+      },
+      "enabled": true,
+      "charge_later": true
+    },
+    {
+      "id": "refuel-coffee",
+      "description": "Already stopped for fuel and a bit tired: a coffee inside (drunk right away).",
+      "on": "refuel",
+      "if": {
+        "all": [
+          {
+            "var": "need.fatigue",
+            "gte": 30
+          },
+          {
+            "var": "need.fatigue",
+            "lt": 60
+          }
+        ]
+      },
+      "then": {
+        "charge": {
+          "category": "commodities",
+          "min": 2,
+          "max": 4,
+          "chance": 0.6,
+          "label": "Coffee at the gas station"
+        }
+      },
+      "enabled": true,
+      "charge_later": true
+    },
+    {
+      "id": "refuel-drink",
+      "description": "Already stopped for fuel and a bit thirsty: a drink inside.",
+      "on": "refuel",
+      "if": {
+        "all": [
+          {
+            "var": "need.thirst",
+            "gte": 30
+          },
+          {
+            "var": "need.thirst",
+            "lt": 60
+          }
+        ]
+      },
+      "then": {
+        "charge": {
+          "category": "commodities",
+          "min": 2,
+          "max": 3,
+          "chance": 0.6,
+          "label": "Drink at the gas station"
+        }
+      },
+      "enabled": true,
+      "charge_later": true
+    },
+    {
+      "id": "refuel-snack",
+      "description": "Already stopped for fuel and a bit hungry: a snack inside (20-30 % of hunger).",
+      "on": "refuel",
+      "if": {
+        "all": [
+          {
+            "var": "need.hunger",
+            "gte": 30
+          },
+          {
+            "var": "need.hunger",
+            "lt": 60
+          }
+        ]
+      },
+      "then": {
+        "charge": {
+          "category": "food",
+          "min": 2,
+          "max": 5,
+          "chance": 0.5,
+          "label": "Snack at the gas station"
+        }
+      },
+      "enabled": true,
+      "charge_later": true
+    },
+    {
+      "id": "supply-washer_fluid",
+      "description": "Windshield washer fluid, every couple of days.",
+      "on": "refuel",
+      "if": {
+        "var": "since.supply-washer_fluid",
+        "gte": 2880
+      },
+      "then": {
+        "charge": {
+          "category": "commodities",
+          "min": 5,
+          "max": 9,
+          "chance": 0.6,
+          "label": "Windshield washer fluid"
+        }
+      },
+      "enabled": true,
+      "charge_later": true
+    },
+    {
+      "id": "refuel-odds",
+      "description": "Odds and ends at the truck stop now and then (gloves, a phone cable, a lottery ticket...).",
+      "on": "refuel",
+      "if": {
+        "var": "since.refuel-odds",
+        "gte": 720
+      },
+      "then": {
+        "charge": {
+          "category": "commodities",
+          "min": 3,
+          "max": 14,
+          "chance": 0.15,
+          "label": "Truck-stop odds and ends"
+        }
+      },
+      "enabled": true,
+      "charge_later": true
+    }
+  ]
+}

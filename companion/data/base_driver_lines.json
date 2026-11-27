@@ -1,0 +1,902 @@
+{
+ "version": 1,
+ "of": 1142,
+ "lines": [
+  {
+   "id": "APP_DRIVER_REPORT_ACCIDENT_01",
+   "category": "APP_DRIVER_REPORT_ACCIDENT",
+   "text": "Wreck up here, take it easy. They're slowing everybody down.",
+   "tags": "[alert] [clear] [urgent] [helpful]",
+   "folder": "cb"
+  },
+  {
+   "id": "APP_DRIVER_REPORT_ACCIDENT_EASTBOUND",
+   "category": "APP_DRIVER_REPORT_ACCIDENT_EASTBOUND",
+   "text": "Wreck eastbound, take it easy, they're slowing everybody down.",
+   "tags": "[alert] [clear] [urgent] [helpful]",
+   "folder": "cb"
+  },
+  {
+   "id": "APP_DRIVER_REPORT_ACCIDENT_NORTHBOUND",
+   "category": "APP_DRIVER_REPORT_ACCIDENT_NORTHBOUND",
+   "text": "Wreck northbound, take it easy, they're slowing everybody down.",
+   "tags": "[alert] [clear] [urgent] [helpful]",
+   "folder": "cb"
+  },
+  {
+   "id": "APP_DRIVER_REPORT_ACCIDENT_SOUTHBOUND",
+   "category": "APP_DRIVER_REPORT_ACCIDENT_SOUTHBOUND",
+   "text": "Wreck southbound, take it easy, they're slowing everybody down.",
+   "tags": "[alert] [clear] [urgent] [helpful]",
+   "folder": "cb"
+  },
+  {
+   "id": "APP_DRIVER_REPORT_ACCIDENT_WESTBOUND",
+   "category": "APP_DRIVER_REPORT_ACCIDENT_WESTBOUND",
+   "text": "Wreck westbound, take it easy, they're slowing everybody down.",
+   "tags": "[alert] [clear] [urgent] [helpful]",
+   "folder": "cb"
+  },
+  {
+   "id": "APP_DRIVER_REPORT_DEBRIS_03",
+   "category": "APP_DRIVER_REPORT_DEBRIS",
+   "text": "Something's lying in the right lane, go around careful.",
+   "tags": "[alert] [clear] [urgent] [helpful]",
+   "folder": "cb"
+  },
+  {
+   "id": "APP_DRIVER_REPORT_DEBRIS_EASTBOUND",
+   "category": "APP_DRIVER_REPORT_DEBRIS_EASTBOUND",
+   "text": "Debris in the lane eastbound, watch out.",
+   "tags": "[alert] [clear] [urgent] [helpful]",
+   "folder": "cb"
+  },
+  {
+   "id": "APP_DRIVER_REPORT_DEBRIS_NORTHBOUND",
+   "category": "APP_DRIVER_REPORT_DEBRIS_NORTHBOUND",
+   "text": "Debris in the lane northbound, watch out.",
+   "tags": "[alert] [clear] [urgent] [helpful]",
+   "folder": "cb"
+  },
+  {
+   "id": "APP_DRIVER_REPORT_DEBRIS_SOUTHBOUND",
+   "category": "APP_DRIVER_REPORT_DEBRIS_SOUTHBOUND",
+   "text": "Debris in the lane southbound, watch out.",
+   "tags": "[alert] [clear] [urgent] [helpful]",
+   "folder": "cb"
+  },
+  {
+   "id": "APP_DRIVER_REPORT_DEBRIS_WESTBOUND",
+   "category": "APP_DRIVER_REPORT_DEBRIS_WESTBOUND",
+   "text": "Debris in the lane westbound, watch out.",
+   "tags": "[alert] [clear] [urgent] [helpful]",
+   "folder": "cb"
+  },
+  {
+   "id": "APP_DRIVER_REPORT_POLICE_04",
+   "category": "APP_DRIVER_REPORT_POLICE",
+   "text": "Break one-nine, got a bear on the shoulder writing somebody up.",
+   "tags": "[alert] [clear] [urgent] [helpful]",
+   "folder": "cb"
+  },
+  {
+   "id": "APP_DRIVER_REPORT_POLICE_EASTBOUND",
+   "category": "APP_DRIVER_REPORT_POLICE_EASTBOUND",
+   "text": "Heads up eastbound, police got a four-wheeler pulled over on the shoulder.",
+   "tags": "[alert] [clear] [urgent] [helpful]",
+   "folder": "cb"
+  },
+  {
+   "id": "APP_DRIVER_REPORT_POLICE_NORTHBOUND",
+   "category": "APP_DRIVER_REPORT_POLICE_NORTHBOUND",
+   "text": "Heads up northbound, police got a four-wheeler pulled over on the shoulder.",
+   "tags": "[alert] [clear] [urgent] [helpful]",
+   "folder": "cb"
+  },
+  {
+   "id": "APP_DRIVER_REPORT_POLICE_SOUTHBOUND",
+   "category": "APP_DRIVER_REPORT_POLICE_SOUTHBOUND",
+   "text": "Heads up southbound, police got a four-wheeler pulled over on the shoulder.",
+   "tags": "[alert] [clear] [urgent] [helpful]",
+   "folder": "cb"
+  },
+  {
+   "id": "APP_DRIVER_REPORT_POLICE_WESTBOUND",
+   "category": "APP_DRIVER_REPORT_POLICE_WESTBOUND",
+   "text": "Heads up westbound, police got a four-wheeler pulled over on the shoulder.",
+   "tags": "[alert] [clear] [urgent] [helpful]",
+   "folder": "cb"
+  },
+  {
+   "id": "APP_DRIVER_REPORT_ROADWORK_01",
+   "category": "APP_DRIVER_REPORT_ROADWORK",
+   "text": "Construction coming up, lanes are getting tight.",
+   "tags": "[alert] [clear] [urgent] [helpful]",
+   "folder": "cb"
+  },
+  {
+   "id": "APP_DRIVER_REPORT_ROADWORK_EASTBOUND",
+   "category": "APP_DRIVER_REPORT_ROADWORK_EASTBOUND",
+   "text": "Construction eastbound, lanes are getting tight.",
+   "tags": "[alert] [clear] [urgent] [helpful]",
+   "folder": "cb"
+  },
+  {
+   "id": "APP_DRIVER_REPORT_ROADWORK_NORTHBOUND",
+   "category": "APP_DRIVER_REPORT_ROADWORK_NORTHBOUND",
+   "text": "Construction northbound, lanes are getting tight.",
+   "tags": "[alert] [clear] [urgent] [helpful]",
+   "folder": "cb"
+  },
+  {
+   "id": "APP_DRIVER_REPORT_ROADWORK_SOUTHBOUND",
+   "category": "APP_DRIVER_REPORT_ROADWORK_SOUTHBOUND",
+   "text": "Construction southbound, lanes are getting tight.",
+   "tags": "[alert] [clear] [urgent] [helpful]",
+   "folder": "cb"
+  },
+  {
+   "id": "APP_DRIVER_REPORT_ROADWORK_WESTBOUND",
+   "category": "APP_DRIVER_REPORT_ROADWORK_WESTBOUND",
+   "text": "Construction westbound, lanes are getting tight.",
+   "tags": "[alert] [clear] [urgent] [helpful]",
+   "folder": "cb"
+  },
+  {
+   "id": "APP_DRIVER_REPORT_TRAFFIC_04",
+   "category": "APP_DRIVER_REPORT_TRAFFIC",
+   "text": "It's a parking lot up ahead, everybody's on the brakes.",
+   "tags": "[alert] [clear] [urgent] [helpful]",
+   "folder": "cb"
+  },
+  {
+   "id": "APP_DRIVER_REPORT_TRAFFIC_EASTBOUND",
+   "category": "APP_DRIVER_REPORT_TRAFFIC_EASTBOUND",
+   "text": "Traffic's backing up eastbound, brake lights everywhere.",
+   "tags": "[alert] [clear] [urgent] [helpful]",
+   "folder": "cb"
+  },
+  {
+   "id": "APP_DRIVER_REPORT_TRAFFIC_NORTHBOUND",
+   "category": "APP_DRIVER_REPORT_TRAFFIC_NORTHBOUND",
+   "text": "Traffic's backing up northbound, brake lights everywhere.",
+   "tags": "[alert] [clear] [urgent] [helpful]",
+   "folder": "cb"
+  },
+  {
+   "id": "APP_DRIVER_REPORT_TRAFFIC_SOUTHBOUND",
+   "category": "APP_DRIVER_REPORT_TRAFFIC_SOUTHBOUND",
+   "text": "Traffic's backing up southbound, brake lights everywhere.",
+   "tags": "[alert] [clear] [urgent] [helpful]",
+   "folder": "cb"
+  },
+  {
+   "id": "APP_DRIVER_REPORT_TRAFFIC_WESTBOUND",
+   "category": "APP_DRIVER_REPORT_TRAFFIC_WESTBOUND",
+   "text": "Traffic's backing up westbound, brake lights everywhere.",
+   "tags": "[alert] [clear] [urgent] [helpful]",
+   "folder": "cb"
+  },
+  {
+   "id": "APP_DRIVER_REPORT_WEATHER_01",
+   "category": "APP_DRIVER_REPORT_WEATHER",
+   "text": "Weather's getting nasty out here, watch yourselves.",
+   "tags": "[alert] [clear] [urgent] [helpful]",
+   "folder": "cb"
+  },
+  {
+   "id": "APP_DRIVER_REPORT_WEATHER_EASTBOUND",
+   "category": "APP_DRIVER_REPORT_WEATHER_EASTBOUND",
+   "text": "Weather's getting rough eastbound, watch yourselves.",
+   "tags": "[alert] [clear] [urgent] [helpful]",
+   "folder": "cb"
+  },
+  {
+   "id": "APP_DRIVER_REPORT_WEATHER_NORTHBOUND",
+   "category": "APP_DRIVER_REPORT_WEATHER_NORTHBOUND",
+   "text": "Weather's getting rough northbound, watch yourselves.",
+   "tags": "[alert] [clear] [urgent] [helpful]",
+   "folder": "cb"
+  },
+  {
+   "id": "APP_DRIVER_REPORT_WEATHER_SOUTHBOUND",
+   "category": "APP_DRIVER_REPORT_WEATHER_SOUTHBOUND",
+   "text": "Weather's getting rough southbound, watch yourselves.",
+   "tags": "[alert] [clear] [urgent] [helpful]",
+   "folder": "cb"
+  },
+  {
+   "id": "APP_DRIVER_REPORT_WEATHER_WESTBOUND",
+   "category": "APP_DRIVER_REPORT_WEATHER_WESTBOUND",
+   "text": "Weather's getting rough westbound, watch yourselves.",
+   "tags": "[alert] [clear] [urgent] [helpful]",
+   "folder": "cb"
+  },
+  {
+   "id": "CBL_0462",
+   "category": "cb:driver_cb_01",
+   "text": "Is the scale open up ahead?",
+   "tags": "[curious] [conversational]",
+   "folder": "cb"
+  },
+  {
+   "id": "CBL_0473",
+   "category": "cb:driver_cb_01",
+   "text": "Looks closed at the moment.",
+   "tags": "[helpful] [conversational] [relaxed]",
+   "folder": "cb"
+  },
+  {
+   "id": "CBL_0488",
+   "category": "cb:driver_cb_02",
+   "text": "I'm giving this jam some room.",
+   "tags": "[conversational] [relaxed]",
+   "folder": "cb"
+  },
+  {
+   "id": "CBL_0505",
+   "category": "cb:driver_cb_02",
+   "text": "Thanks, that's useful to know.",
+   "tags": "[conversational] [relaxed]",
+   "folder": "cb"
+  },
+  {
+   "id": "L01_0013",
+   "category": "cb:driver_cb_03",
+   "text": "Is the right lane moving any better?",
+   "tags": "[curious] [conversational]",
+   "folder": "cb"
+  },
+  {
+   "id": "L01_0027",
+   "category": "cb:driver_cb_03",
+   "text": "I'll plan on another place to park.",
+   "tags": "[helpful] [conversational] [relaxed]",
+   "folder": "cb"
+  },
+  {
+   "id": "L01_0038",
+   "category": "cb:driver_cb_04",
+   "text": "I'll keep a backup stop in mind.",
+   "tags": "[helpful] [conversational] [relaxed]",
+   "folder": "cb"
+  },
+  {
+   "id": "L01_0050",
+   "category": "cb:driver_cb_04",
+   "text": "Thanks, I'll see what's open.",
+   "tags": "[helpful] [conversational] [relaxed]",
+   "folder": "cb"
+  },
+  {
+   "id": "L01_0066",
+   "category": "cb:driver_cb_05",
+   "text": "This sandwich has logged a few miles too.",
+   "tags": "[amused] [dry] [conversational]",
+   "folder": "cb"
+  },
+  {
+   "id": "L01_0076",
+   "category": "cb:driver_cb_05",
+   "text": "My lunch break's got a better view than the office.",
+   "tags": "[amused] [dry] [conversational]",
+   "folder": "cb"
+  },
+  {
+   "id": "L01_0087",
+   "category": "cb:driver_cb_06",
+   "text": "I need a minute to stretch my legs.",
+   "tags": "[annoyed] [weary] [conversational]",
+   "folder": "cb"
+  },
+  {
+   "id": "L01_0104",
+   "category": "cb:driver_cb_06",
+   "text": "Traffic's backed up around the bend.",
+   "tags": "[alert] [clear] [urgent] [helpful]",
+   "folder": "cb"
+  },
+  {
+   "id": "L01_0115",
+   "category": "cb:driver_cb_07",
+   "text": "Copy, I'll slow down and leave room.",
+   "tags": "[friendly] [conversational]",
+   "folder": "cb"
+  },
+  {
+   "id": "L01_0127",
+   "category": "cb:driver_cb_07",
+   "text": "Anybody know if the lot has opened up?",
+   "tags": "[curious] [conversational]",
+   "folder": "cb"
+  },
+  {
+   "id": "L01_0136",
+   "category": "cb:driver_cb_08",
+   "text": "I'm pulling over because I'm getting sleepy.",
+   "tags": "[conversational] [relaxed]",
+   "folder": "cb"
+  },
+  {
+   "id": "L01_0140",
+   "category": "cb:driver_cb_08",
+   "text": "Just got off the ferry; I'm back on the road.",
+   "tags": "[conversational] [relaxed]",
+   "folder": "cb"
+  },
+  {
+   "id": "need_hungry_4",
+   "category": "need_hungry",
+   "text": "Wonder what's left in that little fridge.",
+   "tags": "[pause] [thoughtful] [quiet]",
+   "folder": ""
+  },
+  {
+   "id": "need_hungry_15",
+   "category": "need_hungry",
+   "text": "Pretty sure I ate the emergency snack.",
+   "tags": "[pause] [dry] [muttering]",
+   "folder": ""
+  },
+  {
+   "id": "need_hungry_25",
+   "category": "need_hungry",
+   "text": "A pickle would be a start.",
+   "tags": "[pause] [amused] [chuckles]",
+   "folder": ""
+  },
+  {
+   "id": "need_hungry_max_6",
+   "category": "need_hungry_max",
+   "text": "I'd argue with a sandwich wrapper right now.",
+   "tags": "[pause] [dry] [frustrated]",
+   "folder": ""
+  },
+  {
+   "id": "need_hungry_max_14",
+   "category": "need_hungry_max",
+   "text": "Feels like my belly's eating itself.",
+   "tags": "[pause] [strained] [tired]",
+   "folder": ""
+  },
+  {
+   "id": "need_sleepy_7",
+   "category": "need_sleepy",
+   "text": "Seat's getting too comfortable for driving.",
+   "tags": "[pause] [muttering] [weary]",
+   "folder": ""
+  },
+  {
+   "id": "need_sleepy_17",
+   "category": "need_sleepy",
+   "text": "Nodding along to a radio with nobody talking.",
+   "tags": "[pause] [tired] [dry]",
+   "folder": ""
+  },
+  {
+   "id": "need_sleepy_23",
+   "category": "need_sleepy",
+   "text": "Parking sign. Better pay attention to that.",
+   "tags": "[pause] [tired] [thoughtful]",
+   "folder": ""
+  },
+  {
+   "id": "need_sleepy_max_3",
+   "category": "need_sleepy_max",
+   "text": "Don't remember passing that last sign.",
+   "tags": "[pause] [frightened] [quiet]",
+   "folder": ""
+  },
+  {
+   "id": "need_sleepy_max_10",
+   "category": "need_sleepy_max",
+   "text": "Wake up long enough to get off the road.",
+   "tags": "[pause] [alarmed] [firm]",
+   "folder": ""
+  },
+  {
+   "id": "need_stretch_3",
+   "category": "need_stretch",
+   "text": "Knees could use a different angle.",
+   "tags": "[pause] [sighs] [muttering]",
+   "folder": ""
+  },
+  {
+   "id": "need_stretch_9",
+   "category": "need_stretch",
+   "text": "Need to stand up at the next stop.",
+   "tags": "[pause] [thoughtful] [tired]",
+   "folder": ""
+  },
+  {
+   "id": "need_stretch_18",
+   "category": "need_stretch",
+   "text": "You'd think this seat would fit me by now.",
+   "tags": "[pause] [dry] [chuckles]",
+   "folder": ""
+  },
+  {
+   "id": "need_stretch_max_3",
+   "category": "need_stretch_max",
+   "text": "Parking first. I can't sit through this.",
+   "tags": "[pause] [firm] [low]",
+   "folder": ""
+  },
+  {
+   "id": "need_stretch_max_15",
+   "category": "need_stretch_max",
+   "text": "Walking break just became mandatory.",
+   "tags": "[pause] [firm] [conversational]",
+   "folder": ""
+  },
+  {
+   "id": "need_thirsty_4",
+   "category": "need_thirsty",
+   "text": "Forgot to refill at the last stop.",
+   "tags": "[pause] [annoyed] [low]",
+   "folder": ""
+  },
+  {
+   "id": "need_thirsty_15",
+   "category": "need_thirsty",
+   "text": "Everything in reach is empty or paperwork.",
+   "tags": "[pause] [annoyed] [conversational]",
+   "folder": ""
+  },
+  {
+   "id": "need_thirsty_23",
+   "category": "need_thirsty",
+   "text": "Jug's back there doing me no good.",
+   "tags": "[pause] [thoughtful] [tired]",
+   "folder": ""
+  },
+  {
+   "id": "need_thirsty_max_3",
+   "category": "need_thirsty_max",
+   "text": "Pulling in. Can't put this off anymore.",
+   "tags": "[pause] [annoyed] [firm]",
+   "folder": ""
+  },
+  {
+   "id": "need_thirsty_max_10",
+   "category": "need_thirsty_max",
+   "text": "Feels like I swallowed the seat cushion.",
+   "tags": "[pause] [weary] [muttering]",
+   "folder": ""
+  },
+  {
+   "id": "pain_back_2",
+   "category": "pain_back",
+   "text": "Need to shift before this gets worse.",
+   "tags": "[pause] [wincing] [soft] [thoughtful]",
+   "folder": ""
+  },
+  {
+   "id": "pain_legs_1",
+   "category": "pain_legs",
+   "text": "My legs need a little daylight.",
+   "tags": "[pause] [strained] [measured] [tired]",
+   "folder": ""
+  },
+  {
+   "id": "react_cold_7",
+   "category": "react_cold",
+   "text": "Winter found the door seals.",
+   "tags": "[pause] [shivering] [measured] [tired]",
+   "folder": ""
+  },
+  {
+   "id": "react_empty_night_7",
+   "category": "react_empty_night",
+   "text": "Just me and these headlights.",
+   "tags": "[pause] [quiet] [measured] [steady]",
+   "folder": ""
+  },
+  {
+   "id": "react_hard_brake_10",
+   "category": "react_hard_brake",
+   "text": "Easy, big girl... easy.",
+   "tags": "[pause] [startled] [alarmed] [urgent] [breathless]",
+   "folder": ""
+  },
+  {
+   "id": "react_hard_brake_27",
+   "category": "react_hard_brake",
+   "text": "Nice save. Keep breathing.",
+   "tags": "[pause] [startled] [alarmed] [urgent] [breathless]",
+   "folder": ""
+  },
+  {
+   "id": "react_heavy_traffic_9",
+   "category": "react_heavy_traffic",
+   "text": "This is gonna take a while.",
+   "tags": "[pause] [annoyed] [weary] [deadpan] [sarcastic]",
+   "folder": ""
+  },
+  {
+   "id": "react_heavy_traffic_22",
+   "category": "react_heavy_traffic",
+   "text": "These brake lights go forever.",
+   "tags": "[pause] [annoyed] [weary] [deadpan] [sarcastic]",
+   "folder": ""
+  },
+  {
+   "id": "react_hot_6",
+   "category": "react_hot",
+   "text": "That air feels like a hair dryer.",
+   "tags": "[pause] [weary] [firm] [hesitant]",
+   "folder": ""
+  },
+  {
+   "id": "react_idiot_16",
+   "category": "react_idiot",
+   "text": "You had plenty of road, buddy.",
+   "tags": "[pause] [annoyed] [sarcastic] [incredulous] [restrained]",
+   "folder": ""
+  },
+  {
+   "id": "react_idiot_26",
+   "category": "react_idiot",
+   "text": "You just made this interesting.",
+   "tags": "[pause] [annoyed] [sarcastic] [incredulous] [restrained]",
+   "folder": ""
+  },
+  {
+   "id": "react_knock_window_3",
+   "category": "react_knock_window",
+   "text": "Okay, okay. I heard you.",
+   "tags": "[pause] [startled] [dry] [soft]",
+   "folder": ""
+  },
+  {
+   "id": "react_lot_full_3",
+   "category": "react_lot_full",
+   "text": "Every space has company already.",
+   "tags": "[pause] [frustrated] [calm] [thoughtful]",
+   "folder": ""
+  },
+  {
+   "id": "react_lot_full_13",
+   "category": "react_lot_full",
+   "text": "Looks like everybody had this idea.",
+   "tags": "[pause] [frustrated] [calm] [thoughtful]",
+   "folder": ""
+  },
+  {
+   "id": "react_lot_illegal_1",
+   "category": "react_lot_illegal",
+   "text": "Ramp it is, though I hate this choice.",
+   "tags": "[pause] [uneasy] [weary] [breathy]",
+   "folder": ""
+  },
+  {
+   "id": "react_lot_spot_found_1",
+   "category": "react_lot_spot_found",
+   "text": "There it is. One open space.",
+   "tags": "[pause] [relieved] [dry] [soft]",
+   "folder": ""
+  },
+  {
+   "id": "react_police_4",
+   "category": "react_police",
+   "text": "Well, there goes my quiet evening.",
+   "tags": "[pause] [annoyed] [dry] [slowly]",
+   "folder": ""
+  },
+  {
+   "id": "react_rain_4",
+   "category": "react_rain",
+   "text": "There goes the dry windshield.",
+   "tags": "[pause] [wary] [dry] [slowly]",
+   "folder": ""
+  },
+  {
+   "id": "react_sunset_9",
+   "category": "react_sunset",
+   "text": "That sky is something else.",
+   "tags": "[pause] [soft] [amazed] [reflective] [warm]",
+   "folder": ""
+  },
+  {
+   "id": "react_sunset_18",
+   "category": "react_sunset",
+   "text": "Somebody really showed off tonight.",
+   "tags": "[pause] [soft] [amazed] [reflective] [warm]",
+   "folder": ""
+  },
+  {
+   "id": "react_ticket_1",
+   "category": "react_ticket",
+   "text": "Great. A ticket for the night.",
+   "tags": "[pause] [annoyed] [wry] [gentle]",
+   "folder": ""
+  },
+  {
+   "id": "react_weather_day_cold_6",
+   "category": "react_weather_day_cold",
+   "text": "I can see my breath at the fuel island.",
+   "tags": "[pause] [shivering] [soft] [tired]",
+   "folder": ""
+  },
+  {
+   "id": "react_weather_day_cool_5",
+   "category": "react_weather_day_cool",
+   "text": "Cool breeze makes this stretch feel shorter.",
+   "tags": "[pause] [relieved] [soft] [steady]",
+   "folder": ""
+  },
+  {
+   "id": "react_weather_day_hot_4",
+   "category": "react_weather_day_hot",
+   "text": "That high sun is cooking the dash.",
+   "tags": "[pause] [annoyed] [breathy] [steady]",
+   "folder": ""
+  },
+  {
+   "id": "react_weather_day_nice_4",
+   "category": "react_weather_day_nice",
+   "text": "Blue sky and a clear view ahead.",
+   "tags": "[pause] [pleased] [soft] [thoughtful]",
+   "folder": ""
+  },
+  {
+   "id": "react_weather_day_warm_7",
+   "category": "react_weather_day_warm",
+   "text": "Window cracked; shirt sleeves rolled.",
+   "tags": "[pause] [weary] [gentle] [steady]",
+   "folder": ""
+  },
+  {
+   "id": "react_weather_evening_cold_6",
+   "category": "react_weather_evening_cold",
+   "text": "Dinner can wait till I warm up.",
+   "tags": "[pause] [shivering] [firm] [amused]",
+   "folder": ""
+  },
+  {
+   "id": "react_weather_evening_cool_5",
+   "category": "react_weather_evening_cool",
+   "text": "Evening air says the jacket was smart.",
+   "tags": "[pause] [relieved] [firm] [slowly]",
+   "folder": ""
+  },
+  {
+   "id": "react_weather_evening_hot_5",
+   "category": "react_weather_evening_hot",
+   "text": "Sticky seat says the day is not over.",
+   "tags": "[pause] [annoyed] [light] [steady]",
+   "folder": ""
+  },
+  {
+   "id": "react_weather_evening_nice_5",
+   "category": "react_weather_evening_nice",
+   "text": "Long shadows make the road look peaceful.",
+   "tags": "[pause] [pleased] [measured] [thoughtful]",
+   "folder": ""
+  },
+  {
+   "id": "react_weather_evening_warm_5",
+   "category": "react_weather_evening_warm",
+   "text": "Dinner might have to wait; this cab’s toasty.",
+   "tags": "[pause] [weary] [quiet] [amused]",
+   "folder": ""
+  },
+  {
+   "id": "react_weather_morning_cold_5",
+   "category": "react_weather_morning_cold",
+   "text": "Sunrise came with a bite today.",
+   "tags": "[pause] [shivering] [gentle] [tired]",
+   "folder": ""
+  },
+  {
+   "id": "react_weather_morning_cool_5",
+   "category": "react_weather_morning_cool",
+   "text": "Dawn feels like jacket weather today.",
+   "tags": "[pause] [relieved] [firm] [strained]",
+   "folder": ""
+  },
+  {
+   "id": "react_weather_morning_hot_5",
+   "category": "react_weather_morning_hot",
+   "text": "Sunrise brought a sticky seat with it.",
+   "tags": "[pause] [annoyed] [light] [thoughtful]",
+   "folder": ""
+  },
+  {
+   "id": "react_weather_morning_nice_4",
+   "category": "react_weather_morning_nice",
+   "text": "Sunrise looks good with the window down.",
+   "tags": "[pause] [pleased] [firm] [hesitant]",
+   "folder": ""
+  },
+  {
+   "id": "react_weather_morning_warm_6",
+   "category": "react_weather_morning_warm",
+   "text": "That early sun feels a little too friendly.",
+   "tags": "[pause] [weary] [light] [steady]",
+   "folder": ""
+  },
+  {
+   "id": "react_weather_night_cold_5",
+   "category": "react_weather_night_cold",
+   "text": "My breath keeps fogging the side window.",
+   "tags": "[pause] [shivering] [conversational] [hesitant]",
+   "folder": ""
+  },
+  {
+   "id": "react_weather_night_cool_5",
+   "category": "react_weather_night_cool",
+   "text": "Dashboard lights look softer on a clear night.",
+   "tags": "[pause] [relieved] [soft] [tired]",
+   "folder": ""
+  },
+  {
+   "id": "react_weather_night_hot_6",
+   "category": "react_weather_night_hot",
+   "text": "Night air feels like a damp towel.",
+   "tags": "[pause] [annoyed] [gentle] [steady]",
+   "folder": ""
+  },
+  {
+   "id": "react_weather_night_nice_4",
+   "category": "react_weather_night_nice",
+   "text": "Windows cracked; the night feels easy.",
+   "tags": "[pause] [pleased] [soft] [steady]",
+   "folder": ""
+  },
+  {
+   "id": "react_weather_night_warm_6",
+   "category": "react_weather_night_warm",
+   "text": "That sticky steering wheel needs a night off.",
+   "tags": "[pause] [weary] [dry] [amused]",
+   "folder": ""
+  },
+  {
+   "id": "relief_coffee_1",
+   "category": "relief_coffee",
+   "text": "There we go. Coffee found the driver.",
+   "tags": "[pause] [satisfied] [low]",
+   "folder": ""
+  },
+  {
+   "id": "relief_meal_2",
+   "category": "relief_meal",
+   "text": "Microwave earned its counter space.",
+   "tags": "[pause] [amused] [satisfied]",
+   "folder": ""
+  },
+  {
+   "id": "relief_snack_1",
+   "category": "relief_snack",
+   "text": "Jerky bought me some goodwill.",
+   "tags": "[pause] [pleased] [dry]",
+   "folder": ""
+  },
+  {
+   "id": "relief_soda_1",
+   "category": "relief_soda",
+   "text": "Bubbles woke my tongue up.",
+   "tags": "[pause] [amused] [satisfied]",
+   "folder": ""
+  },
+  {
+   "id": "relief_stretch_2",
+   "category": "relief_stretch",
+   "text": "Apparently I still have elbows.",
+   "tags": "[pause] [amused] [relaxed]",
+   "folder": ""
+  },
+  {
+   "id": "relief_water_2",
+   "category": "relief_water",
+   "text": "Water's hard to beat when you're thirsty.",
+   "tags": "[pause] [pleased] [low]",
+   "folder": ""
+  },
+  {
+   "id": "stretch_break_done_1",
+   "category": "stretch_break_done",
+   "text": "That walk put some life back in me.",
+   "tags": "[pause] [relieved] [soft] [thoughtful]",
+   "folder": ""
+  },
+  {
+   "id": "stretch_break_due_2",
+   "category": "stretch_break_due",
+   "text": "I should plan a safe place to walk.",
+   "tags": "[pause] [matter-of-fact] [conversational] [amused]",
+   "folder": ""
+  },
+  {
+   "id": "think_family_6",
+   "category": "think_family",
+   "text": "I wonder what they're doing right now. Probably dinner, probably arguing about something stupid. I'd give a lot to be sitting there listening to it.",
+   "tags": "[pause] [nostalgic] [soft] [affectionate] [reflective]",
+   "folder": ""
+  },
+  {
+   "id": "think_food_7",
+   "category": "think_food",
+   "text": "I said I was going to eat healthier this week. Then I smelled fries at the last exit. The plan lasted approximately six hours.",
+   "tags": "[pause] [hungry] [weary] [dry] [conversational]",
+   "folder": ""
+  },
+  {
+   "id": "think_job_7",
+   "category": "think_job",
+   "text": "I like the part where the load is finished and nobody needs anything from me anymore. That's a beautiful moment. Very underrated.",
+   "tags": "[pause] [dry] [thoughtful] [mildly amused] [conversational]",
+   "folder": ""
+  },
+  {
+   "id": "think_money_9",
+   "category": "think_money",
+   "text": "People see a big truck and think money. They don't see the receipts. I should start carrying them around just to ruin everybody's fantasy.",
+   "tags": "[pause] [dry] [thoughtful] [weary] [conversational]",
+   "folder": ""
+  },
+  {
+   "id": "think_morning_5",
+   "category": "think_morning",
+   "text": "Sun's finally up. I always feel a little better once I can see what's ahead of me. Maybe it's just knowing the day has officially started.",
+   "tags": "[pause] [sleepy] [calm] [hopeful] [conversational]",
+   "folder": ""
+  },
+  {
+   "id": "think_night_8",
+   "category": "think_night",
+   "text": "Three hours to go and the coffee's wearing off. That's usually when I start negotiating with myself. Just make it to the next exit, then the next one.",
+   "tags": "[pause] [weary] [reflective] [calm] [conversational]",
+   "folder": ""
+  },
+  {
+   "id": "think_parking_3",
+   "category": "think_parking",
+   "text": "I used to think parking was the easy part of the day. Now I check the options before the sun starts dropping.",
+   "tags": "[pause] [reflective] [annoyed] [firm]",
+   "folder": ""
+  },
+  {
+   "id": "think_road_7",
+   "category": "think_road",
+   "text": "Same road, different weather, different time of day. It never really looks the same twice. Maybe that's why I don't get as tired of it as I thought I would.",
+   "tags": "[pause] [observant] [thoughtful] [relaxed] [conversational]",
+   "folder": ""
+  },
+  {
+   "id": "think_tired_5",
+   "category": "think_tired",
+   "text": "I'm tired enough that the seat feels like a bed. That's dangerous thinking. Need to stay focused until I can park somewhere safe.",
+   "tags": "[pause] [exhausted] [weary] [quiet] [low energy]",
+   "folder": ""
+  },
+  {
+   "id": "think_truck_6",
+   "category": "think_truck",
+   "text": "She's got some miles on her, but so do I. You learn the little noises after a while. You know what's normal and what's gonna cost you money.",
+   "tags": "[pause] [fond] [proud] [relaxed] [conversational]",
+   "folder": ""
+  },
+  {
+   "id": "think_weather_5",
+   "category": "think_weather",
+   "text": "The weather can change everything in about ten minutes. Roads get slick, visibility disappears, and suddenly that delivery time doesn't seem so important anymore.",
+   "tags": "[pause] [observant] [weary] [conversational] [restrained]",
+   "folder": ""
+  },
+  {
+   "id": "wake_bad_sleep_3",
+   "category": "wake_bad_sleep",
+   "text": "Morning came; my back came around later.",
+   "tags": "[pause] [sleepy] [breathy] [steady]",
+   "folder": ""
+  },
+  {
+   "id": "wake_good_sleep_2",
+   "category": "wake_good_sleep",
+   "text": "I feel like myself again. Mostly.",
+   "tags": "[pause] [relieved] [light] [matter-of-fact]",
+   "folder": ""
+  }
+ ]
+}

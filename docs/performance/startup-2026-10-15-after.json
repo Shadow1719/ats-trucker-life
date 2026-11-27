@@ -1,0 +1,52 @@
+{
+  "version": "0.62.8",
+  "imports_s": 0.2171,
+  "init_s": 2.4908,
+  "first_idle_s": 2.8073,
+  "phases": [
+    {
+      "name": "_driver_voice_migration",
+      "seconds": 0.0031
+    },
+    {
+      "name": "_apply_driver_voice",
+      "seconds": 0.0003
+    },
+    {
+      "name": "_style",
+      "seconds": 0.0017
+    },
+    {
+      "name": "_v5_shell",
+      "seconds": 0.0117
+    },
+    {
+      "name": "_tab_live",
+      "seconds": 0.0319
+    },
+    {
+      "name": "_tab_logs",
+      "seconds": 0.0057
+    },
+    {
+      "name": "_tab_ledger",
+      "seconds": 0.0056
+    },
+    {
+      "name": "_tab_settings",
+      "seconds": 0.4226
+    },
+    {
+      "name": "_tab_editor",
+      "seconds": 0.0139
+    },
+    {
+      "name": "_tab_fleet",
+      "seconds": 0.0089
+    },
+    {
+      "name": "_v5_build_pages",
+      "seconds": 0.0287
+    }
+  ]
+}

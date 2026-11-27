@@ -1,0 +1,197 @@
+{
+ "about": "Per interior model: the front face centre of its microwave / fridge (the point you look at), in the model's space (the driver's head = 0,0,0; x right, y up, z back), and how near you must stand (m). Found on the drawings (render_all.py), measured with render_interior.py --pick. No entry = not checked yet = no kitchen in the app.",
+ "models": {
+  "/vehicle/truck/volvo_vnl2018/interior/model/s860.pmd": {
+   "microwave": {
+    "at": [
+     0.032,
+     0.342,
+     0.556
+    ],
+    "near": 1.0
+   },
+   "checked": "2026-10-29 GPT REQ_098 (high): Driver-side upper appliance above the drawers: separate windowed door and narrow right control strip. Agrees with the worked example. - measured by Claude: a ray through left 1060,360 hits piece08_m08",
+   "note": "the same model for all four trims (standard / limited / touring / fleet): the microwave is in the common part"
+  },
+  "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_72rr.pmd": {
+   "microwave": {
+    "at": [
+     1.296,
+     0.345,
+     0.663
+    ],
+    "near": 1.0
+   },
+   "checked": "2026-10-29 GPT REQ_098 (high): Passenger-side upper box has a separate door-window outline and a narrow right control strip with a lower button. The pixel is on the door face. - measured by Claude: a ray through right 380,365 hits piece48_m03"
+  },
+  "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_72rr_22.pmd": {
+   "microwave": {
+    "at": [
+     1.296,
+     0.345,
+     0.663
+    ],
+    "near": 1.0
+   },
+   "checked": "2026-10-29 GPT REQ_098 (high): Passenger-side upper box has a separate door-window outline and a narrow right control strip with a lower button. The pixel is on the door face. - measured by Claude: a ray through right 380,365 hits piece52_m03"
+  },
+  "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_72rr_22_d.pmd": {
+   "microwave": {
+    "at": [
+     1.296,
+     0.345,
+     0.663
+    ],
+    "near": 1.0
+   },
+   "checked": "2026-10-29 GPT REQ_098 (high): Passenger-side upper box has a separate door-window outline and a narrow right control strip with a lower button. The pixel is on the door face. - measured by Claude: a ray through right 380,365 hits piece47_m10"
+  },
+  "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_72rr_d.pmd": {
+   "microwave": {
+    "at": [
+     1.296,
+     0.345,
+     0.663
+    ],
+    "near": 1.0
+   },
+   "checked": "2026-10-29 GPT REQ_098 (high): Passenger-side upper box has a separate door-window outline and a narrow right control strip with a lower button. The pixel is on the door face. - measured by Claude: a ray through right 380,365 hits piece45_m10"
+  },
+  "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_72xt.pmd": {
+   "microwave": {
+    "at": [
+     1.296,
+     0.345,
+     0.663
+    ],
+    "near": 1.0
+   },
+   "checked": "2026-10-29 GPT REQ_098 (high): Passenger-side upper box has a separate door-window outline and a narrow right control strip with a lower button. The pixel is on the door face. - measured by Claude: a ray through right 380,365 hits piece44_m03"
+  },
+  "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_72xt_22.pmd": {
+   "microwave": {
+    "at": [
+     1.296,
+     0.345,
+     0.663
+    ],
+    "near": 1.0
+   },
+   "checked": "2026-10-29 GPT REQ_098 (high): Passenger-side upper box has a separate door-window outline and a narrow right control strip with a lower button. The pixel is on the door face. - measured by Claude: a ray through right 380,365 hits piece47_m03"
+  },
+  "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_72xt_22_d.pmd": {
+   "microwave": {
+    "at": [
+     1.296,
+     0.345,
+     0.663
+    ],
+    "near": 1.0
+   },
+   "checked": "2026-10-29 GPT REQ_098 (high): Passenger-side upper box has a separate door-window outline and a narrow right control strip with a lower button. The pixel is on the door face. - measured by Claude: a ray through right 380,365 hits piece42_m10"
+  },
+  "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_72xt_d.pmd": {
+   "microwave": {
+    "at": [
+     1.296,
+     0.345,
+     0.663
+    ],
+    "near": 1.0
+   },
+   "checked": "2026-10-29 GPT REQ_098 (high): Passenger-side upper box has a separate door-window outline and a narrow right control strip with a lower button. The pixel is on the door face. - measured by Claude: a ray through right 380,365 hits piece39_m10"
+  },
+  "/vehicle/truck/freightliner_cascadia2024/interior/model/sl_72rr_22.pmd": {
+   "microwave": {
+    "at": [
+     1.296,
+     0.345,
+     0.663
+    ],
+    "near": 1.0
+   },
+   "checked": "2026-10-29 GPT REQ_098 (high): Passenger-side upper box has a separate door-window outline and a narrow right control strip with a lower button. The pixel is on the door face. - measured by Claude: a ray through right 380,365 hits piece66_m05"
+  },
+  "/vehicle/truck/freightliner_cascadia2024/interior/model/sl_72rr_22_d.pmd": {
+   "microwave": {
+    "at": [
+     1.296,
+     0.345,
+     0.663
+    ],
+    "near": 1.0
+   },
+   "checked": "2026-10-29 GPT REQ_098 (high): Passenger-side upper box has a separate door-window outline and a narrow right control strip with a lower button. The pixel is on the door face. - measured by Claude: a ray through right 380,365 hits piece56_m09"
+  },
+  "/vehicle/truck/freightliner_cascadia2024/interior/model/sl_72xt_22.pmd": {
+   "microwave": {
+    "at": [
+     1.296,
+     0.345,
+     0.663
+    ],
+    "near": 1.0
+   },
+   "checked": "2026-10-29 GPT REQ_098 (high): Passenger-side upper box has a separate door-window outline and a narrow right control strip with a lower button. The pixel is on the door face. - measured by Claude: a ray through right 380,365 hits piece61_m05"
+  },
+  "/vehicle/truck/freightliner_cascadia2024/interior/model/sl_72xt_22_d.pmd": {
+   "microwave": {
+    "at": [
+     1.296,
+     0.345,
+     0.663
+    ],
+    "near": 1.0
+   },
+   "checked": "2026-10-29 GPT REQ_098 (high): Passenger-side upper box has a separate door-window outline and a narrow right control strip with a lower button. The pixel is on the door face. - measured by Claude: a ray through right 380,365 hits piece51_m09"
+  },
+  "/vehicle/truck/volvo_vnl2025/interior/model/s74h.pmd": {
+   "microwave": {
+    "at": [
+     1.125,
+     0.349,
+     0.609
+    ],
+    "near": 1.0
+   },
+   "checked": "2026-10-29 GPT REQ_098 (high): Passenger-side appliance has a large blue door window and narrow right control strip; the pixel is above the horizontal retaining rail. - measured by Claude: a ray through right 240,350 hits piece120_m49"
+  },
+  "/vehicle/truck/volvo_vnl2025/interior/model/s74m.pmd": {
+   "microwave": {
+    "at": [
+     1.125,
+     0.349,
+     0.609
+    ],
+    "near": 1.0
+   },
+   "checked": "2026-10-29 GPT REQ_098 (high): Passenger-side appliance has a large blue door window and narrow right control strip; the pixel is above the horizontal retaining rail. - measured by Claude: a ray through right 240,350 hits piece126_m56"
+  },
+  "/vehicle/truck/westernstar_49x/interior/model/s72.pmd": {
+   "microwave": {
+    "at": [
+     1.295,
+     0.345,
+     0.664
+    ],
+    "near": 1.0
+   },
+   "checked": "2026-10-29 GPT REQ_098 (high): Passenger-side upper box has a separate door-window outline and a narrow right control strip with a lower button. The pixel is on the door face. - measured by Claude: a ray through right 380,365 hits piece50_m11"
+  },
+  "/vehicle/truck/westernstar_57x/interior/model/s72.pmd": {
+   "microwave": {
+    "at": [
+     1.295,
+     0.345,
+     0.664
+    ],
+    "near": 1.0
+   },
+   "checked": "2026-10-29 GPT REQ_098 (high): Passenger-side upper box has a separate door-window outline and a narrow right control strip with a lower button. The pixel is on the door face. - measured by Claude: a ray through right 380,365 hits piece55_m02"
+  }
+ },
+ "fridge_confirmed": [
+  "/vehicle/truck/volvo_vnl2018/interior/model/s860.pmd"
+ ],
+ "fridge_note": "The fridge point comes from the set_cabinet sticker / magnet slots (fridge_slots.py), but set_cabinet means 'cabinet' (LoneStar / LT: cabinet, dresser, fridge or utility) and some interior models are shared with the day cab - so it goes in only when the maintainer saw a fridge there in game. 2026-10-29: VNL 860 confirmed (the maintainer: the fridge is on the passenger side, magnets go on it); the other sleepers are on his list to check."
+}

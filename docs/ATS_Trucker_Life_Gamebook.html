@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ATS Trucker Life Gamebook</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&family=Overpass+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: an Interstate-sign header, a contents strip, then chapters; feature rows carry a status pill. One column on phones. */
+:root{
+  --bg:#f3f4f1; --surface:#ffffff; --ink:#1d2321; --muted:#5d6763; --line:#d8ddd9;
+  --sign:#0b5d43; --sign-ink:#ffffff; --amber:#b7791f;
+  --ok:#1f7a4d; --ok-bg:#e3f2ea; --test:#9a6400; --test-bg:#fbf0d9; --plan:#3b5b8c; --plan-bg:#e5ecf7; --drop:#7a7f7d; --drop-bg:#eceeed;
+  --warn-bg:#fdf3e1;
+  --display:"Overpass", "Segoe UI", system-ui, sans-serif;
+  --body:"Overpass", "Segoe UI", system-ui, sans-serif;
+  --mono:"Overpass Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#141917; --surface:#1c2320; --ink:#e7ece9; --muted:#9aa6a1; --line:#2d3733;
+  --sign:#0f7a58; --sign-ink:#ffffff; --amber:#e0a23a;
+  --ok:#5fcf95; --ok-bg:#16342a; --test:#f0b54b; --test-bg:#3a2e14; --plan:#8fb0e6; --plan-bg:#1b2840; --drop:#a3aaa7; --drop-bg:#262c2a;
+  --warn-bg:#2f2614; color-scheme:dark }}
+:root[data-theme="dark"]{
+  --bg:#141917; --surface:#1c2320; --ink:#e7ece9; --muted:#9aa6a1; --line:#2d3733;
+  --sign:#0f7a58; --sign-ink:#ffffff; --amber:#e0a23a;
+  --ok:#5fcf95; --ok-bg:#16342a; --test:#f0b54b; --test-bg:#3a2e14; --plan:#8fb0e6; --plan-bg:#1b2840; --drop:#a3aaa7; --drop-bg:#262c2a;
+  --warn-bg:#2f2614; color-scheme:dark }
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;margin:0}
+.wrap{max-width:1000px;margin:0 auto;padding-inline:16px;padding-block:28px 72px;display:grid;gap:28px}
+header.sign{background:var(--sign);color:var(--sign-ink);border-radius:14px;padding:22px 24px;border:3px solid var(--sign-ink);outline:4px solid var(--sign);display:grid;gap:10px}
+header.sign h1{font-family:var(--display);font-weight:800;font-size:clamp(28px,5vw,46px);line-height:1.05;margin:0;text-wrap:balance}
+header.sign p{margin:0;max-width:68ch;opacity:.95}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-family:var(--mono);font-size:13px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);border-radius:6px;padding:2px 8px}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px}
+nav.toc a{font:600 14px var(--body);color:var(--ink);text-decoration:none;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:5px 12px}
+nav.toc a:hover,nav.toc a:focus-visible{border-color:var(--sign);outline:none}
+h2{font-family:var(--display);font-weight:800;font-size:26px;line-height:1.2;margin:0;text-wrap:balance}
+h3{font-family:var(--display);font-weight:800;font-size:18px;margin:18px 0 4px}
+p{margin:6px 0;max-width:72ch}
+.lead{color:var(--muted)}
+.chapter{display:grid;gap:10px;scroll-margin-top:16px}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px;min-width:0}
+.warn{background:var(--warn-bg);border:1px solid var(--amber);border-radius:12px;padding:14px 18px}
+ol.steps,ul.plain{margin:6px 0;padding-left:22px;display:grid;gap:6px}
+ol.steps li,ul.plain li{max-width:72ch}
+ul.items{list-style:none;margin:0;padding:0;display:grid}
+ul.items li{display:grid;grid-template-columns:118px 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--line);min-width:0}
+ul.items li:first-child{border-top:0}
+.pill{font:600 12px var(--mono);text-transform:uppercase;letter-spacing:.06em;border-radius:6px;padding:3px 8px;align-self:start;justify-self:start;white-space:nowrap}
+.ok .pill{color:var(--ok);background:var(--ok-bg)} .test .pill{color:var(--test);background:var(--test-bg)}
+.plan .pill{color:var(--plan);background:var(--plan-bg)} .drop .pill{color:var(--drop);background:var(--drop-bg)}
+.item b{font-weight:800}
+.item p{margin:2px 0 0;color:var(--muted)}
+.item .how{margin-top:6px;font-size:14px;color:var(--ink)}
+.item .how::before{content:"Try it: ";font-weight:800;color:var(--test)}
+.legend{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.legend button{font:600 14px var(--body);border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:6px 14px;cursor:pointer;display:flex;gap:8px;align-items:center}
+.legend button[aria-pressed="false"]{opacity:.45}
+.legend button:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.dot{width:10px;height:10px;border-radius:50%}
+.dot.ok{background:var(--ok)} .dot.test{background:var(--test)} .dot.plan{background:var(--plan)} .dot.drop{background:var(--drop)}
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-top:1px solid var(--line);vertical-align:top}
+th{font:600 12px var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);border-top:0}
+td.num{font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+kbd{font-family:var(--mono);font-size:13px;border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:0 6px;background:var(--bg);white-space:nowrap}
+code{font-family:var(--mono);font-size:14px;background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:0 4px;overflow-wrap:anywhere}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font:600 14px var(--mono)}
+.flow span{border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:6px 10px}
+.flow i{font-style:normal;color:var(--muted)}
+.note{font-size:14px;color:var(--muted);max-width:78ch}
+@media (max-width:560px){ ul.items li{grid-template-columns:1fr} }
+</style>
+
+<div class="wrap">
+  <header class="sign">
+    <h1>ATS Trucker Life</h1>
+    <p>A companion app for American Truck Simulator that adds the life around the driving: what the road costs you, how the driver feels, a CB channel full of people, busier truck stops and highways, weight limits and the scales. This guide is for a new user: what every part does, how to set it up and what is safe.</p>
+    <div class="chips">
+      <span class="chip">App 0.49.0.1</span><span class="chip">SPFProbe 0.5.14</span><span class="chip">ATS 1.60.1.8</span><span class="chip">Windows</span><span class="chip">Single player</span>
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Contents">
+    <a href="#what">What it is</a><a href="#install">Install</a><a href="#first">First start</a><a href="#keys">Keys</a>
+    <a href="#tabs">The window</a><a href="#features">Every feature</a><a href="#mods">Generated mods</a>
+    <a href="#safety">Safety</a><a href="#help">Troubleshooting</a><a href="#files">Files</a><a href="#testrun">Test run</a>
+  </nav>
+
+  <section class="chapter" id="what">
+    <h2>What it is</h2>
+    <div class="box">
+      <p>ATS gives you the truck, the map and the jobs. ATS Trucker Life adds the rest of a trucker's life. Food, showers, motels and tickets cost money. The driver gets tired, hungry and stiff, and sleeps badly in a day cab. Channel 19 talks back, truck stops fill up at night and rush hour is real. Overweight loads can earn a bonus or a ticket.</p>
+      <p>It has three parts that work together:</p>
+      <div class="flow" aria-label="How the parts talk">
+        <span>ATS</span><i>+</i><span>SPF Framework</span><i>+</i><span>SPFProbe plugin</span><i>⇄ local connection ⇄</i><span>Trucker Life app</span><i>→</i><span>generated mods</span>
+      </div>
+      <ul class="plain">
+        <li><b>SPFProbe</b> is a small plugin that runs inside the game, on top of the SPF Framework. It reads the truck, the job and the world, draws the in-game phone, and does the few things the app may change in the game: money, the traffic level, the camera.</li>
+        <li><b>The app</b> is a window on your PC. It decides what happens, keeps the books and talks to you through sounds, the in-game phone and its own window.</li>
+        <li><b>Generated mods</b> are small <code>.scs</code> files the app builds from your own game files, for things only a mod can do: the economy, the brakes, traffic limits, parking. You switch them on in the Mod Manager.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="chapter" id="install">
+    <h2>Install</h2>
+    <div class="box">
+      <h3>You need</h3>
+      <ul class="plain">
+        <li>American Truck Simulator <b>1.60.x</b> on Windows. The plugin framework follows the game version.</li>
+        <li><b>SPF Framework 1.2.3</b>, installed in the game's <code>bin\win_x64\plugins</code> folder.</li>
+        <li>The <b>Trucker Life</b> app folder. Today it runs from its source folder with Python 3 (<code>run.bat</code>); a one-file <code>ATSTruckerLife.exe</code> can be built with <code>build_exe.bat</code>.</li>
+      </ul>
+      <h3>Steps</h3>
+      <ol class="steps">
+        <li>Close the game.</li>
+        <li>Install the SPF Framework, then run <code>tools\spf-probe\install_spf_probe.ps1</code>. It copies <code>SPFProbe.dll</code> into SPF's plugin folder and enables it, so you don't have to tick it in SPF's Plugin Manager.</li>
+        <li>Start the app (<code>run.bat</code>). It finds your ATS folder through Steam, your profiles and your mod folder on its own.</li>
+        <li>Start ATS and load a profile. The app's top bar turns green (<b>GAME CONNECTED</b>) when the plugin talks to it.</li>
+        <li>Optional: Settings › General › <b>Start with ATS</b> starts the app together with the game.</li>
+      </ol>
+      <p class="note">Updates arrive inside the app (Settings › Updates). An update that brings a new plugin installs it only while the game is closed.</p>
+    </div>
+  </section>
+
+  <section class="chapter" id="first">
+    <h2>First start</h2>
+    <div class="box">
+      <p>Every gameplay settings page opens with one bar: the module's switch, a level and an <b>Advanced</b> box.</p>
+      <ul class="plain">
+        <li><b>Easy</b> is forgiving: half the costs, needs grow slowly, no tickets, a quiet CB.</li>
+        <li><b>Medium</b> is the app's normal game and the default.</li>
+        <li><b>Real</b> uses the researched numbers: full costs taken live from the bank, hungry sooner, full truck stops, a strong rush hour.</li>
+      </ul>
+      <p>Pick a level per page and play. Tick <b>Advanced</b> only when you want to see every slider; changing one by hand shows the level as <i>custom</i>. <b>Restore default</b> goes back to Medium.</p>
+      <p>Some features need a generated mod. The app builds it while the game is closed and tells you its name; enable it once in the Mod Manager, above other mods that change the same thing (see <a href="#mods">Generated mods</a>).</p>
+    </div>
+  </section>
+
+  <section class="chapter" id="keys">
+    <h2>Keys in the game</h2>
+    <div class="box tablewrap">
+      <table>
+        <thead><tr><th>Key</th><th>What it does</th></tr></thead>
+        <tbody>
+          <tr><td><kbd>0</kbd></td><td>Show or hide the in-game phone</td></tr>
+          <tr><td><kbd>-</kbd></td><td>Next page on the phone</td></tr>
+          <tr><td><kbd>3</kbd></td><td>Shop at the store where you stopped, without refuelling (snacks, water, coffee for the road)</td></tr>
+          <tr><td><kbd>4</kbd> … <kbd>9</kbd></td><td>Call out on the CB: police, accident, roadwork, traffic, debris, weather</td></tr>
+          <tr><td><kbd>=</kbd></td><td>Weigh your truck at the truck stop where you stand (a scale by choice: a small fee, never a ticket)</td></tr>
+        </tbody>
+      </table>
+      <p class="note">All of them can be changed in the SPF menu › Keybinds, for example to steering-wheel buttons.</p>
+    </div>
+  </section>
+
+  <section class="chapter" id="tabs">
+    <h2>The window</h2>
+    <div class="box">
+      <h3>Live</h3>
+      <p>What is happening right now: the game clock, fuel, speed against the limit, your bank money and pending expenses. Below them are the driver's needs, the driver condition panel (with a silhouette showing what hurts), the tachograph, the CB transcript and vehicle diagnostics (wear, damage).</p>
+      <h3>Logs</h3>
+      <p>Events from the game, every pending expense with its reason, and technical diagnostics. Everything the app writes here also goes to <code>activity.log</code>.</p>
+      <h3>Settings</h3>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Page</th><th>What you set there</th></tr></thead>
+        <tbody>
+          <tr><td>General</td><td>Language (English / Română), fuel units, keep the window on top, start with ATS, a desktop shortcut, display options.</td></tr>
+          <tr><td>Money &amp; truck</td><td>Live charging (costs taken from the in-game bank), the price profile (vanilla / GDC / custom, in %), fuel loyalty cards, heavy loads and scales, the current truck.</td></tr>
+          <tr><td>Prices &amp; rules</td><td>The price list behind every cost: meals, showers, motels, supplies, penalties.</td></tr>
+          <tr><td>Driver &amp; supplies</td><td>Needs, supplies in the cab, shopping without refuelling, driver condition (sleep and breaks), full truck stops and the parking mod.</td></tr>
+          <tr><td>Tachograph</td><td>US hours of service: the limits and the warnings.</td></tr>
+          <tr><td>CB radio</td><td>How busy channel 19 is, the voices (new cast / old / both), remarks to you, the transcript, signal cut-outs.</td></tr>
+          <tr><td>Traffic</td><td>Rush hours, the traffic room mod (up to 500 vehicles), the drivers' mix, hours-of-service checks by the police, long stops at truck stops.</td></tr>
+          <tr><td>Camera</td><td>The driver's eyes: the head leans, bounces and looks around in the cab.</td></tr>
+          <tr><td>Economy mod</td><td>Build the generated economy mod (Real / Relaxed) and the brakes physics layer.</td></tr>
+          <tr><td>Phone</td><td>The in-game phone: its corner, size and which notifications it shows.</td></tr>
+          <tr><td>Updates</td><td>Check, install and auto-install updates; stable channel or test channel.</td></tr>
+          <tr><td>Sounds</td><td>Volumes of the voices, the CB and the sounds.</td></tr>
+        </tbody>
+      </table></div>
+      <h3>Save editor</h3>
+      <p>Works on a save while the game is closed, always with a backup first. You can unlock cities and dealers and settle pending expenses into a closed save.</p>
+      <h3>Fleet (preview)</h3>
+      <p>Read-only: the trucks and hired drivers found in your save. Nothing is written.</p>
+    </div>
+  </section>
+
+  <section class="chapter" id="features">
+    <h2>Every feature</h2>
+    <p class="lead">The status says how far each feature is. Use the buttons to show only one kind.</p>
+    <div class="legend" role="group" aria-label="Filter by status">
+      <button type="button" id="f-ok" data-s="ok" aria-pressed="true"><span class="dot ok"></span>Works (seen in the game)</button>
+      <button type="button" id="f-test" data-s="test" aria-pressed="true"><span class="dot test"></span>New (built, tested offline)</button>
+      <button type="button" id="f-plan" data-s="plan" aria-pressed="true"><span class="dot plan"></span>Planned</button>
+      <button type="button" id="f-drop" data-s="drop" aria-pressed="true"><span class="dot drop"></span>Replaced</button>
+    </div>
+
+    <div class="box" data-area>
+      <h3>Money</h3>
+      <ul class="items">
+        <li class="item ok"><span class="pill">works</span><div><b>Living costs</b><p>Meals at refuels, showers, motels in a day cab, water and snacks you buy, penalties when a need hits 100%. Each cost comes from a rule in Prices &amp; rules and is scaled by the price profile.</p></div></li>
+        <li class="item ok"><span class="pill">works</span><div><b>Live charging</b><p>Costs are taken from your in-game bank as they happen. Each one is checked before and after, and charged once. With live charging off, costs wait as pending, and you can settle them into a closed save from the Save editor.</p></div></li>
+        <li class="item ok"><span class="pill">works</span><div><b>Shopping without refuelling (<kbd>3</kbd>)</b><p>Stop at a store, press the key, and the supplies for the road are added to your costs.</p></div></li>
+        <li class="item ok"><span class="pill">works</span><div><b>Generated economy mod</b><p>Job pay and the game's own costs set to Real or Relaxed, built from your game, DLCs and map mods.</p></div></li>
+        <li class="item test"><span class="pill">new</span><div><b>Fuel loyalty cards</b><p>One card per gas chain, each with its own program. Gallon Oil gives a free shower per 50 gal. Vortex gives a shower per 40 gal, kept 14 days. Hearts gives 10% off food. GP gives double points worth half. Buc-ee's takes no big rigs. Points (about a cent each) pay for food and drinks in that chain's store. Silver and Gold come from the gallons you bought there in the last 30 game days. Fuel prices never change.</p><p class="how">Settings › Money › Get card, then refuel at that chain.</p></div></li>
+        <li class="item test"><span class="pill">new</span><div><b>Heavy loads, scales and the receiver's bonus</b><p>At the start of a job the app weighs the load on paper and checks it against 80,000 lb and the federal bridge formula for your axles. An openly heavy load earns a bonus from the receiver at delivery, but a state scale can ticket you. Some shippers' papers are light (packaging not counted), and you only find out on a scale. Weighing by choice with <kbd>=</kbd> at a truck stop costs a few dollars and never gives a ticket. The ticket always goes to the driver.</p><p class="how">Take a steel or machinery job, press = at a truck stop, deliver.</p></div></li>
+        <li class="item plan"><span class="pill">planned</span><div><b>Loyal customers</b><p>Repeat runs for the same company pay more and bring more offers.</p></div></li>
+        <li class="item plan"><span class="pill">planned</span><div><b>The bank's trust</b><p>A small first loan to build history, then bigger ones while you make a profit.</p></div></li>
+        <li class="item plan"><span class="pill">planned</span><div><b>Realistic cargo destinations</b><p>Removes the few odd pairs, like cars to airports or fuel to car dealers. All upgrades unlocked from the start; skills as in the base game.</p></div></li>
+      </ul>
+    </div>
+
+    <div class="box" data-area>
+      <h3>The driver</h3>
+      <ul class="items">
+        <li class="item ok"><span class="pill">works</span><div><b>Needs</b><p>Fatigue, thirst, hunger and stretching grow with driving and time, warn you at 75%, and are relieved at stops from what the cab holds. A coffee helps with fatigue.</p></div></li>
+        <li class="item ok"><span class="pill">works</span><div><b>Driver condition</b><p>How well you slept depends on the cab (day cab or sleeper) and the place (motel, lot, ramp). Bad nights stack up: stretch breaks come more often, then back and leg pain. Shown on the silhouette in Live.</p></div></li>
+        <li class="item ok"><span class="pill">works</span><div><b>Tachograph</b><p>US hours of service: 11 h driving, 10 h rest, 70 h in 8 days, with spoken warnings.</p></div></li>
+        <li class="item test"><span class="pill">new</span><div><b>The driver's voice</b><p>340 recorded lines: reactions to braking, sunsets and idiots, thinking out loud, waking up, needs. More lines are being recorded.</p></div></li>
+        <li class="item test"><span class="pill">new</span><div><b>Full truck stops at night</b><p>Pull in with the parking brake: if the lot is full, the phone tells you where the next place is. Sleeping on the ramp anyway means a worse night and maybe a knock on the window or a ticket.</p></div></li>
+        <li class="item plan"><span class="pill">planned</span><div><b>Potholes and roadside scenes</b><p>A hard bump makes the driver react, in the cab and with the camera. Accidents, police and roadworks get spoken about in the cab and on the CB.</p></div></li>
+      </ul>
+    </div>
+
+    <div class="box" data-area>
+      <h3>CB radio, channel 19</h3>
+      <ul class="items">
+        <li class="item ok"><span class="pill">works</span><div><b>Chatter, reports and a real radio sound</b><p>Drivers talk, answer, joke and complain; the signal fades with distance and cuts out. Your own reports (<kbd>4</kbd>–<kbd>9</kbd>) get thank-yous. A transcript can be shown in the app.</p></div></li>
+        <li class="item test"><span class="pill">new</span><div><b>The new cast</b><p>Characters with their own life, trucks, home states and voices. Once 10 are recorded, the old cast goes quiet. Talks grow to 6-7 lines with several drivers chiming in.</p><p class="how">Listen for old voices; there should be none.</p></div></li>
+        <li class="item plan"><span class="pill">planned</span><div><b>More characters</b><p>New people are added one at a time, each checked to sound like nobody else.</p></div></li>
+      </ul>
+    </div>
+
+    <div class="box" data-area>
+      <h3>Road and traffic</h3>
+      <ul class="items">
+        <li class="item ok"><span class="pill">works</span><div><b>Rush hours</b><p>Traffic density follows the hour and the weekday: quiet nights, busy 7-9 and 16-18.</p></div></li>
+        <li class="item ok"><span class="pill">works</span><div><b>Hours-of-service checks</b><p>Police may stop you and check your logbook. Over your hours means a ticket.</p></div></li>
+        <li class="item ok"><span class="pill">works</span><div><b>Busy truck stops mod</b><p>Parked trucks fill the game's own lots by day and night odds; built from your game and your mods.</p></div></li>
+        <li class="item test"><span class="pill">new</span><div><b>Traffic room and the drivers' mix</b><p>Lifts the game's limit of 50 AI vehicles (up to 500), so rush hour can really fill the road. Two sliders: careful to reckless drivers, and slowpokes to leadfoots.</p><p class="how">Quick job (no crash), then a weekday rush hour near a big city.</p></div></li>
+        <li class="item test"><span class="pill">new</span><div><b>Road surface</b><p>From the map the app knows whether you drive on fresh asphalt, concrete, patched or gravel. For now it only writes it to the log.</p></div></li>
+        <li class="item plan"><span class="pill">planned</span><div><b>Scale frequency</b><p>How often the state scales are open and send you in.</p></div></li>
+      </ul>
+    </div>
+
+    <div class="box" data-area>
+      <h3>Truck and camera</h3>
+      <ul class="items">
+        <li class="item ok"><span class="pill">works</span><div><b>Brakes with weight (physics layer)</b><p>A loaded truck stops later and its brakes fade on long descents. Built on top of the physics you use, for example the Zeemods physics mod.</p></div></li>
+        <li class="item ok"><span class="pill">works</span><div><b>The driver's eyes</b><p>In the interior camera the head leans when you brake and turn, bounces over bumps, and looks around at a red light.</p></div></li>
+        <li class="item test"><span class="pill">new</span><div><b>Dirty truck, step 1</b><p>The app finds your truck's paint in the game and checks it against your save. Nothing is changed yet.</p><p class="how">Drive 2-3 minutes, press F6, then look for "Paint finder … CONFIRMED" in activity.log.</p></div></li>
+        <li class="item plan"><span class="pill">planned</span><div><b>Dirt that builds up</b><p>The truck gets dirty with miles and weather and clean at a wash.</p></div></li>
+        <li class="item drop"><span class="pill">replaced</span><div><b>Turning around into the bunk</b><p>Use the Steam Workshop mod "Interior Rotate Camera"; it does this better.</p></div></li>
+      </ul>
+    </div>
+
+    <div class="box" data-area>
+      <h3>The app itself</h3>
+      <ul class="items">
+        <li class="item ok"><span class="pill">works</span><div><b>The in-game phone</b><p>Clock, texts from home, needs, money, job and weather notifications, drawn inside the game.</p></div></li>
+        <li class="item ok"><span class="pill">works</span><div><b>Updates</b><p>A backup before each update; generated mods are rebuilt on their own afterwards.</p></div></li>
+        <li class="item ok"><span class="pill">works</span><div><b>Multiplayer safety</b><p>In Convoy or TruckersMP the app writes nothing to the game.</p></div></li>
+        <li class="item test"><span class="pill">new</span><div><b>Simple settings</b><p>Easy / Medium / Real on every page; Advanced shows everything.</p></div></li>
+        <li class="item plan"><span class="pill">planned</span><div><b>Modules</b><p>Choose only what you want, for example just the CB, at the first start.</p></div></li>
+        <li class="item plan"><span class="pill">planned</span><div><b>A fuller save editor</b><p>Repairs, fuel, unlocks, profile cloning, console, convoy size.</p></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="chapter" id="mods">
+    <h2>Generated mods</h2>
+    <div class="box">
+      <p>Each one is built on your PC from the files of your game, your DLCs and the mods you have installed, so it fits your setup. Nothing is copied from other people's mods. Enable them in the Mod Manager. The app rebuilds them when something changes, but only while the game is closed.</p>
+      <div class="tablewrap"><table>
+        <thead><tr><th>In the Mod Manager</th><th>What it changes</th><th>Keep it above</th></tr></thead>
+        <tbody>
+          <tr><td>ATS Trucker Life – Economy</td><td>Job pay and the game's costs</td><td>other economy mods</td></tr>
+          <tr><td>ATS Trucker Life – Brakes (Real / Heavy)</td><td>Only the brake keys of the physics you use</td><td>your physics mod</td></tr>
+          <tr><td>ATS Trucker Life – Traffic room (N vehicles)</td><td>The AI vehicle limit, spawn limits, the drivers' mix</td><td>other traffic density mods</td></tr>
+          <tr><td>ATS Trucker Life – Busy truck stops (N%)</td><td>How often truck places in lots are taken</td><td>other parked-vehicle mods</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+  </section>
+
+  <section class="chapter" id="safety">
+    <h2>Safety</h2>
+    <div class="box">
+      <ul class="plain">
+        <li><b>Single player only.</b> In Convoy or TruckersMP, and whenever the app cannot tell, it writes nothing to the game.</li>
+        <li><b>What it may change in a running game</b>: your bank money (costs out, the receiver's bonus in), the traffic level, the clock for a long stop, and the camera. Money is changed only after the money is read and found as expected, then read again to confirm, and each change happens once.</li>
+        <li><b>Saves and mods</b> are written only with the game closed, and a backup comes first.</li>
+        <li>If something cannot be verified, the app does nothing rather than guessing.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="chapter" id="help">
+    <h2>Troubleshooting</h2>
+    <div class="box">
+      <h3>The top bar does not turn green</h3>
+      <p>The plugin is not loaded. Check that the SPF Framework is installed and that SPFProbe is enabled in SPF's Plugin Manager, then restart the game.</p>
+      <h3>"Bank not linked" or money shows a dash</h3>
+      <p>The app links to your bank after the first change in money it can see, for example a refuel or a toll. Until then, costs wait as pending.</p>
+      <h3>The game crashes after enabling a generated mod</h3>
+      <p>Disable it, start the app with the game closed, and wait 30 seconds so it rebuilds the mod from your current setup; the log says which mods it merged. Then enable it again.</p>
+      <h3>A setting has no effect</h3>
+      <p>Mods change only at the next game start. Live features need the game connected.</p>
+      <h3>Something looks wrong</h3>
+      <p>Send <code>activity.log</code> and <code>SPFProbe.log</code>; they say what the app saw and did.</p>
+    </div>
+  </section>
+
+  <section class="chapter" id="files">
+    <h2>Files and folders</h2>
+    <div class="box tablewrap">
+      <table>
+        <thead><tr><th>Where</th><th>What</th></tr></thead>
+        <tbody>
+          <tr><td><code>%LOCALAPPDATA%\ATSDriverExpenses</code></td><td>Settings, expense records, needs, loyalty cards, recorded voices and CB, <code>activity.log</code></td></tr>
+          <tr><td><code>Documents\American Truck Simulator\mod</code></td><td>The generated mods (<code>zz_trucker_life_*.scs</code>)</td></tr>
+          <tr><td><code>…\bin\win_x64\plugins\spfPlugins\SPFProbe</code></td><td>The plugin and <code>SPFProbe.log</code></td></tr>
+          <tr><td>The app folder</td><td>The program; backups before updates sit next to it</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="chapter" id="testrun">
+    <h2>Test run (about an hour)</h2>
+    <div class="box">
+      <ol class="steps">
+        <li>Game closed: update the app, start it and wait 30 seconds.</li>
+        <li><code>activity.log</code> shows "Traffic mod written … workshop 1213282672" and "CB … new cast".</li>
+        <li>Mod Manager: enable Traffic room and Busy truck stops, above the other traffic and parking mods.</li>
+        <li>Take a quick job: no crash.</li>
+        <li>Drive your own truck for 2-3 minutes, then press <kbd>F6</kbd> (paint and player finder).</li>
+        <li>Take a heavy job: a warning on the phone, then <kbd>=</kbd> at a truck stop.</li>
+        <li>Get a card, refuel at that chain, then shower or shop there.</li>
+        <li>Listen to the CB: only new voices, longer talks.</li>
+        <li>Weekday rush hour on an interstate: traffic, FPS, drivers.</li>
+        <li>At night, stop at 2-3 truck stops: fuller lots, and count the parked trucks.</li>
+        <li>Deliver the heavy load: "Receiver's bonus paid" and the money in the bank.</li>
+      </ol>
+    </div>
+  </section>
+
+  <p class="note">"Works" means it was seen working in the game. "New" means it is built and passed the tests on the development PC but has not been tried in the game yet. Updated 12 October 2026.</p>
+</div>
+
+<script>
+(function(){
+  var KEY="tlgb-filter", state={ok:true,test:true,plan:true,drop:true};
+  try{ var s=JSON.parse(localStorage.getItem(KEY)||"null"); if(s) state=Object.assign(state,s); }catch(e){}
+  function apply(){
+    document.querySelectorAll(".legend button").forEach(function(b){ b.setAttribute("aria-pressed", state[b.dataset.s]?"true":"false"); });
+    document.querySelectorAll("ul.items li").forEach(function(li){
+      var s=["ok","test","plan","drop"].find(function(k){return li.classList.contains(k);});
+      li.hidden=!state[s];
+    });
+    document.querySelectorAll("[data-area]").forEach(function(sec){
+      sec.hidden=!Array.prototype.some.call(sec.querySelectorAll("ul.items li"),function(li){return !li.hidden;});
+    });
+  }
+  document.querySelectorAll(".legend button").forEach(function(b){
+    b.addEventListener("click",function(){ state[b.dataset.s]=!state[b.dataset.s]; try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){} apply(); });
+  });
+  apply();
+})();
+</script>
+
+</html>

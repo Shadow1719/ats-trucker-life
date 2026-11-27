@@ -1,0 +1,39 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+.g{display:grid;grid-template-columns:300px 1fr;gap:28px;margin-top:14px}
+.side .prof{padding:22px} .side h3{font-size:22px;margin-top:6px}
+.lev{display:flex;gap:6px;margin-top:16px;padding:4px;border-radius:12px;background:rgba(255,255,255,.04)}
+.lev span{flex:1;text-align:center;padding:8px 0;border-radius:9px;font-size:13px;color:var(--mute);font-weight:600} .lev .on{background:var(--ink);color:#0B0D12}
+.sec{margin-top:18px} .sec a{display:flex;justify-content:space-between;padding:10px 14px;border-radius:11px;font-size:14px;color:var(--ink2)}
+.sec a.on{background:rgba(255,255,255,.05);color:var(--ink)} .sec a b{color:var(--mute);font-weight:500;font-size:12.5px}
+.main h2{font-size:30px} .main .lead{color:var(--ink2);margin-top:8px;font-size:15px}
+.box{margin-top:22px;padding:6px 28px}
+.ln{display:grid;grid-template-columns:1fr auto;align-items:center;padding:20px 0;border-bottom:1px solid var(--line);column-gap:24px}
+.ln:last-child{border-bottom:0}
+.txt{font-size:19px;line-height:1.5;color:var(--ink)}
+.txt .sel,.txt .num{display:inline-flex;align-items:center;gap:8px;padding:2px 10px;margin:0 2px;border-radius:9px;background:rgba(79,227,166,.10);color:var(--go);font-weight:600;border:1px solid rgba(79,227,166,.25)}
+.txt .sel i{font-style:normal;font-size:11px;opacity:.8}
+.note{grid-column:1;color:var(--mute);font-size:13px;margin-top:6px} .src{grid-column:1;color:var(--dim);font-size:12px;margin-top:4px}
+.tg{width:46px;height:26px;border-radius:13px;background:rgba(255,255,255,.12);position:relative;display:inline-block}
+.tg:after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#EEF0F4}
+.tg.on{background:var(--go)} .tg.on:after{left:23px;background:#0B0D12}
+.chg{display:flex;align-items:center;gap:12px;margin-top:20px;padding:14px 18px;border-radius:14px;background:var(--warn-bg);color:var(--warn);font-size:13.5px}
+</style></head><body>
+<div class="top"><div class="mark"><i></i>Trucker Life <span>v6</span></div>
+<div class="nav"><a>Shift</a><a>Route</a><a>Wallet</a><a>Driver</a><a>Truck</a><a class="on">Settings</a></div>
+<div class="live"><span class="dot"></span>ATS live · single player</div><div class="cmdk">⌕ Search or do anything <kbd>Ctrl K</kbd></div></div>
+<div class="wrap"><div class="g">
+<div class="side"><div class="card prof"><div class="eyebrow">How real</div><h3 class="big">Real life</h3>
+<div class="mute" style="font-size:13px;margin-top:6px">Every page follows this. Change one line and it becomes “Custom”.</div>
+<div class="lev"><span>Easy</span><span>Medium</span><span class="on">Real</span></div></div>
+<div class="sec"><a>Driver & supplies <b>12</b></a><a>Hours & logbook <b>8</b></a><a>Money & prices <b>15</b></a>
+<a class="on">Roads & traffic <b>9</b></a><a>Weather & daylight <b>6</b></a><a>CB radio <b>7</b></a><a>Truck & physics <b>10</b></a><a>Phone & camera <b>9</b></a><a>App <b>6</b></a></div></div>
+<div class="main"><h2 class="big">Roads & traffic</h2><div class="lead">Read it as a sentence. The green parts are yours to change.</div>
+<div class="card box">
+<div class="ln"><div class="txt">Traffic lights stay green <span class="num">1.30×</span> as long as the game’s.</div><div class="ctl"><span class="tg on"></span></div><div class=note>A 20 s green becomes 27 s. Yellow stays 4 s. Rail crossings untouched.</div><div class=src>Built from your game, 10 DLCs and Coast to Coast · replaces Workshop 2164516577</div></div>
+<div class="ln"><div class="txt">At stop signs, AI traffic does a <span class="sel">rolling stop<i>▾</i></span>.</div><div class="ctl"><span class="tg on"></span></div><div class=note>Under 18 km/h counts as stopped, then 1 s. Same as Workshop 3032249211 on 1.60.</div></div>
+<div class="ln"><div class="txt">Rush hour follows the in-game clock, <span class="sel">normal<i>▾</i></span> strength, up to <span class="num">250</span> AI vehicles.</div><div class="ctl"><span class="tg on"></span></div><div class=note>More AI costs CPU. 200–250 is a good first try.</div></div>
+<div class="ln"><div class="txt">Open weigh stations call me in <span class="num">10%</span> of the time.</div><div class="ctl"><span class="tg on"></span></div><div class=note>Real life: most trucks are bypassed with a transponder (GPT REQ_014).</div></div>
+<div class="ln"><div class="txt">Police can check my hours when I drive over the limit, about <span class="num">6%</span> per hour.</div><div class="ctl"><span class="tg "></span></div></div>
+</div>
+<div class="chg">◐ &nbsp;2 changes need ATS closed — they are applied the next time you quit the game. <span style="margin-left:auto;font-weight:600">Apply now</span></div>
+</div></div></div></body></html>

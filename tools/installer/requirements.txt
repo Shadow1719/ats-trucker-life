@@ -1,0 +1,9 @@
+# The packages the app needs at run time (0.74.2: the installer puts them into its own Python, offline, from wheels).
+# Pinned to what the app is developed and tested with. Optional / developer-only modules are left out:
+# cryptography (scs_container has a pure-Python AES), orjson + websockets (the sniffer dev tool).
+pywebview==6.2.1
+pythonnet==3.2.1
+clr_loader==0.3.1
+miniaudio==1.71
+numpy==2.5.3
+pillow==12.3.0

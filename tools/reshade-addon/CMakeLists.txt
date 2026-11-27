@@ -1,0 +1,21 @@
+cmake_minimum_required(VERSION 3.20)
+project(TruckerLifeReShade LANGUAGES CXX)
+
+# Trucker Life's ReShade add-on: a plain DLL named TruckerLife.addon64 (ReShade loads *.addon64 next to itself)
+add_library(TruckerLifeReShade SHARED tl_reshade_addon.cpp)
+target_include_directories(TruckerLifeReShade PRIVATE third_party/reshade/include)
+target_compile_features(TruckerLifeReShade PRIVATE cxx_std_17)
+target_compile_definitions(TruckerLifeReShade PRIVATE WIN32_LEAN_AND_MEAN NOMINMAX UNICODE _UNICODE)
+if(MSVC)
+  target_compile_options(TruckerLifeReShade PRIVATE /W4 /permissive-)
+  set_property(TARGET TruckerLifeReShade PROPERTY MSVC_RUNTIME_LIBRARY "MultiThreaded")   # no VC++ runtime needed
+endif()
+set_target_properties(TruckerLifeReShade PROPERTIES OUTPUT_NAME "TruckerLife" SUFFIX ".addon64" PREFIX "")
+
+# the cross-language check of the shared block (no ReShade, no game)
+add_executable(link_check link_check.cpp)
+target_compile_features(link_check PRIVATE cxx_std_17)
+target_compile_definitions(link_check PRIVATE WIN32_LEAN_AND_MEAN NOMINMAX)
+if(MSVC)
+  set_property(TARGET link_check PROPERTY MSVC_RUNTIME_LIBRARY "MultiThreaded")
+endif()

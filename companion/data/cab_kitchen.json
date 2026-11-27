@@ -1,0 +1,2377 @@
+{
+ "cabins": {
+  "freightliner.cascadia2019:day": "/vehicle/truck/freightliner_cascadia2019/interior/model/day.pmd",
+  "freightliner.cascadia2019:sleeper_48": "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_48xt.pmd",
+  "freightliner.cascadia2019:sleeper_72_rr": "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_72rr.pmd",
+  "freightliner.cascadia2019:sleeper_72_xt": "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_72xt.pmd",
+  "freightliner.cascadia2024:day": "/vehicle/truck/freightliner_cascadia2024/interior/model/day_d.pmd",
+  "freightliner.cascadia2024:sleeper_48": "/vehicle/truck/freightliner_cascadia2024/interior/model/sl_48xt_d.pmd",
+  "freightliner.cascadia2024:sleeper_72_rr": "/vehicle/truck/freightliner_cascadia2024/interior/model/sl_72rr_22_d.pmd",
+  "freightliner.cascadia2024:sleeper_72_xt": "/vehicle/truck/freightliner_cascadia2024/interior/model/sl_72xt_22_d.pmd",
+  "intnational.9900i:day": "/vehicle/truck/intnational_9900i/interior/model/day.pmd",
+  "intnational.9900i:s51": "/vehicle/truck/intnational_9900i/interior/model/s51.pmd",
+  "intnational.9900i:s72": "/vehicle/truck/intnational_9900i/interior/model/s72.pmd",
+  "intnational.lonestar:day": "/vehicle/truck/intnational_lonestar/interior/model/day.pmd",
+  "intnational.lonestar:hirise": "/vehicle/truck/intnational_lonestar/interior/model/hirise.pmd",
+  "intnational.lonestar:skyrise": "/vehicle/truck/intnational_lonestar/interior/model/skyrise.pmd",
+  "intnational.lt:day": "/vehicle/truck/intnational_lt/interior/model/day.pmd",
+  "intnational.lt:hirise": "/vehicle/truck/intnational_lt/interior/model/hirise.pmd",
+  "intnational.lt:skyrise": "/vehicle/truck/intnational_lt/interior/model/skyrise.pmd",
+  "kenworth.t680:duty": "/vehicle/truck/kenworth_t680/interior/model.pmd",
+  "kenworth.t680:exclusive": "/vehicle/truck/kenworth_t680/interior/model.pmd",
+  "kenworth.t680:standard": "/vehicle/truck/kenworth_t680/interior/model.pmd",
+  "kenworth.t680_2022:day": "/vehicle/truck/kenworth_t680_2022/interior/model/day.pmd",
+  "kenworth.t680_2022:s52m": "/vehicle/truck/kenworth_t680_2022/interior/model/s52mb.pmd",
+  "kenworth.t680_2022:s76h": "/vehicle/truck/kenworth_t680_2022/interior/model/s76hb.pmd",
+  "kenworth.w900:day": "/vehicle/truck/kenworth_w900/interior/model/daycab.pmd",
+  "kenworth.w900:s72": "/vehicle/truck/kenworth_w900/interior/model/sl_72.pmd",
+  "kenworth.w900:s72f": "/vehicle/truck/kenworth_w900/interior/model/sl_72f.pmd",
+  "kenworth.w900:s86": "/vehicle/truck/kenworth_w900/interior/model/sl_86.pmd",
+  "mack.anthem:day": "/vehicle/truck/mack_anthem/interior/model/dc_base_grey.pmd",
+  "mack.anthem:sleeper_48": "/vehicle/truck/mack_anthem/interior/model/sl48_base.pmd",
+  "mack.anthem:sleeper_70": "/vehicle/truck/mack_anthem/interior/model/sl70_base.pmd",
+  "mack.pinnacle:day": "/vehicle/truck/mack_pinnacle/interior/model/dc_base_grey.pmd",
+  "mack.pinnacle:sleeper_48": "/vehicle/truck/mack_pinnacle/interior/model/sl48_base.pmd",
+  "mack.pinnacle:sleeper_70": "/vehicle/truck/mack_pinnacle/interior/model/sl70_base.pmd",
+  "peterbilt.389:duty": "/vehicle/truck/peterbilt_389/interior/model.pmd",
+  "peterbilt.389:exclusive": "/vehicle/truck/peterbilt_389/interior/model.pmd",
+  "peterbilt.389:standard": "/vehicle/truck/peterbilt_389/interior/model.pmd",
+  "peterbilt.579:duty": "/vehicle/truck/peterbilt_579/interior/model.pmd",
+  "peterbilt.579:exclusive": "/vehicle/truck/peterbilt_579/interior/model.pmd",
+  "peterbilt.579:standard": "/vehicle/truck/peterbilt_579/interior/model.pmd",
+  "volvo.vnl2018:day": "/vehicle/truck/volvo_vnl2018/interior/model/day.pmd",
+  "volvo.vnl2018:s740": "/vehicle/truck/volvo_vnl2018/interior/model/s740.pmd",
+  "volvo.vnl2018:s860": "/vehicle/truck/volvo_vnl2018/interior/model/s860.pmd",
+  "volvo.vnl2025:42m": "/vehicle/truck/volvo_vnl2025/interior/model/s42m.pmd",
+  "volvo.vnl2025:74h": "/vehicle/truck/volvo_vnl2025/interior/model/s74h.pmd",
+  "volvo.vnl2025:74m": "/vehicle/truck/volvo_vnl2025/interior/model/s74m.pmd",
+  "volvo.vnl2025:dc": "/vehicle/truck/volvo_vnl2025/interior/model/dc.pmd",
+  "volvo.vnl:duty": "/vehicle/truck/volvo_vnl/interior/model.pmd",
+  "volvo.vnl:exclusive": "/vehicle/truck/volvo_vnl/interior/model.pmd",
+  "volvo.vnl:standard": "/vehicle/truck/volvo_vnl/interior/model.pmd",
+  "volvo.vnr_e:day": "/vehicle/truck/volvo_vnr_e/interior/model/day.pmd",
+  "westernstar.49x:day": "/vehicle/truck/westernstar_49x/interior/model/day.pmd",
+  "westernstar.49x:day_sb": "/vehicle/truck/westernstar_49x/interior/model/day.pmd",
+  "westernstar.49x:s48": "/vehicle/truck/westernstar_49x/interior/model/s48.pmd",
+  "westernstar.49x:s48_sb": "/vehicle/truck/westernstar_49x/interior/model/s48.pmd",
+  "westernstar.49x:s72": "/vehicle/truck/westernstar_49x/interior/model/s72.pmd",
+  "westernstar.49x:s72_sb": "/vehicle/truck/westernstar_49x/interior/model/s72.pmd",
+  "westernstar.5700xe:day": "/vehicle/truck/westernstar_5700xe/interior/model/day_base.pmd",
+  "westernstar.5700xe:s54": "/vehicle/truck/westernstar_5700xe/interior/model/s54.pmd",
+  "westernstar.5700xe:s82": "/vehicle/truck/westernstar_5700xe/interior/model/s82_base.pmd",
+  "westernstar.57x:day": "/vehicle/truck/westernstar_57x/interior/model/day.pmd",
+  "westernstar.57x:sleeper_72_rr": "/vehicle/truck/westernstar_57x/interior/model/s72.pmd"
+ },
+ "interiors": {
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/day_22_black.sii": "/vehicle/truck/freightliner_cascadia2019/interior/model/day.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/day_22_gray.sii": "/vehicle/truck/freightliner_cascadia2019/interior/model/day_d.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/day_22_tan.sii": "/vehicle/truck/freightliner_cascadia2019/interior/model/day_d.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/day_digi_gray.sii": "/vehicle/truck/freightliner_cascadia2019/interior/model/day_d.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/day_digi_tan.sii": "/vehicle/truck/freightliner_cascadia2019/interior/model/day_d.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/day_elite_gray.sii": "/vehicle/truck/freightliner_cascadia2019/interior/model/day.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/day_elite_tan.sii": "/vehicle/truck/freightliner_cascadia2019/interior/model/day.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/day_std_gray.sii": "/vehicle/truck/freightliner_cascadia2019/interior/model/day.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/day_std_tan.sii": "/vehicle/truck/freightliner_cascadia2019/interior/model/day.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s48_22_black.sii": "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_48xt.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s48_22_gray.sii": "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_48xt_d.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s48_22_tan.sii": "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_48xt_d.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s48_digi_gray.sii": "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_48xt_d.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s48_digi_tan.sii": "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_48xt_d.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s48_elite_gray.sii": "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_48xt.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s48_elite_tan.sii": "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_48xt.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s48_std_gray.sii": "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_48xt.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s48_std_tan.sii": "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_48xt.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s72_rr_22_black.sii": "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_72rr_22.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s72_rr_22_gray.sii": "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_72rr_22_d.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s72_rr_22_tan.sii": "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_72rr_22_d.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s72_rr_digi_gray.sii": "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_72rr_d.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s72_rr_digi_tan.sii": "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_72rr_d.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s72_rr_elite_gray.sii": "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_72rr.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s72_rr_elite_tan.sii": "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_72rr.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s72_rr_std_gray.sii": "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_72rr.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s72_rr_std_tan.sii": "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_72rr.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s72_xt_22_black.sii": "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_72xt_22.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s72_xt_22_gray.sii": "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_72xt_22_d.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s72_xt_22_tan.sii": "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_72xt_22_d.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s72_xt_digi_gray.sii": "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_72xt_d.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s72_xt_digi_tan.sii": "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_72xt_d.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s72_xt_elite_gray.sii": "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_72xt.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s72_xt_elite_tan.sii": "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_72xt.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s72_xt_std_gray.sii": "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_72xt.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s72_xt_std_tan.sii": "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_72xt.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/day_22_black.sii": "/vehicle/truck/freightliner_cascadia2024/interior/model/day_d.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/day_22_gray.sii": "/vehicle/truck/freightliner_cascadia2024/interior/model/day_d.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/day_22_tan.sii": "/vehicle/truck/freightliner_cascadia2024/interior/model/day_d.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/day_gauge_22_black.sii": "/vehicle/truck/freightliner_cascadia2024/interior/model/day.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/day_gauge_22_gray.sii": "/vehicle/truck/freightliner_cascadia2024/interior/model/day.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/day_gauge_22_tan.sii": "/vehicle/truck/freightliner_cascadia2024/interior/model/day.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/s48_22_black.sii": "/vehicle/truck/freightliner_cascadia2024/interior/model/sl_48xt_d.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/s48_22_gray.sii": "/vehicle/truck/freightliner_cascadia2024/interior/model/sl_48xt_d.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/s48_22_tan.sii": "/vehicle/truck/freightliner_cascadia2024/interior/model/sl_48xt_d.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/s48_gauge_22_black.sii": "/vehicle/truck/freightliner_cascadia2024/interior/model/sl_48xt.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/s48_gauge_22_gray.sii": "/vehicle/truck/freightliner_cascadia2024/interior/model/sl_48xt.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/s48_gauge_22_tan.sii": "/vehicle/truck/freightliner_cascadia2024/interior/model/sl_48xt.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/s72_rr_22_black.sii": "/vehicle/truck/freightliner_cascadia2024/interior/model/sl_72rr_22_d.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/s72_rr_22_gray.sii": "/vehicle/truck/freightliner_cascadia2024/interior/model/sl_72rr_22_d.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/s72_rr_22_tan.sii": "/vehicle/truck/freightliner_cascadia2024/interior/model/sl_72rr_22_d.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/s72_rr_gauge_22_black.sii": "/vehicle/truck/freightliner_cascadia2024/interior/model/sl_72rr_22.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/s72_rr_gauge_22_gray.sii": "/vehicle/truck/freightliner_cascadia2024/interior/model/sl_72rr_22.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/s72_rr_gauge_22_tan.sii": "/vehicle/truck/freightliner_cascadia2024/interior/model/sl_72rr_22.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/s72_xt_22_black.sii": "/vehicle/truck/freightliner_cascadia2024/interior/model/sl_72xt_22_d.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/s72_xt_22_gray.sii": "/vehicle/truck/freightliner_cascadia2024/interior/model/sl_72xt_22_d.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/s72_xt_22_tan.sii": "/vehicle/truck/freightliner_cascadia2024/interior/model/sl_72xt_22_d.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/s72_xt_gauge_22_black.sii": "/vehicle/truck/freightliner_cascadia2024/interior/model/sl_72xt_22.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/s72_xt_gauge_22_gray.sii": "/vehicle/truck/freightliner_cascadia2024/interior/model/sl_72xt_22.pmd",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/s72_xt_gauge_22_tan.sii": "/vehicle/truck/freightliner_cascadia2024/interior/model/sl_72xt_22.pmd",
+  "/def/vehicle/truck/intnational.9900i/interior/day_dark.sii": "/vehicle/truck/intnational_9900i/interior/model/day.pmd",
+  "/def/vehicle/truck/intnational.9900i/interior/day_light.sii": "/vehicle/truck/intnational_9900i/interior/model/day.pmd",
+  "/def/vehicle/truck/intnational.9900i/interior/s51_dark.sii": "/vehicle/truck/intnational_9900i/interior/model/s51.pmd",
+  "/def/vehicle/truck/intnational.9900i/interior/s51_light.sii": "/vehicle/truck/intnational_9900i/interior/model/s51.pmd",
+  "/def/vehicle/truck/intnational.9900i/interior/s72_dark.sii": "/vehicle/truck/intnational_9900i/interior/model/s72.pmd",
+  "/def/vehicle/truck/intnational.9900i/interior/s72_light.sii": "/vehicle/truck/intnational_9900i/interior/model/s72.pmd",
+  "/def/vehicle/truck/intnational.lonestar/interior/day_dia.sii": "/vehicle/truck/intnational_lonestar/interior/model/day.pmd",
+  "/def/vehicle/truck/intnational.lonestar/interior/day_lit.sii": "/vehicle/truck/intnational_lonestar/interior/model/day.pmd",
+  "/def/vehicle/truck/intnational.lonestar/interior/day_lux.sii": "/vehicle/truck/intnational_lonestar/interior/model/day.pmd",
+  "/def/vehicle/truck/intnational.lonestar/interior/day_std.sii": "/vehicle/truck/intnational_lonestar/interior/model/day.pmd",
+  "/def/vehicle/truck/intnational.lonestar/interior/day_tex.sii": "/vehicle/truck/intnational_lonestar/interior/model/day.pmd",
+  "/def/vehicle/truck/intnational.lonestar/interior/hi_dia.sii": "/vehicle/truck/intnational_lonestar/interior/model/hirise.pmd",
+  "/def/vehicle/truck/intnational.lonestar/interior/hi_lit.sii": "/vehicle/truck/intnational_lonestar/interior/model/hirise.pmd",
+  "/def/vehicle/truck/intnational.lonestar/interior/hi_lux.sii": "/vehicle/truck/intnational_lonestar/interior/model/hirise.pmd",
+  "/def/vehicle/truck/intnational.lonestar/interior/hi_std.sii": "/vehicle/truck/intnational_lonestar/interior/model/hirise.pmd",
+  "/def/vehicle/truck/intnational.lonestar/interior/hi_tex.sii": "/vehicle/truck/intnational_lonestar/interior/model/hirise.pmd",
+  "/def/vehicle/truck/intnational.lonestar/interior/sky_dia.sii": "/vehicle/truck/intnational_lonestar/interior/model/skyrise.pmd",
+  "/def/vehicle/truck/intnational.lonestar/interior/sky_lit.sii": "/vehicle/truck/intnational_lonestar/interior/model/skyrise.pmd",
+  "/def/vehicle/truck/intnational.lonestar/interior/sky_lux.sii": "/vehicle/truck/intnational_lonestar/interior/model/skyrise.pmd",
+  "/def/vehicle/truck/intnational.lonestar/interior/sky_std.sii": "/vehicle/truck/intnational_lonestar/interior/model/skyrise.pmd",
+  "/def/vehicle/truck/intnational.lonestar/interior/sky_tex.sii": "/vehicle/truck/intnational_lonestar/interior/model/skyrise.pmd",
+  "/def/vehicle/truck/intnational.lt/interior/day_dia.sii": "/vehicle/truck/intnational_lt/interior/model/day.pmd",
+  "/def/vehicle/truck/intnational.lt/interior/day_lit.sii": "/vehicle/truck/intnational_lt/interior/model/day.pmd",
+  "/def/vehicle/truck/intnational.lt/interior/day_lux.sii": "/vehicle/truck/intnational_lt/interior/model/day.pmd",
+  "/def/vehicle/truck/intnational.lt/interior/day_std.sii": "/vehicle/truck/intnational_lt/interior/model/day.pmd",
+  "/def/vehicle/truck/intnational.lt/interior/day_tex.sii": "/vehicle/truck/intnational_lt/interior/model/day.pmd",
+  "/def/vehicle/truck/intnational.lt/interior/hi_dia.sii": "/vehicle/truck/intnational_lt/interior/model/hirise.pmd",
+  "/def/vehicle/truck/intnational.lt/interior/hi_lit.sii": "/vehicle/truck/intnational_lt/interior/model/hirise.pmd",
+  "/def/vehicle/truck/intnational.lt/interior/hi_lux.sii": "/vehicle/truck/intnational_lt/interior/model/hirise.pmd",
+  "/def/vehicle/truck/intnational.lt/interior/hi_std.sii": "/vehicle/truck/intnational_lt/interior/model/hirise.pmd",
+  "/def/vehicle/truck/intnational.lt/interior/hi_tex.sii": "/vehicle/truck/intnational_lt/interior/model/hirise.pmd",
+  "/def/vehicle/truck/intnational.lt/interior/sky_dia.sii": "/vehicle/truck/intnational_lt/interior/model/skyrise.pmd",
+  "/def/vehicle/truck/intnational.lt/interior/sky_lit.sii": "/vehicle/truck/intnational_lt/interior/model/skyrise.pmd",
+  "/def/vehicle/truck/intnational.lt/interior/sky_lux.sii": "/vehicle/truck/intnational_lt/interior/model/skyrise.pmd",
+  "/def/vehicle/truck/intnational.lt/interior/sky_std.sii": "/vehicle/truck/intnational_lt/interior/model/skyrise.pmd",
+  "/def/vehicle/truck/intnational.lt/interior/sky_tex.sii": "/vehicle/truck/intnational_lt/interior/model/skyrise.pmd",
+  "/def/vehicle/truck/kenworth.t680/interior/cab_a_n_b.sii": "/vehicle/truck/kenworth_t680/interior/model.pmd",
+  "/def/vehicle/truck/kenworth.t680/interior/cab_a_n_g.sii": "/vehicle/truck/kenworth_t680/interior/model.pmd",
+  "/def/vehicle/truck/kenworth.t680/interior/cab_a_s_b.sii": "/vehicle/truck/kenworth_t680/interior/model.pmd",
+  "/def/vehicle/truck/kenworth.t680/interior/cab_a_s_g.sii": "/vehicle/truck/kenworth_t680/interior/model.pmd",
+  "/def/vehicle/truck/kenworth.t680/interior/cab_b_n_b.sii": "/vehicle/truck/kenworth_t680/interior/model.pmd",
+  "/def/vehicle/truck/kenworth.t680/interior/cab_b_n_g.sii": "/vehicle/truck/kenworth_t680/interior/model.pmd",
+  "/def/vehicle/truck/kenworth.t680/interior/cab_b_s_b.sii": "/vehicle/truck/kenworth_t680/interior/model.pmd",
+  "/def/vehicle/truck/kenworth.t680/interior/cab_b_s_g.sii": "/vehicle/truck/kenworth_t680/interior/model.pmd",
+  "/def/vehicle/truck/kenworth.t680/interior/cab_c_n_b.sii": "/vehicle/truck/kenworth_t680/interior/model.pmd",
+  "/def/vehicle/truck/kenworth.t680/interior/cab_c_n_g.sii": "/vehicle/truck/kenworth_t680/interior/model.pmd",
+  "/def/vehicle/truck/kenworth.t680/interior/cab_c_s_b.sii": "/vehicle/truck/kenworth_t680/interior/model.pmd",
+  "/def/vehicle/truck/kenworth.t680/interior/cab_c_s_g.sii": "/vehicle/truck/kenworth_t680/interior/model.pmd",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/day_gr_d.sii": "/vehicle/truck/kenworth_t680_2022/interior/model/day.pmd",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/day_gr_v.sii": "/vehicle/truck/kenworth_t680_2022/interior/model/day.pmd",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/day_tn_d.sii": "/vehicle/truck/kenworth_t680_2022/interior/model/day.pmd",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/day_tn_v.sii": "/vehicle/truck/kenworth_t680_2022/interior/model/day.pmd",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/s52mb_gr_d.sii": "/vehicle/truck/kenworth_t680_2022/interior/model/s52mb.pmd",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/s52mb_gr_v.sii": "/vehicle/truck/kenworth_t680_2022/interior/model/s52mb.pmd",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/s52mb_tn_d.sii": "/vehicle/truck/kenworth_t680_2022/interior/model/s52mb.pmd",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/s52mb_tn_v.sii": "/vehicle/truck/kenworth_t680_2022/interior/model/s52mb.pmd",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/s52ms_gr_d.sii": "/vehicle/truck/kenworth_t680_2022/interior/model/s52ms.pmd",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/s52ms_gr_v.sii": "/vehicle/truck/kenworth_t680_2022/interior/model/s52ms.pmd",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/s52ms_tn_d.sii": "/vehicle/truck/kenworth_t680_2022/interior/model/s52ms.pmd",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/s52ms_tn_v.sii": "/vehicle/truck/kenworth_t680_2022/interior/model/s52ms.pmd",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/s76h_100.sii": "/vehicle/truck/kenworth_t680_2022/interior/model/s76hs.pmd",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/s76h_academy.sii": "/vehicle/truck/kenworth_t680_2022/interior/model/s76hb.pmd",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/s76hb_100.sii": "/vehicle/truck/kenworth_t680_2022/interior/model/s76hb.pmd",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/s76hb_gr_d.sii": "/vehicle/truck/kenworth_t680_2022/interior/model/s76hb.pmd",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/s76hb_gr_v.sii": "/vehicle/truck/kenworth_t680_2022/interior/model/s76hb.pmd",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/s76hb_tn_d.sii": "/vehicle/truck/kenworth_t680_2022/interior/model/s76hb.pmd",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/s76hb_tn_v.sii": "/vehicle/truck/kenworth_t680_2022/interior/model/s76hb.pmd",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/s76hs_gr_d.sii": "/vehicle/truck/kenworth_t680_2022/interior/model/s76hs.pmd",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/s76hs_gr_v.sii": "/vehicle/truck/kenworth_t680_2022/interior/model/s76hs.pmd",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/s76hs_tn_d.sii": "/vehicle/truck/kenworth_t680_2022/interior/model/s76hs.pmd",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/s76hs_tn_v.sii": "/vehicle/truck/kenworth_t680_2022/interior/model/s76hs.pmd",
+  "/def/vehicle/truck/kenworth.w900/interior/day_diamond_black.sii": "/vehicle/truck/kenworth_w900/interior/model/daycab.pmd",
+  "/def/vehicle/truck/kenworth.w900/interior/day_diamond_blue.sii": "/vehicle/truck/kenworth_w900/interior/model/daycab.pmd",
+  "/def/vehicle/truck/kenworth.w900/interior/day_diamond_bordeaux.sii": "/vehicle/truck/kenworth_w900/interior/model/daycab.pmd",
+  "/def/vehicle/truck/kenworth.w900/interior/day_diamond_gray.sii": "/vehicle/truck/kenworth_w900/interior/model/daycab.pmd",
+  "/def/vehicle/truck/kenworth.w900/interior/day_legacy.sii": "/vehicle/truck/kenworth_w900/interior/model/daycab.pmd",
+  "/def/vehicle/truck/kenworth.w900/interior/day_splendor_blue.sii": "/vehicle/truck/kenworth_w900/interior/model/daycab.pmd",
+  "/def/vehicle/truck/kenworth.w900/interior/day_splendor_bordeaux.sii": "/vehicle/truck/kenworth_w900/interior/model/daycab.pmd",
+  "/def/vehicle/truck/kenworth.w900/interior/day_splendor_gray.sii": "/vehicle/truck/kenworth_w900/interior/model/daycab.pmd",
+  "/def/vehicle/truck/kenworth.w900/interior/s72_diamond_black.sii": "/vehicle/truck/kenworth_w900/interior/model/sl_72.pmd",
+  "/def/vehicle/truck/kenworth.w900/interior/s72_diamond_blue.sii": "/vehicle/truck/kenworth_w900/interior/model/sl_72.pmd",
+  "/def/vehicle/truck/kenworth.w900/interior/s72_diamond_bordeaux.sii": "/vehicle/truck/kenworth_w900/interior/model/sl_72.pmd",
+  "/def/vehicle/truck/kenworth.w900/interior/s72_diamond_gray.sii": "/vehicle/truck/kenworth_w900/interior/model/sl_72.pmd",
+  "/def/vehicle/truck/kenworth.w900/interior/s72_splendor_blue.sii": "/vehicle/truck/kenworth_w900/interior/model/sl_72.pmd",
+  "/def/vehicle/truck/kenworth.w900/interior/s72_splendor_bordeaux.sii": "/vehicle/truck/kenworth_w900/interior/model/sl_72.pmd",
+  "/def/vehicle/truck/kenworth.w900/interior/s72_splendor_gray.sii": "/vehicle/truck/kenworth_w900/interior/model/sl_72.pmd",
+  "/def/vehicle/truck/kenworth.w900/interior/s72f_diamond_black.sii": "/vehicle/truck/kenworth_w900/interior/model/sl_72f.pmd",
+  "/def/vehicle/truck/kenworth.w900/interior/s72f_diamond_blue.sii": "/vehicle/truck/kenworth_w900/interior/model/sl_72f.pmd",
+  "/def/vehicle/truck/kenworth.w900/interior/s72f_diamond_bordeaux.sii": "/vehicle/truck/kenworth_w900/interior/model/sl_72f.pmd",
+  "/def/vehicle/truck/kenworth.w900/interior/s72f_diamond_gray.sii": "/vehicle/truck/kenworth_w900/interior/model/sl_72f.pmd",
+  "/def/vehicle/truck/kenworth.w900/interior/s72f_legacy.sii": "/vehicle/truck/kenworth_w900/interior/model/sl_72f.pmd",
+  "/def/vehicle/truck/kenworth.w900/interior/s72f_splendor_blue.sii": "/vehicle/truck/kenworth_w900/interior/model/sl_72f.pmd",
+  "/def/vehicle/truck/kenworth.w900/interior/s72f_splendor_bordeaux.sii": "/vehicle/truck/kenworth_w900/interior/model/sl_72f.pmd",
+  "/def/vehicle/truck/kenworth.w900/interior/s72f_splendor_gray.sii": "/vehicle/truck/kenworth_w900/interior/model/sl_72f.pmd",
+  "/def/vehicle/truck/kenworth.w900/interior/s86_100y.sii": "/vehicle/truck/kenworth_w900/interior/model/sl_86.pmd",
+  "/def/vehicle/truck/kenworth.w900/interior/s86_diamond_black.sii": "/vehicle/truck/kenworth_w900/interior/model/sl_86.pmd",
+  "/def/vehicle/truck/kenworth.w900/interior/s86_diamond_blue.sii": "/vehicle/truck/kenworth_w900/interior/model/sl_86.pmd",
+  "/def/vehicle/truck/kenworth.w900/interior/s86_diamond_bordeaux.sii": "/vehicle/truck/kenworth_w900/interior/model/sl_86.pmd",
+  "/def/vehicle/truck/kenworth.w900/interior/s86_diamond_gray.sii": "/vehicle/truck/kenworth_w900/interior/model/sl_86.pmd",
+  "/def/vehicle/truck/kenworth.w900/interior/s86_legacy.sii": "/vehicle/truck/kenworth_w900/interior/model/sl_86.pmd",
+  "/def/vehicle/truck/kenworth.w900/interior/s86_splendor_blue.sii": "/vehicle/truck/kenworth_w900/interior/model/sl_86.pmd",
+  "/def/vehicle/truck/kenworth.w900/interior/s86_splendor_bordeaux.sii": "/vehicle/truck/kenworth_w900/interior/model/sl_86.pmd",
+  "/def/vehicle/truck/kenworth.w900/interior/s86_splendor_gray.sii": "/vehicle/truck/kenworth_w900/interior/model/sl_86.pmd",
+  "/def/vehicle/truck/mack.anthem/interior/day_premium_grey.sii": "/vehicle/truck/mack_anthem/interior/model/dc_premium_grey.pmd",
+  "/def/vehicle/truck/mack.anthem/interior/day_premium_tan.sii": "/vehicle/truck/mack_anthem/interior/model/dc_premium_tan.pmd",
+  "/def/vehicle/truck/mack.anthem/interior/day_standard_grey.sii": "/vehicle/truck/mack_anthem/interior/model/dc_base_grey.pmd",
+  "/def/vehicle/truck/mack.anthem/interior/day_standard_tan.sii": "/vehicle/truck/mack_anthem/interior/model/dc_base_tan.pmd",
+  "/def/vehicle/truck/mack.anthem/interior/s48_premium.sii": "/vehicle/truck/mack_anthem/interior/model/sl48_premium.pmd",
+  "/def/vehicle/truck/mack.anthem/interior/s48_premium_exclusive.sii": "/vehicle/truck/mack_anthem/interior/model/sl48_premium_extras.pmd",
+  "/def/vehicle/truck/mack.anthem/interior/s48_standard.sii": "/vehicle/truck/mack_anthem/interior/model/sl48_base.pmd",
+  "/def/vehicle/truck/mack.anthem/interior/s70_premium.sii": "/vehicle/truck/mack_anthem/interior/model/sl70_premium.pmd",
+  "/def/vehicle/truck/mack.anthem/interior/s70_premium_exclusive.sii": "/vehicle/truck/mack_anthem/interior/model/sl70_premium_extras.pmd",
+  "/def/vehicle/truck/mack.anthem/interior/s70_standard.sii": "/vehicle/truck/mack_anthem/interior/model/sl70_base.pmd",
+  "/def/vehicle/truck/mack.anthem/interior/s70_ultra.sii": "/vehicle/truck/mack_anthem/interior/model/sl70_ultra.pmd",
+  "/def/vehicle/truck/mack.anthem/interior/s70_ultra_black.sii": "/vehicle/truck/mack_anthem/interior/model/sl70_ultra_black.pmd",
+  "/def/vehicle/truck/mack.pinnacle/interior/day_premium_grey.sii": "/vehicle/truck/mack_pinnacle/interior/model/dc_premium_grey.pmd",
+  "/def/vehicle/truck/mack.pinnacle/interior/day_premium_tan.sii": "/vehicle/truck/mack_pinnacle/interior/model/dc_premium_tan.pmd",
+  "/def/vehicle/truck/mack.pinnacle/interior/day_standard_grey.sii": "/vehicle/truck/mack_pinnacle/interior/model/dc_base_grey.pmd",
+  "/def/vehicle/truck/mack.pinnacle/interior/day_standard_tan.sii": "/vehicle/truck/mack_pinnacle/interior/model/dc_base_tan.pmd",
+  "/def/vehicle/truck/mack.pinnacle/interior/s48_premium.sii": "/vehicle/truck/mack_pinnacle/interior/model/sl48_premium.pmd",
+  "/def/vehicle/truck/mack.pinnacle/interior/s48_premium_exclusive.sii": "/vehicle/truck/mack_pinnacle/interior/model/sl48_premium_extras.pmd",
+  "/def/vehicle/truck/mack.pinnacle/interior/s48_standard.sii": "/vehicle/truck/mack_pinnacle/interior/model/sl48_base.pmd",
+  "/def/vehicle/truck/mack.pinnacle/interior/s70_premium.sii": "/vehicle/truck/mack_pinnacle/interior/model/sl70_premium.pmd",
+  "/def/vehicle/truck/mack.pinnacle/interior/s70_premium_exclusive.sii": "/vehicle/truck/mack_pinnacle/interior/model/sl70_premium_extras.pmd",
+  "/def/vehicle/truck/mack.pinnacle/interior/s70_standard.sii": "/vehicle/truck/mack_pinnacle/interior/model/sl70_base.pmd",
+  "/def/vehicle/truck/mack.pinnacle/interior/s70_ultra.sii": "/vehicle/truck/mack_pinnacle/interior/model/sl70_ultra.pmd",
+  "/def/vehicle/truck/peterbilt.389/interior/duty_lux.sii": "/vehicle/truck/peterbilt_389/interior/model.pmd",
+  "/def/vehicle/truck/peterbilt.389/interior/duty_std.sii": "/vehicle/truck/peterbilt_389/interior/model.pmd",
+  "/def/vehicle/truck/peterbilt.389/interior/hi_lux.sii": "/vehicle/truck/peterbilt_389/interior/model.pmd",
+  "/def/vehicle/truck/peterbilt.389/interior/hi_std.sii": "/vehicle/truck/peterbilt_389/interior/model.pmd",
+  "/def/vehicle/truck/peterbilt.389/interior/mid_lux.sii": "/vehicle/truck/peterbilt_389/interior/model.pmd",
+  "/def/vehicle/truck/peterbilt.389/interior/mid_std.sii": "/vehicle/truck/peterbilt_389/interior/model.pmd",
+  "/def/vehicle/truck/peterbilt.579/interior/exclusive.sii": "/vehicle/truck/peterbilt_579/interior/model.pmd",
+  "/def/vehicle/truck/peterbilt.579/interior/exclusive_short.sii": "/vehicle/truck/peterbilt_579/interior/model.pmd",
+  "/def/vehicle/truck/peterbilt.579/interior/standard.sii": "/vehicle/truck/peterbilt_579/interior/model.pmd",
+  "/def/vehicle/truck/peterbilt.579/interior/standard_short.sii": "/vehicle/truck/peterbilt_579/interior/model.pmd",
+  "/def/vehicle/truck/volvo.vnl/interior/cab_ae.sii": "/vehicle/truck/volvo_vnl/interior/model.pmd",
+  "/def/vehicle/truck/volvo.vnl/interior/cab_as.sii": "/vehicle/truck/volvo_vnl/interior/model.pmd",
+  "/def/vehicle/truck/volvo.vnl/interior/cab_be.sii": "/vehicle/truck/volvo_vnl/interior/model.pmd",
+  "/def/vehicle/truck/volvo.vnl/interior/cab_bs.sii": "/vehicle/truck/volvo_vnl/interior/model.pmd",
+  "/def/vehicle/truck/volvo.vnl/interior/cab_ce.sii": "/vehicle/truck/volvo_vnl/interior/model.pmd",
+  "/def/vehicle/truck/volvo.vnl/interior/cab_cs.sii": "/vehicle/truck/volvo_vnl/interior/model.pmd",
+  "/def/vehicle/truck/volvo.vnl2018/interior/day_fl.sii": "/vehicle/truck/volvo_vnl2018/interior/model/day.pmd",
+  "/def/vehicle/truck/volvo.vnl2018/interior/day_lm.sii": "/vehicle/truck/volvo_vnl2018/interior/model/day.pmd",
+  "/def/vehicle/truck/volvo.vnl2018/interior/day_std.sii": "/vehicle/truck/volvo_vnl2018/interior/model/day.pmd",
+  "/def/vehicle/truck/volvo.vnl2018/interior/day_to.sii": "/vehicle/truck/volvo_vnl2018/interior/model/day.pmd",
+  "/def/vehicle/truck/volvo.vnl2018/interior/s740_fl.sii": "/vehicle/truck/volvo_vnl2018/interior/model/s740.pmd",
+  "/def/vehicle/truck/volvo.vnl2018/interior/s740_lm.sii": "/vehicle/truck/volvo_vnl2018/interior/model/s740.pmd",
+  "/def/vehicle/truck/volvo.vnl2018/interior/s740_std.sii": "/vehicle/truck/volvo_vnl2018/interior/model/s740.pmd",
+  "/def/vehicle/truck/volvo.vnl2018/interior/s740_to.sii": "/vehicle/truck/volvo_vnl2018/interior/model/s740.pmd",
+  "/def/vehicle/truck/volvo.vnl2018/interior/s860_fl.sii": "/vehicle/truck/volvo_vnl2018/interior/model/s860.pmd",
+  "/def/vehicle/truck/volvo.vnl2018/interior/s860_lm.sii": "/vehicle/truck/volvo_vnl2018/interior/model/s860.pmd",
+  "/def/vehicle/truck/volvo.vnl2018/interior/s860_std.sii": "/vehicle/truck/volvo_vnl2018/interior/model/s860.pmd",
+  "/def/vehicle/truck/volvo.vnl2018/interior/s860_to.sii": "/vehicle/truck/volvo_vnl2018/interior/model/s860.pmd",
+  "/def/vehicle/truck/volvo.vnl2025/interior/42m_core.sii": "/vehicle/truck/volvo_vnl2025/interior/model/s42m.pmd",
+  "/def/vehicle/truck/volvo.vnl2025/interior/42m_edge.sii": "/vehicle/truck/volvo_vnl2025/interior/model/s42m.pmd",
+  "/def/vehicle/truck/volvo.vnl2025/interior/42m_edge_black.sii": "/vehicle/truck/volvo_vnl2025/interior/model/s42m.pmd",
+  "/def/vehicle/truck/volvo.vnl2025/interior/42m_ultimate.sii": "/vehicle/truck/volvo_vnl2025/interior/model/s42m.pmd",
+  "/def/vehicle/truck/volvo.vnl2025/interior/74h_core.sii": "/vehicle/truck/volvo_vnl2025/interior/model/s74h.pmd",
+  "/def/vehicle/truck/volvo.vnl2025/interior/74h_edge.sii": "/vehicle/truck/volvo_vnl2025/interior/model/s74h.pmd",
+  "/def/vehicle/truck/volvo.vnl2025/interior/74h_edge_black.sii": "/vehicle/truck/volvo_vnl2025/interior/model/s74h.pmd",
+  "/def/vehicle/truck/volvo.vnl2025/interior/74h_ultimate.sii": "/vehicle/truck/volvo_vnl2025/interior/model/s74h.pmd",
+  "/def/vehicle/truck/volvo.vnl2025/interior/74m_core.sii": "/vehicle/truck/volvo_vnl2025/interior/model/s74m.pmd",
+  "/def/vehicle/truck/volvo.vnl2025/interior/74m_edge.sii": "/vehicle/truck/volvo_vnl2025/interior/model/s74m.pmd",
+  "/def/vehicle/truck/volvo.vnl2025/interior/74m_edge_black.sii": "/vehicle/truck/volvo_vnl2025/interior/model/s74m.pmd",
+  "/def/vehicle/truck/volvo.vnl2025/interior/74m_ultimate.sii": "/vehicle/truck/volvo_vnl2025/interior/model/s74m.pmd",
+  "/def/vehicle/truck/volvo.vnl2025/interior/dc_core.sii": "/vehicle/truck/volvo_vnl2025/interior/model/dc.pmd",
+  "/def/vehicle/truck/volvo.vnl2025/interior/dc_edge.sii": "/vehicle/truck/volvo_vnl2025/interior/model/dc.pmd",
+  "/def/vehicle/truck/volvo.vnl2025/interior/dc_edge_black.sii": "/vehicle/truck/volvo_vnl2025/interior/model/dc.pmd",
+  "/def/vehicle/truck/volvo.vnl2025/interior/dc_ultimate.sii": "/vehicle/truck/volvo_vnl2025/interior/model/dc.pmd",
+  "/def/vehicle/truck/volvo.vnr_e/interior/day_std.sii": "/vehicle/truck/volvo_vnr_e/interior/model/day.pmd",
+  "/def/vehicle/truck/westernstar.49x/interior/day_bsc.sii": "/vehicle/truck/westernstar_49x/interior/model/day.pmd",
+  "/def/vehicle/truck/westernstar.49x/interior/day_prm.sii": "/vehicle/truck/westernstar_49x/interior/model/day.pmd",
+  "/def/vehicle/truck/westernstar.49x/interior/day_std.sii": "/vehicle/truck/westernstar_49x/interior/model/day.pmd",
+  "/def/vehicle/truck/westernstar.49x/interior/s48_bsc.sii": "/vehicle/truck/westernstar_49x/interior/model/s48.pmd",
+  "/def/vehicle/truck/westernstar.49x/interior/s48_prm.sii": "/vehicle/truck/westernstar_49x/interior/model/s48.pmd",
+  "/def/vehicle/truck/westernstar.49x/interior/s48_std.sii": "/vehicle/truck/westernstar_49x/interior/model/s48.pmd",
+  "/def/vehicle/truck/westernstar.49x/interior/s72_bsc.sii": "/vehicle/truck/westernstar_49x/interior/model/s72.pmd",
+  "/def/vehicle/truck/westernstar.49x/interior/s72_prm.sii": "/vehicle/truck/westernstar_49x/interior/model/s72.pmd",
+  "/def/vehicle/truck/westernstar.49x/interior/s72_std.sii": "/vehicle/truck/westernstar_49x/interior/model/s72.pmd",
+  "/def/vehicle/truck/westernstar.5700xe/interior/day_bsc.sii": "/vehicle/truck/westernstar_5700xe/interior/model/day_base.pmd",
+  "/def/vehicle/truck/westernstar.5700xe/interior/day_prm_black.sii": "/vehicle/truck/westernstar_5700xe/interior/model/day_exclusive.pmd",
+  "/def/vehicle/truck/westernstar.5700xe/interior/day_prm_green.sii": "/vehicle/truck/westernstar_5700xe/interior/model/day_exclusive.pmd",
+  "/def/vehicle/truck/westernstar.5700xe/interior/day_prm_orange.sii": "/vehicle/truck/westernstar_5700xe/interior/model/day_exclusive.pmd",
+  "/def/vehicle/truck/westernstar.5700xe/interior/day_prm_red.sii": "/vehicle/truck/westernstar_5700xe/interior/model/day_exclusive.pmd",
+  "/def/vehicle/truck/westernstar.5700xe/interior/s54_bsc.sii": "/vehicle/truck/westernstar_5700xe/interior/model/s54.pmd",
+  "/def/vehicle/truck/westernstar.5700xe/interior/s54_prm_black.sii": "/vehicle/truck/westernstar_5700xe/interior/model/s54.pmd",
+  "/def/vehicle/truck/westernstar.5700xe/interior/s54_prm_green.sii": "/vehicle/truck/westernstar_5700xe/interior/model/s54.pmd",
+  "/def/vehicle/truck/westernstar.5700xe/interior/s54_prm_orange.sii": "/vehicle/truck/westernstar_5700xe/interior/model/s54.pmd",
+  "/def/vehicle/truck/westernstar.5700xe/interior/s54_prm_red.sii": "/vehicle/truck/westernstar_5700xe/interior/model/s54.pmd",
+  "/def/vehicle/truck/westernstar.5700xe/interior/s82_bsc.sii": "/vehicle/truck/westernstar_5700xe/interior/model/s82_base.pmd",
+  "/def/vehicle/truck/westernstar.5700xe/interior/s82_prm_black.sii": "/vehicle/truck/westernstar_5700xe/interior/model/s82_exclusive.pmd",
+  "/def/vehicle/truck/westernstar.5700xe/interior/s82_prm_green.sii": "/vehicle/truck/westernstar_5700xe/interior/model/s82_exclusive.pmd",
+  "/def/vehicle/truck/westernstar.5700xe/interior/s82_prm_orange.sii": "/vehicle/truck/westernstar_5700xe/interior/model/s82_exclusive.pmd",
+  "/def/vehicle/truck/westernstar.5700xe/interior/s82_prm_red.sii": "/vehicle/truck/westernstar_5700xe/interior/model/s82_exclusive.pmd",
+  "/def/vehicle/truck/westernstar.57x/interior/day_bsc_bl.sii": "/vehicle/truck/westernstar_57x/interior/model/day.pmd",
+  "/def/vehicle/truck/westernstar.57x/interior/day_bsc_gr.sii": "/vehicle/truck/westernstar_57x/interior/model/day.pmd",
+  "/def/vehicle/truck/westernstar.57x/interior/day_prm_bl.sii": "/vehicle/truck/westernstar_57x/interior/model/day.pmd",
+  "/def/vehicle/truck/westernstar.57x/interior/day_prm_br.sii": "/vehicle/truck/westernstar_57x/interior/model/day.pmd",
+  "/def/vehicle/truck/westernstar.57x/interior/day_prm_gr.sii": "/vehicle/truck/westernstar_57x/interior/model/day.pmd",
+  "/def/vehicle/truck/westernstar.57x/interior/s72_bsc_bl.sii": "/vehicle/truck/westernstar_57x/interior/model/s72.pmd",
+  "/def/vehicle/truck/westernstar.57x/interior/s72_bsc_gr.sii": "/vehicle/truck/westernstar_57x/interior/model/s72.pmd",
+  "/def/vehicle/truck/westernstar.57x/interior/s72_prm_bl.sii": "/vehicle/truck/westernstar_57x/interior/model/s72.pmd",
+  "/def/vehicle/truck/westernstar.57x/interior/s72_prm_br.sii": "/vehicle/truck/westernstar_57x/interior/model/s72.pmd",
+  "/def/vehicle/truck/westernstar.57x/interior/s72_prm_gr.sii": "/vehicle/truck/westernstar_57x/interior/model/s72.pmd"
+ },
+ "models": {
+  "/vehicle/truck/freightliner_cascadia2019/interior/model/day.pmd": {
+   "cb": {
+    "at": [
+     0.6,
+     0.179,
+     -0.68
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/freightliner_cascadia2019/interior/model/day_d.pmd": {
+   "cb": {
+    "at": [
+     0.6,
+     0.179,
+     -0.68
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_48xt.pmd": {
+   "bunk": {
+    "at": [
+     1.574,
+     -0.492,
+     1.207
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.6,
+     0.179,
+     -0.68
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_48xt_d.pmd": {
+   "bunk": {
+    "at": [
+     1.574,
+     -0.492,
+     1.207
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.6,
+     0.179,
+     -0.68
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_72rr.pmd": {
+   "bunk": {
+    "at": [
+     1.586,
+     -0.492,
+     1.788
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.6,
+     0.179,
+     -0.68
+    ],
+    "near": 1.3
+   },
+   "checked": "2026-10-29 GPT REQ_098 (high): Passenger-side upper box has a separate door-window outline and a narrow right control strip with a lower button. The pixel is on the door face. - measured by Claude: a ray through right 380,365 hits piece48_m03",
+   "couch": {
+    "at": [
+     1.434,
+     -0.333,
+     0.597
+    ],
+    "near": 1.5
+   },
+   "microwave": {
+    "at": [
+     1.296,
+     0.345,
+     0.663
+    ],
+    "near": 1.0
+   },
+   "note": ""
+  },
+  "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_72rr_22.pmd": {
+   "bunk": {
+    "at": [
+     1.439,
+     -0.654,
+     1.577
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.6,
+     0.179,
+     -0.68
+    ],
+    "near": 1.3
+   },
+   "checked": "2026-10-29 GPT REQ_098 (high): Passenger-side upper box has a separate door-window outline and a narrow right control strip with a lower button. The pixel is on the door face. - measured by Claude: a ray through right 380,365 hits piece52_m03",
+   "couch": {
+    "at": [
+     0.655,
+     -0.384,
+     1.184
+    ],
+    "near": 1.5
+   },
+   "microwave": {
+    "at": [
+     1.296,
+     0.345,
+     0.663
+    ],
+    "near": 1.0
+   },
+   "note": ""
+  },
+  "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_72rr_22_d.pmd": {
+   "bunk": {
+    "at": [
+     1.439,
+     -0.654,
+     1.577
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.6,
+     0.179,
+     -0.68
+    ],
+    "near": 1.3
+   },
+   "checked": "2026-10-29 GPT REQ_098 (high): Passenger-side upper box has a separate door-window outline and a narrow right control strip with a lower button. The pixel is on the door face. - measured by Claude: a ray through right 380,365 hits piece47_m10",
+   "couch": {
+    "at": [
+     0.655,
+     -0.384,
+     1.184
+    ],
+    "near": 1.5
+   },
+   "microwave": {
+    "at": [
+     1.296,
+     0.345,
+     0.663
+    ],
+    "near": 1.0
+   },
+   "note": ""
+  },
+  "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_72rr_d.pmd": {
+   "bunk": {
+    "at": [
+     1.586,
+     -0.492,
+     1.788
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.6,
+     0.179,
+     -0.68
+    ],
+    "near": 1.3
+   },
+   "checked": "2026-10-29 GPT REQ_098 (high): Passenger-side upper box has a separate door-window outline and a narrow right control strip with a lower button. The pixel is on the door face. - measured by Claude: a ray through right 380,365 hits piece45_m10",
+   "couch": {
+    "at": [
+     1.434,
+     -0.333,
+     0.597
+    ],
+    "near": 1.5
+   },
+   "microwave": {
+    "at": [
+     1.296,
+     0.345,
+     0.663
+    ],
+    "near": 1.0
+   },
+   "note": ""
+  },
+  "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_72xt.pmd": {
+   "bunk": {
+    "at": [
+     1.586,
+     -0.492,
+     1.788
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.6,
+     0.179,
+     -0.68
+    ],
+    "near": 1.3
+   },
+   "checked": "2026-10-29 GPT REQ_098 (high): Passenger-side upper box has a separate door-window outline and a narrow right control strip with a lower button. The pixel is on the door face. - measured by Claude: a ray through right 380,365 hits piece44_m03",
+   "couch": {
+    "at": [
+     1.434,
+     -0.333,
+     0.597
+    ],
+    "near": 1.5
+   },
+   "microwave": {
+    "at": [
+     1.296,
+     0.345,
+     0.663
+    ],
+    "near": 1.0
+   },
+   "note": ""
+  },
+  "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_72xt_22.pmd": {
+   "bunk": {
+    "at": [
+     1.439,
+     -0.654,
+     1.577
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.6,
+     0.179,
+     -0.68
+    ],
+    "near": 1.3
+   },
+   "checked": "2026-10-29 GPT REQ_098 (high): Passenger-side upper box has a separate door-window outline and a narrow right control strip with a lower button. The pixel is on the door face. - measured by Claude: a ray through right 380,365 hits piece47_m03",
+   "couch": {
+    "at": [
+     0.655,
+     -0.384,
+     1.184
+    ],
+    "near": 1.5
+   },
+   "microwave": {
+    "at": [
+     1.296,
+     0.345,
+     0.663
+    ],
+    "near": 1.0
+   },
+   "note": ""
+  },
+  "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_72xt_22_d.pmd": {
+   "bunk": {
+    "at": [
+     1.439,
+     -0.654,
+     1.577
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.6,
+     0.179,
+     -0.68
+    ],
+    "near": 1.3
+   },
+   "checked": "2026-10-29 GPT REQ_098 (high): Passenger-side upper box has a separate door-window outline and a narrow right control strip with a lower button. The pixel is on the door face. - measured by Claude: a ray through right 380,365 hits piece42_m10",
+   "couch": {
+    "at": [
+     0.655,
+     -0.384,
+     1.184
+    ],
+    "near": 1.5
+   },
+   "microwave": {
+    "at": [
+     1.296,
+     0.345,
+     0.663
+    ],
+    "near": 1.0
+   },
+   "note": ""
+  },
+  "/vehicle/truck/freightliner_cascadia2019/interior/model/sl_72xt_d.pmd": {
+   "bunk": {
+    "at": [
+     1.586,
+     -0.492,
+     1.788
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.6,
+     0.179,
+     -0.68
+    ],
+    "near": 1.3
+   },
+   "checked": "2026-10-29 GPT REQ_098 (high): Passenger-side upper box has a separate door-window outline and a narrow right control strip with a lower button. The pixel is on the door face. - measured by Claude: a ray through right 380,365 hits piece39_m10",
+   "couch": {
+    "at": [
+     1.434,
+     -0.333,
+     0.597
+    ],
+    "near": 1.5
+   },
+   "microwave": {
+    "at": [
+     1.296,
+     0.345,
+     0.663
+    ],
+    "near": 1.0
+   },
+   "note": ""
+  },
+  "/vehicle/truck/freightliner_cascadia2024/interior/model/day.pmd": {
+   "cb": {
+    "at": [
+     0.6,
+     0.171,
+     -0.538
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/freightliner_cascadia2024/interior/model/day_d.pmd": {
+   "cb": {
+    "at": [
+     0.6,
+     0.171,
+     -0.538
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/freightliner_cascadia2024/interior/model/sl_48xt.pmd": {
+   "bunk": {
+    "at": [
+     1.574,
+     -0.492,
+     1.207
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.6,
+     0.171,
+     -0.538
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/freightliner_cascadia2024/interior/model/sl_48xt_d.pmd": {
+   "bunk": {
+    "at": [
+     1.574,
+     -0.492,
+     1.207
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.6,
+     0.171,
+     -0.538
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/freightliner_cascadia2024/interior/model/sl_72rr_22.pmd": {
+   "bunk": {
+    "at": [
+     1.439,
+     -0.654,
+     1.577
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.6,
+     0.171,
+     -0.538
+    ],
+    "near": 1.3
+   },
+   "checked": "2026-10-29 GPT REQ_098 (high): Passenger-side upper box has a separate door-window outline and a narrow right control strip with a lower button. The pixel is on the door face. - measured by Claude: a ray through right 380,365 hits piece66_m05",
+   "couch": {
+    "at": [
+     0.655,
+     -0.384,
+     1.184
+    ],
+    "near": 1.5
+   },
+   "microwave": {
+    "at": [
+     1.296,
+     0.345,
+     0.663
+    ],
+    "near": 1.0
+   },
+   "note": ""
+  },
+  "/vehicle/truck/freightliner_cascadia2024/interior/model/sl_72rr_22_d.pmd": {
+   "bunk": {
+    "at": [
+     1.439,
+     -0.654,
+     1.577
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.6,
+     0.171,
+     -0.538
+    ],
+    "near": 1.3
+   },
+   "checked": "2026-10-29 GPT REQ_098 (high): Passenger-side upper box has a separate door-window outline and a narrow right control strip with a lower button. The pixel is on the door face. - measured by Claude: a ray through right 380,365 hits piece56_m09",
+   "couch": {
+    "at": [
+     0.655,
+     -0.384,
+     1.184
+    ],
+    "near": 1.5
+   },
+   "microwave": {
+    "at": [
+     1.296,
+     0.345,
+     0.663
+    ],
+    "near": 1.0
+   },
+   "note": ""
+  },
+  "/vehicle/truck/freightliner_cascadia2024/interior/model/sl_72xt_22.pmd": {
+   "bunk": {
+    "at": [
+     1.439,
+     -0.654,
+     1.577
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.6,
+     0.171,
+     -0.538
+    ],
+    "near": 1.3
+   },
+   "checked": "2026-10-29 GPT REQ_098 (high): Passenger-side upper box has a separate door-window outline and a narrow right control strip with a lower button. The pixel is on the door face. - measured by Claude: a ray through right 380,365 hits piece61_m05",
+   "couch": {
+    "at": [
+     0.655,
+     -0.384,
+     1.184
+    ],
+    "near": 1.5
+   },
+   "microwave": {
+    "at": [
+     1.296,
+     0.345,
+     0.663
+    ],
+    "near": 1.0
+   },
+   "note": ""
+  },
+  "/vehicle/truck/freightliner_cascadia2024/interior/model/sl_72xt_22_d.pmd": {
+   "bunk": {
+    "at": [
+     1.439,
+     -0.654,
+     1.577
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.6,
+     0.171,
+     -0.538
+    ],
+    "near": 1.3
+   },
+   "checked": "2026-10-29 GPT REQ_098 (high): Passenger-side upper box has a separate door-window outline and a narrow right control strip with a lower button. The pixel is on the door face. - measured by Claude: a ray through right 380,365 hits piece51_m09",
+   "couch": {
+    "at": [
+     0.655,
+     -0.384,
+     1.184
+    ],
+    "near": 1.5
+   },
+   "microwave": {
+    "at": [
+     1.296,
+     0.345,
+     0.663
+    ],
+    "near": 1.0
+   },
+   "note": ""
+  },
+  "/vehicle/truck/intnational_9900i/interior/model/day.pmd": {
+   "cb": {
+    "at": [
+     0.482,
+     0.144,
+     -0.724
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/intnational_9900i/interior/model/s51.pmd": {
+   "bunk": {
+    "at": [
+     1.097,
+     -0.583,
+     1.123
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.482,
+     0.144,
+     -0.724
+    ],
+    "near": 1.3
+   },
+   "couch": {
+    "at": [
+     1.343,
+     -0.23,
+     0.98
+    ],
+    "near": 1.5
+   }
+  },
+  "/vehicle/truck/intnational_9900i/interior/model/s72.pmd": {
+   "bunk": {
+    "at": [
+     1.097,
+     -0.581,
+     1.69
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.482,
+     0.144,
+     -0.724
+    ],
+    "near": 1.3
+   },
+   "couch": {
+    "at": [
+     1.204,
+     -0.401,
+     0.534
+    ],
+    "near": 1.5
+   }
+  },
+  "/vehicle/truck/intnational_lonestar/interior/model/day.pmd": {
+   "cb": {
+    "at": [
+     0.567,
+     0.064,
+     -0.53
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/intnational_lonestar/interior/model/hirise.pmd": {
+   "bunk": {
+    "at": [
+     1.596,
+     -0.599,
+     1.242
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.567,
+     0.044,
+     -0.53
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/intnational_lonestar/interior/model/skyrise.pmd": {
+   "bunk": {
+    "at": [
+     1.591,
+     -0.637,
+     1.681
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.567,
+     0.044,
+     -0.53
+    ],
+    "near": 1.3
+   },
+   "couch": {
+    "at": [
+     1.15,
+     -0.34,
+     0.607
+    ],
+    "near": 1.5
+   }
+  },
+  "/vehicle/truck/intnational_lt/interior/model/day.pmd": {
+   "cb": {
+    "at": [
+     0.567,
+     0.064,
+     -0.53
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/intnational_lt/interior/model/hirise.pmd": {
+   "bunk": {
+    "at": [
+     1.596,
+     -0.599,
+     1.242
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.567,
+     0.044,
+     -0.53
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/intnational_lt/interior/model/skyrise.pmd": {
+   "bunk": {
+    "at": [
+     1.591,
+     -0.637,
+     1.681
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.567,
+     0.044,
+     -0.53
+    ],
+    "near": 1.3
+   },
+   "couch": {
+    "at": [
+     1.15,
+     -0.34,
+     0.607
+    ],
+    "near": 1.5
+   }
+  },
+  "/vehicle/truck/kenworth_t680/interior/model.pmd": {
+   "bunk": {
+    "at": [
+     1.483,
+     -0.598,
+     1.674
+    ],
+    "near": 1.8,
+    "variants": [
+     "cab_b_n",
+     "cab_b_s",
+     "cab_c_n",
+     "cab_c_s"
+    ]
+   },
+   "cb": {
+    "at": [
+     0.515,
+     0.167,
+     -0.725
+    ],
+    "near": 1.3
+   },
+   "couch": {
+    "at": [
+     1.145,
+     -0.344,
+     0.811
+    ],
+    "near": 1.5,
+    "variants": [
+     "cab_b_n",
+     "cab_b_s",
+     "cab_c_n",
+     "cab_c_s"
+    ]
+   }
+  },
+  "/vehicle/truck/kenworth_t680_2022/interior/model/day.pmd": {
+   "cb": {
+    "at": [
+     0.509,
+     0.167,
+     -0.681
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/kenworth_t680_2022/interior/model/s52mb.pmd": {
+   "bunk": {
+    "at": [
+     1.422,
+     -0.483,
+     1.156
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.509,
+     0.167,
+     -0.681
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/kenworth_t680_2022/interior/model/s52ms.pmd": {
+   "bunk": {
+    "at": [
+     1.422,
+     -0.483,
+     1.156
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.509,
+     0.167,
+     -0.681
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/kenworth_t680_2022/interior/model/s76hb.pmd": {
+   "bunk": {
+    "at": [
+     1.455,
+     -0.489,
+     1.79
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.509,
+     0.167,
+     -0.681
+    ],
+    "near": 1.3
+   },
+   "couch": {
+    "at": [
+     1.015,
+     -0.337,
+     0.542
+    ],
+    "near": 1.5
+   }
+  },
+  "/vehicle/truck/kenworth_t680_2022/interior/model/s76hs.pmd": {
+   "bunk": {
+    "at": [
+     1.455,
+     -0.489,
+     1.79
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.509,
+     0.167,
+     -0.681
+    ],
+    "near": 1.3
+   },
+   "couch": {
+    "at": [
+     1.015,
+     -0.337,
+     0.542
+    ],
+    "near": 1.5
+   }
+  },
+  "/vehicle/truck/kenworth_w900/interior/model/daycab.pmd": {
+   "cb": {
+    "at": [
+     0.422,
+     0.19,
+     -0.779
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/kenworth_w900/interior/model/sl_72.pmd": {
+   "bunk": {
+    "at": [
+     1.441,
+     -0.638,
+     1.697
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.422,
+     0.19,
+     -0.779
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/kenworth_w900/interior/model/sl_72f.pmd": {
+   "bunk": {
+    "at": [
+     1.441,
+     -0.638,
+     1.697
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.422,
+     0.19,
+     -0.779
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/kenworth_w900/interior/model/sl_86.pmd": {
+   "bunk": {
+    "at": [
+     1.202,
+     -0.748,
+     1.839
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.422,
+     0.19,
+     -0.779
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/mack_anthem/interior/model/dc_base_grey.pmd": {
+   "cb": {
+    "at": [
+     0.553,
+     0.121,
+     -0.57
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/mack_anthem/interior/model/dc_base_tan.pmd": {
+   "cb": {
+    "at": [
+     0.553,
+     0.121,
+     -0.57
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/mack_anthem/interior/model/dc_premium_grey.pmd": {
+   "cb": {
+    "at": [
+     0.553,
+     0.121,
+     -0.57
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/mack_anthem/interior/model/dc_premium_tan.pmd": {
+   "cb": {
+    "at": [
+     0.553,
+     0.121,
+     -0.57
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/mack_anthem/interior/model/sl48_base.pmd": {
+   "bunk": {
+    "at": [
+     1.491,
+     -0.56,
+     1.064
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.553,
+     0.143,
+     -0.562
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/mack_anthem/interior/model/sl48_premium.pmd": {
+   "bunk": {
+    "at": [
+     1.491,
+     -0.56,
+     1.064
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.553,
+     0.143,
+     -0.562
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/mack_anthem/interior/model/sl48_premium_extras.pmd": {
+   "bunk": {
+    "at": [
+     1.491,
+     -0.56,
+     1.064
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.553,
+     0.143,
+     -0.562
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/mack_anthem/interior/model/sl70_base.pmd": {
+   "bunk": {
+    "at": [
+     1.408,
+     -0.48,
+     1.663
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.553,
+     0.131,
+     -0.589
+    ],
+    "near": 1.3
+   },
+   "couch": {
+    "at": [
+     1.188,
+     -0.201,
+     0.546
+    ],
+    "near": 1.5
+   }
+  },
+  "/vehicle/truck/mack_anthem/interior/model/sl70_premium.pmd": {
+   "bunk": {
+    "at": [
+     1.408,
+     -0.48,
+     1.663
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.553,
+     0.131,
+     -0.589
+    ],
+    "near": 1.3
+   },
+   "couch": {
+    "at": [
+     1.188,
+     -0.201,
+     0.546
+    ],
+    "near": 1.5
+   }
+  },
+  "/vehicle/truck/mack_anthem/interior/model/sl70_premium_extras.pmd": {
+   "bunk": {
+    "at": [
+     1.408,
+     -0.48,
+     1.663
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.553,
+     0.131,
+     -0.589
+    ],
+    "near": 1.3
+   },
+   "couch": {
+    "at": [
+     1.188,
+     -0.201,
+     0.546
+    ],
+    "near": 1.5
+   }
+  },
+  "/vehicle/truck/mack_anthem/interior/model/sl70_ultra.pmd": {
+   "bunk": {
+    "at": [
+     1.408,
+     -0.48,
+     1.663
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.553,
+     0.131,
+     -0.589
+    ],
+    "near": 1.3
+   },
+   "couch": {
+    "at": [
+     1.188,
+     -0.201,
+     0.546
+    ],
+    "near": 1.5
+   }
+  },
+  "/vehicle/truck/mack_anthem/interior/model/sl70_ultra_black.pmd": {
+   "bunk": {
+    "at": [
+     1.408,
+     -0.48,
+     1.663
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.553,
+     0.131,
+     -0.589
+    ],
+    "near": 1.3
+   },
+   "couch": {
+    "at": [
+     1.188,
+     -0.201,
+     0.546
+    ],
+    "near": 1.5
+   }
+  },
+  "/vehicle/truck/mack_pinnacle/interior/model/dc_base_grey.pmd": {
+   "cb": {
+    "at": [
+     0.553,
+     0.121,
+     -0.57
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/mack_pinnacle/interior/model/dc_base_tan.pmd": {
+   "cb": {
+    "at": [
+     0.553,
+     0.121,
+     -0.57
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/mack_pinnacle/interior/model/dc_premium_grey.pmd": {
+   "cb": {
+    "at": [
+     0.553,
+     0.121,
+     -0.57
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/mack_pinnacle/interior/model/dc_premium_tan.pmd": {
+   "cb": {
+    "at": [
+     0.553,
+     0.121,
+     -0.57
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/mack_pinnacle/interior/model/sl48_base.pmd": {
+   "bunk": {
+    "at": [
+     1.491,
+     -0.56,
+     1.064
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.553,
+     0.121,
+     -0.562
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/mack_pinnacle/interior/model/sl48_premium.pmd": {
+   "bunk": {
+    "at": [
+     1.491,
+     -0.56,
+     1.064
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.553,
+     0.121,
+     -0.562
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/mack_pinnacle/interior/model/sl48_premium_extras.pmd": {
+   "bunk": {
+    "at": [
+     1.491,
+     -0.56,
+     1.064
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.553,
+     0.121,
+     -0.562
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/mack_pinnacle/interior/model/sl70_base.pmd": {
+   "bunk": {
+    "at": [
+     1.408,
+     -0.48,
+     1.663
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.553,
+     0.121,
+     -0.589
+    ],
+    "near": 1.3
+   },
+   "couch": {
+    "at": [
+     1.188,
+     -0.201,
+     0.546
+    ],
+    "near": 1.5
+   }
+  },
+  "/vehicle/truck/mack_pinnacle/interior/model/sl70_premium.pmd": {
+   "bunk": {
+    "at": [
+     1.408,
+     -0.48,
+     1.663
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.553,
+     0.121,
+     -0.589
+    ],
+    "near": 1.3
+   },
+   "couch": {
+    "at": [
+     1.188,
+     -0.201,
+     0.546
+    ],
+    "near": 1.5
+   }
+  },
+  "/vehicle/truck/mack_pinnacle/interior/model/sl70_premium_extras.pmd": {
+   "bunk": {
+    "at": [
+     1.408,
+     -0.48,
+     1.663
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.553,
+     0.121,
+     -0.589
+    ],
+    "near": 1.3
+   },
+   "couch": {
+    "at": [
+     1.188,
+     -0.201,
+     0.546
+    ],
+    "near": 1.5
+   }
+  },
+  "/vehicle/truck/mack_pinnacle/interior/model/sl70_ultra.pmd": {
+   "bunk": {
+    "at": [
+     1.408,
+     -0.48,
+     1.663
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.553,
+     0.121,
+     -0.589
+    ],
+    "near": 1.3
+   },
+   "couch": {
+    "at": [
+     1.188,
+     -0.201,
+     0.546
+    ],
+    "near": 1.5
+   }
+  },
+  "/vehicle/truck/peterbilt_389/interior/model.pmd": {
+   "bunk": {
+    "at": [
+     1.329,
+     -0.63,
+     1.889
+    ],
+    "near": 1.8,
+    "variants": [
+     "cab_bl",
+     "cab_bs",
+     "cab_cl",
+     "cab_cs"
+    ]
+   },
+   "cb": {
+    "at": [
+     0.396,
+     0.091,
+     -0.603
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/peterbilt_579/interior/model.pmd": {
+   "bunk": {
+    "at": [
+     1.513,
+     -0.608,
+     1.765
+    ],
+    "near": 1.8,
+    "variants": [
+     "exclusive_sl",
+     "standard_sl"
+    ]
+   },
+   "cb": {
+    "at": [
+     0.596,
+     0.252,
+     -0.582
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/volvo_vnl/interior/model.pmd": {
+   "bunk": {
+    "at": [
+     1.267,
+     -0.674,
+     1.744
+    ],
+    "near": 1.8,
+    "variants": [
+     "cab_be",
+     "cab_bs",
+     "cab_ce",
+     "cab_cs"
+    ]
+   },
+   "cb": {
+    "at": [
+     0.515,
+     0.158,
+     -0.549
+    ],
+    "near": 1.3
+   },
+   "couch": {
+    "at": [
+     0.616,
+     -0.414,
+     1.472
+    ],
+    "near": 1.5,
+    "variants": [
+     "cab_be",
+     "cab_bs",
+     "cab_ce",
+     "cab_cs"
+    ]
+   }
+  },
+  "/vehicle/truck/volvo_vnl2018/interior/model/day.pmd": {
+   "cb": {
+    "at": [
+     0.691,
+     0.151,
+     -0.566
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/volvo_vnl2018/interior/model/s740.pmd": {
+   "bunk": {
+    "at": [
+     1.518,
+     -0.51,
+     1.596
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.691,
+     0.151,
+     -0.566
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/volvo_vnl2018/interior/model/s860.pmd": {
+   "bunk": {
+    "at": [
+     1.539,
+     -0.263,
+     1.811
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.691,
+     0.151,
+     -0.566
+    ],
+    "near": 1.3
+   },
+   "checked": "2026-10-29 GPT REQ_098 (high): Driver-side upper appliance above the drawers: separate windowed door and narrow right control strip. Agrees with the worked example. - measured by Claude: a ray through left 1060,360 hits piece08_m08",
+   "couch": {
+    "at": [
+     0.504,
+     -0.422,
+     1.354
+    ],
+    "near": 1.5
+   },
+   "fridge": {
+    "at": [
+     1.108,
+     -0.424,
+     0.452
+    ],
+    "near": 1.3
+   },
+   "microwave": {
+    "at": [
+     0.032,
+     0.342,
+     0.556
+    ],
+    "near": 1.0
+   },
+   "note": "the same model for all four trims (standard / limited / touring / fleet): the microwave is in the common part"
+  },
+  "/vehicle/truck/volvo_vnl2025/interior/model/dc.pmd": {
+   "cb": {
+    "at": [
+     0.551,
+     0.195,
+     -0.505
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/volvo_vnl2025/interior/model/s42m.pmd": {
+   "bunk": {
+    "at": [
+     1.505,
+     -0.496,
+     1.016
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.551,
+     0.195,
+     -0.505
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/volvo_vnl2025/interior/model/s74h.pmd": {
+   "bunk": {
+    "at": [
+     1.31,
+     -0.624,
+     1.51
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.551,
+     0.195,
+     -0.505
+    ],
+    "near": 1.3
+   },
+   "checked": "2026-10-29 GPT REQ_098 (high): Passenger-side appliance has a large blue door window and narrow right control strip; the pixel is above the horizontal retaining rail. - measured by Claude: a ray through right 240,350 hits piece120_m49",
+   "microwave": {
+    "at": [
+     1.125,
+     0.349,
+     0.609
+    ],
+    "near": 1.0
+   },
+   "note": ""
+  },
+  "/vehicle/truck/volvo_vnl2025/interior/model/s74m.pmd": {
+   "bunk": {
+    "at": [
+     1.31,
+     -0.624,
+     1.51
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.551,
+     0.195,
+     -0.505
+    ],
+    "near": 1.3
+   },
+   "checked": "2026-10-29 GPT REQ_098 (high): Passenger-side appliance has a large blue door window and narrow right control strip; the pixel is above the horizontal retaining rail. - measured by Claude: a ray through right 240,350 hits piece126_m56",
+   "microwave": {
+    "at": [
+     1.125,
+     0.349,
+     0.609
+    ],
+    "near": 1.0
+   },
+   "note": ""
+  },
+  "/vehicle/truck/volvo_vnr_e/interior/model/day.pmd": {
+   "cb": {
+    "at": [
+     0.691,
+     0.151,
+     -0.566
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/westernstar_49x/interior/model/day.pmd": {
+   "cb": {
+    "at": [
+     0.598,
+     0.154,
+     -0.677
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/westernstar_49x/interior/model/s48.pmd": {
+   "bunk": {
+    "at": [
+     1.534,
+     -0.566,
+     1.212
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.598,
+     0.154,
+     -0.677
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/westernstar_49x/interior/model/s72.pmd": {
+   "bunk": {
+    "at": [
+     1.537,
+     -0.566,
+     1.798
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.598,
+     0.154,
+     -0.677
+    ],
+    "near": 1.3
+   },
+   "checked": "2026-10-29 GPT REQ_098 (high): Passenger-side upper box has a separate door-window outline and a narrow right control strip with a lower button. The pixel is on the door face. - measured by Claude: a ray through right 380,365 hits piece50_m11",
+   "couch": {
+    "at": [
+     1.389,
+     -0.371,
+     0.6
+    ],
+    "near": 1.5
+   },
+   "microwave": {
+    "at": [
+     1.295,
+     0.345,
+     0.664
+    ],
+    "near": 1.0
+   },
+   "note": ""
+  },
+  "/vehicle/truck/westernstar_5700xe/interior/model/day_base.pmd": {
+   "cb": {
+    "at": [
+     0.585,
+     0.267,
+     -0.509
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/westernstar_5700xe/interior/model/day_exclusive.pmd": {
+   "cb": {
+    "at": [
+     0.585,
+     0.267,
+     -0.509
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/westernstar_5700xe/interior/model/s54.pmd": {
+   "bunk": {
+    "at": [
+     1.45,
+     -0.62,
+     0.737
+    ],
+    "estimated": true,
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.585,
+     0.267,
+     -0.509
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/westernstar_5700xe/interior/model/s82_base.pmd": {
+   "bunk": {
+    "at": [
+     1.45,
+     -0.62,
+     1.053
+    ],
+    "estimated": true,
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.585,
+     0.267,
+     -0.509
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/westernstar_5700xe/interior/model/s82_exclusive.pmd": {
+   "bunk": {
+    "at": [
+     1.45,
+     -0.62,
+     1.053
+    ],
+    "estimated": true,
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.585,
+     0.267,
+     -0.509
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/westernstar_57x/interior/model/day.pmd": {
+   "cb": {
+    "at": [
+     0.598,
+     0.182,
+     -0.692
+    ],
+    "near": 1.3
+   }
+  },
+  "/vehicle/truck/westernstar_57x/interior/model/s72.pmd": {
+   "bunk": {
+    "at": [
+     1.438,
+     -0.678,
+     1.577
+    ],
+    "near": 1.8
+   },
+   "cb": {
+    "at": [
+     0.598,
+     0.182,
+     -0.692
+    ],
+    "near": 1.3
+   },
+   "checked": "2026-10-29 GPT REQ_098 (high): Passenger-side upper box has a separate door-window outline and a narrow right control strip with a lower button. The pixel is on the door face. - measured by Claude: a ray through right 380,365 hits piece55_m02",
+   "couch": {
+    "at": [
+     0.654,
+     -0.408,
+     1.184
+    ],
+    "near": 1.5
+   },
+   "microwave": {
+    "at": [
+     1.295,
+     0.345,
+     0.664
+    ],
+    "near": 1.0
+   },
+   "note": ""
+  }
+ },
+ "schema": 1,
+ "source": "the game's interior models (tools/research/cab_kitchen)",
+ "space": "interior model: the driver's head = 0,0,0; x right, y up, z back; metres",
+ "variants": {
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/day_22_black.sii": "std_bl_22",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/day_22_gray.sii": "gray_22",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/day_22_tan.sii": "tan_22",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/day_digi_gray.sii": "digi_gray",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/day_digi_tan.sii": "digi_tan",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/day_elite_gray.sii": "elite_gray",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/day_elite_tan.sii": "elite_tan",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/day_std_gray.sii": "std_gray",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/day_std_tan.sii": "std_tan",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s48_22_black.sii": "std_bl_22",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s48_22_gray.sii": "gray_22",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s48_22_tan.sii": "tan_22",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s48_digi_gray.sii": "digi_gray",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s48_digi_tan.sii": "digi_tan",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s48_elite_gray.sii": "elite_gray",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s48_elite_tan.sii": "elite_tan",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s48_std_gray.sii": "std_gray",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s48_std_tan.sii": "std_tan",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s72_rr_22_black.sii": "std_bl_22",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s72_rr_22_gray.sii": "gray_22",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s72_rr_22_tan.sii": "tan_22",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s72_rr_digi_gray.sii": "digi_gray",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s72_rr_digi_tan.sii": "digi_tan",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s72_rr_elite_gray.sii": "elite_gray",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s72_rr_elite_tan.sii": "elite_tan",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s72_rr_std_gray.sii": "std_gray",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s72_rr_std_tan.sii": "std_tan",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s72_xt_22_black.sii": "std_bl_22",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s72_xt_22_gray.sii": "gray_22",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s72_xt_22_tan.sii": "tan_22",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s72_xt_digi_gray.sii": "digi_gray",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s72_xt_digi_tan.sii": "digi_tan",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s72_xt_elite_gray.sii": "elite_gray",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s72_xt_elite_tan.sii": "elite_tan",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s72_xt_std_gray.sii": "std_gray",
+  "/def/vehicle/truck/freightliner.cascadia2019/interior/s72_xt_std_tan.sii": "std_tan",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/day_22_black.sii": "d_black_22",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/day_22_gray.sii": "d_gray_22",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/day_22_tan.sii": "d_tan_22",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/day_gauge_22_black.sii": "black_22",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/day_gauge_22_gray.sii": "gray_22",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/day_gauge_22_tan.sii": "tan_22",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/s48_22_black.sii": "d_black_22",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/s48_22_gray.sii": "d_gray_22",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/s48_22_tan.sii": "d_tan_22",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/s48_gauge_22_black.sii": "black_22",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/s48_gauge_22_gray.sii": "gray_22",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/s48_gauge_22_tan.sii": "tan_22",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/s72_rr_22_black.sii": "d_black_22",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/s72_rr_22_gray.sii": "d_gray_22",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/s72_rr_22_tan.sii": "d_tan_22",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/s72_rr_gauge_22_black.sii": "black_22",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/s72_rr_gauge_22_gray.sii": "gray_22",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/s72_rr_gauge_22_tan.sii": "tan_22",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/s72_xt_22_black.sii": "d_black_22",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/s72_xt_22_gray.sii": "d_gray_22",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/s72_xt_22_tan.sii": "d_tan_22",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/s72_xt_gauge_22_black.sii": "black_22",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/s72_xt_gauge_22_gray.sii": "gray_22",
+  "/def/vehicle/truck/freightliner.cascadia2024/interior/s72_xt_gauge_22_tan.sii": "tan_22",
+  "/def/vehicle/truck/intnational.9900i/interior/day_dark.sii": "dark",
+  "/def/vehicle/truck/intnational.9900i/interior/day_light.sii": "light",
+  "/def/vehicle/truck/intnational.9900i/interior/s51_dark.sii": "dark",
+  "/def/vehicle/truck/intnational.9900i/interior/s51_light.sii": "light",
+  "/def/vehicle/truck/intnational.9900i/interior/s72_dark.sii": "dark",
+  "/def/vehicle/truck/intnational.9900i/interior/s72_light.sii": "light",
+  "/def/vehicle/truck/intnational.lonestar/interior/day_dia.sii": "int_dia",
+  "/def/vehicle/truck/intnational.lonestar/interior/day_lit.sii": "int_lit",
+  "/def/vehicle/truck/intnational.lonestar/interior/day_lux.sii": "int_lux",
+  "/def/vehicle/truck/intnational.lonestar/interior/day_std.sii": "int_std",
+  "/def/vehicle/truck/intnational.lonestar/interior/day_tex.sii": "int_tex",
+  "/def/vehicle/truck/intnational.lonestar/interior/hi_dia.sii": "int_dia",
+  "/def/vehicle/truck/intnational.lonestar/interior/hi_lit.sii": "int_lit",
+  "/def/vehicle/truck/intnational.lonestar/interior/hi_lux.sii": "int_lux",
+  "/def/vehicle/truck/intnational.lonestar/interior/hi_std.sii": "int_std",
+  "/def/vehicle/truck/intnational.lonestar/interior/hi_tex.sii": "int_tex",
+  "/def/vehicle/truck/intnational.lonestar/interior/sky_dia.sii": "int_dia",
+  "/def/vehicle/truck/intnational.lonestar/interior/sky_lit.sii": "int_lit",
+  "/def/vehicle/truck/intnational.lonestar/interior/sky_lux.sii": "int_lux",
+  "/def/vehicle/truck/intnational.lonestar/interior/sky_std.sii": "int_std",
+  "/def/vehicle/truck/intnational.lonestar/interior/sky_tex.sii": "int_tex",
+  "/def/vehicle/truck/intnational.lt/interior/day_dia.sii": "int_dia",
+  "/def/vehicle/truck/intnational.lt/interior/day_lit.sii": "int_lit",
+  "/def/vehicle/truck/intnational.lt/interior/day_lux.sii": "int_lux",
+  "/def/vehicle/truck/intnational.lt/interior/day_std.sii": "int_std",
+  "/def/vehicle/truck/intnational.lt/interior/day_tex.sii": "int_tex",
+  "/def/vehicle/truck/intnational.lt/interior/hi_dia.sii": "int_dia",
+  "/def/vehicle/truck/intnational.lt/interior/hi_lit.sii": "int_lit",
+  "/def/vehicle/truck/intnational.lt/interior/hi_lux.sii": "int_lux",
+  "/def/vehicle/truck/intnational.lt/interior/hi_std.sii": "int_std",
+  "/def/vehicle/truck/intnational.lt/interior/hi_tex.sii": "int_tex",
+  "/def/vehicle/truck/intnational.lt/interior/sky_dia.sii": "int_dia",
+  "/def/vehicle/truck/intnational.lt/interior/sky_lit.sii": "int_lit",
+  "/def/vehicle/truck/intnational.lt/interior/sky_lux.sii": "int_lux",
+  "/def/vehicle/truck/intnational.lt/interior/sky_std.sii": "int_std",
+  "/def/vehicle/truck/intnational.lt/interior/sky_tex.sii": "int_tex",
+  "/def/vehicle/truck/kenworth.t680/interior/cab_a_n_b.sii": "cab_a_n",
+  "/def/vehicle/truck/kenworth.t680/interior/cab_a_n_g.sii": "cab_a_n",
+  "/def/vehicle/truck/kenworth.t680/interior/cab_a_s_b.sii": "cab_a_s",
+  "/def/vehicle/truck/kenworth.t680/interior/cab_a_s_g.sii": "cab_a_s",
+  "/def/vehicle/truck/kenworth.t680/interior/cab_b_n_b.sii": "cab_b_n",
+  "/def/vehicle/truck/kenworth.t680/interior/cab_b_n_g.sii": "cab_b_n",
+  "/def/vehicle/truck/kenworth.t680/interior/cab_b_s_b.sii": "cab_b_s",
+  "/def/vehicle/truck/kenworth.t680/interior/cab_b_s_g.sii": "cab_b_s",
+  "/def/vehicle/truck/kenworth.t680/interior/cab_c_n_b.sii": "cab_c_n",
+  "/def/vehicle/truck/kenworth.t680/interior/cab_c_n_g.sii": "cab_c_n",
+  "/def/vehicle/truck/kenworth.t680/interior/cab_c_s_b.sii": "cab_c_s",
+  "/def/vehicle/truck/kenworth.t680/interior/cab_c_s_g.sii": "cab_c_s",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/day_gr_d.sii": "grey_diamond",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/day_gr_v.sii": "grey_vantage",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/day_tn_d.sii": "tan_diamond",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/day_tn_v.sii": "tan_vantage",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/s52mb_gr_d.sii": "grey_diamond",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/s52mb_gr_v.sii": "grey_vantage",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/s52mb_tn_d.sii": "tan_diamond",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/s52mb_tn_v.sii": "tan_vantage",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/s52ms_gr_d.sii": "grey_diamond",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/s52ms_gr_v.sii": "grey_vantage",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/s52ms_tn_d.sii": "tan_diamond",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/s52ms_tn_v.sii": "tan_vantage",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/s76h_100.sii": "se100",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/s76h_academy.sii": "se100",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/s76hb_100.sii": "se100",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/s76hb_gr_d.sii": "grey_diamond",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/s76hb_gr_v.sii": "grey_vantage",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/s76hb_tn_d.sii": "tan_diamond",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/s76hb_tn_v.sii": "tan_vantage",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/s76hs_gr_d.sii": "grey_diamond",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/s76hs_gr_v.sii": "grey_vantage",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/s76hs_tn_d.sii": "tan_diamond",
+  "/def/vehicle/truck/kenworth.t680_2022/interior/s76hs_tn_v.sii": "tan_vantage",
+  "/def/vehicle/truck/kenworth.w900/interior/day_diamond_black.sii": "diamond",
+  "/def/vehicle/truck/kenworth.w900/interior/day_diamond_blue.sii": "diamond",
+  "/def/vehicle/truck/kenworth.w900/interior/day_diamond_bordeaux.sii": "diamond",
+  "/def/vehicle/truck/kenworth.w900/interior/day_diamond_gray.sii": "diamond",
+  "/def/vehicle/truck/kenworth.w900/interior/day_legacy.sii": "legacy",
+  "/def/vehicle/truck/kenworth.w900/interior/day_splendor_blue.sii": "splendor",
+  "/def/vehicle/truck/kenworth.w900/interior/day_splendor_bordeaux.sii": "splendor",
+  "/def/vehicle/truck/kenworth.w900/interior/day_splendor_gray.sii": "splendor",
+  "/def/vehicle/truck/kenworth.w900/interior/s72_diamond_black.sii": "diamond",
+  "/def/vehicle/truck/kenworth.w900/interior/s72_diamond_blue.sii": "diamond",
+  "/def/vehicle/truck/kenworth.w900/interior/s72_diamond_bordeaux.sii": "diamond",
+  "/def/vehicle/truck/kenworth.w900/interior/s72_diamond_gray.sii": "diamond",
+  "/def/vehicle/truck/kenworth.w900/interior/s72_splendor_blue.sii": "splendor",
+  "/def/vehicle/truck/kenworth.w900/interior/s72_splendor_bordeaux.sii": "splendor",
+  "/def/vehicle/truck/kenworth.w900/interior/s72_splendor_gray.sii": "splendor",
+  "/def/vehicle/truck/kenworth.w900/interior/s72f_diamond_black.sii": "diamond",
+  "/def/vehicle/truck/kenworth.w900/interior/s72f_diamond_blue.sii": "diamond",
+  "/def/vehicle/truck/kenworth.w900/interior/s72f_diamond_bordeaux.sii": "diamond",
+  "/def/vehicle/truck/kenworth.w900/interior/s72f_diamond_gray.sii": "diamond",
+  "/def/vehicle/truck/kenworth.w900/interior/s72f_legacy.sii": "legacy",
+  "/def/vehicle/truck/kenworth.w900/interior/s72f_splendor_blue.sii": "splendor",
+  "/def/vehicle/truck/kenworth.w900/interior/s72f_splendor_bordeaux.sii": "splendor",
+  "/def/vehicle/truck/kenworth.w900/interior/s72f_splendor_gray.sii": "splendor",
+  "/def/vehicle/truck/kenworth.w900/interior/s86_100y.sii": "anniversary",
+  "/def/vehicle/truck/kenworth.w900/interior/s86_diamond_black.sii": "diamond",
+  "/def/vehicle/truck/kenworth.w900/interior/s86_diamond_blue.sii": "diamond",
+  "/def/vehicle/truck/kenworth.w900/interior/s86_diamond_bordeaux.sii": "diamond",
+  "/def/vehicle/truck/kenworth.w900/interior/s86_diamond_gray.sii": "diamond",
+  "/def/vehicle/truck/kenworth.w900/interior/s86_legacy.sii": "legacy",
+  "/def/vehicle/truck/kenworth.w900/interior/s86_splendor_blue.sii": "splendor",
+  "/def/vehicle/truck/kenworth.w900/interior/s86_splendor_bordeaux.sii": "splendor",
+  "/def/vehicle/truck/kenworth.w900/interior/s86_splendor_gray.sii": "splendor",
+  "/def/vehicle/truck/mack.anthem/interior/day_premium_grey.sii": "default",
+  "/def/vehicle/truck/mack.anthem/interior/day_premium_tan.sii": "default",
+  "/def/vehicle/truck/mack.anthem/interior/day_standard_grey.sii": "default",
+  "/def/vehicle/truck/mack.anthem/interior/day_standard_tan.sii": "default",
+  "/def/vehicle/truck/mack.anthem/interior/s48_premium.sii": "default",
+  "/def/vehicle/truck/mack.anthem/interior/s48_premium_exclusive.sii": "default",
+  "/def/vehicle/truck/mack.anthem/interior/s48_standard.sii": "default",
+  "/def/vehicle/truck/mack.anthem/interior/s70_premium.sii": "default",
+  "/def/vehicle/truck/mack.anthem/interior/s70_premium_exclusive.sii": "default",
+  "/def/vehicle/truck/mack.anthem/interior/s70_standard.sii": "default",
+  "/def/vehicle/truck/mack.anthem/interior/s70_ultra.sii": "default",
+  "/def/vehicle/truck/mack.anthem/interior/s70_ultra_black.sii": "default",
+  "/def/vehicle/truck/mack.pinnacle/interior/day_premium_grey.sii": "default",
+  "/def/vehicle/truck/mack.pinnacle/interior/day_premium_tan.sii": "default",
+  "/def/vehicle/truck/mack.pinnacle/interior/day_standard_grey.sii": "default",
+  "/def/vehicle/truck/mack.pinnacle/interior/day_standard_tan.sii": "default",
+  "/def/vehicle/truck/mack.pinnacle/interior/s48_premium.sii": "default",
+  "/def/vehicle/truck/mack.pinnacle/interior/s48_premium_exclusive.sii": "default",
+  "/def/vehicle/truck/mack.pinnacle/interior/s48_standard.sii": "default",
+  "/def/vehicle/truck/mack.pinnacle/interior/s70_premium.sii": "default",
+  "/def/vehicle/truck/mack.pinnacle/interior/s70_premium_exclusive.sii": "default",
+  "/def/vehicle/truck/mack.pinnacle/interior/s70_standard.sii": "default",
+  "/def/vehicle/truck/mack.pinnacle/interior/s70_ultra.sii": "default",
+  "/def/vehicle/truck/peterbilt.389/interior/duty_lux.sii": "cab_al",
+  "/def/vehicle/truck/peterbilt.389/interior/duty_std.sii": "cab_as",
+  "/def/vehicle/truck/peterbilt.389/interior/hi_lux.sii": "cab_cl",
+  "/def/vehicle/truck/peterbilt.389/interior/hi_std.sii": "cab_cs",
+  "/def/vehicle/truck/peterbilt.389/interior/mid_lux.sii": "cab_bl",
+  "/def/vehicle/truck/peterbilt.389/interior/mid_std.sii": "cab_bs",
+  "/def/vehicle/truck/peterbilt.579/interior/exclusive.sii": "exclusive_sl",
+  "/def/vehicle/truck/peterbilt.579/interior/exclusive_short.sii": "exclusive_sh",
+  "/def/vehicle/truck/peterbilt.579/interior/standard.sii": "standard_sl",
+  "/def/vehicle/truck/peterbilt.579/interior/standard_short.sii": "standard_sh",
+  "/def/vehicle/truck/volvo.vnl/interior/cab_ae.sii": "cab_ae",
+  "/def/vehicle/truck/volvo.vnl/interior/cab_as.sii": "cab_as",
+  "/def/vehicle/truck/volvo.vnl/interior/cab_be.sii": "cab_be",
+  "/def/vehicle/truck/volvo.vnl/interior/cab_bs.sii": "cab_bs",
+  "/def/vehicle/truck/volvo.vnl/interior/cab_ce.sii": "cab_ce",
+  "/def/vehicle/truck/volvo.vnl/interior/cab_cs.sii": "cab_cs",
+  "/def/vehicle/truck/volvo.vnl2018/interior/day_fl.sii": "fleet",
+  "/def/vehicle/truck/volvo.vnl2018/interior/day_lm.sii": "limited",
+  "/def/vehicle/truck/volvo.vnl2018/interior/day_std.sii": "standard",
+  "/def/vehicle/truck/volvo.vnl2018/interior/day_to.sii": "touring",
+  "/def/vehicle/truck/volvo.vnl2018/interior/s740_fl.sii": "fleet",
+  "/def/vehicle/truck/volvo.vnl2018/interior/s740_lm.sii": "limited",
+  "/def/vehicle/truck/volvo.vnl2018/interior/s740_std.sii": "standard",
+  "/def/vehicle/truck/volvo.vnl2018/interior/s740_to.sii": "touring",
+  "/def/vehicle/truck/volvo.vnl2018/interior/s860_fl.sii": "fleet",
+  "/def/vehicle/truck/volvo.vnl2018/interior/s860_lm.sii": "limited",
+  "/def/vehicle/truck/volvo.vnl2018/interior/s860_std.sii": "standard",
+  "/def/vehicle/truck/volvo.vnl2018/interior/s860_to.sii": "touring",
+  "/def/vehicle/truck/volvo.vnl2025/interior/42m_core.sii": "core",
+  "/def/vehicle/truck/volvo.vnl2025/interior/42m_edge.sii": "edge",
+  "/def/vehicle/truck/volvo.vnl2025/interior/42m_edge_black.sii": "edge_black",
+  "/def/vehicle/truck/volvo.vnl2025/interior/42m_ultimate.sii": "ultimate",
+  "/def/vehicle/truck/volvo.vnl2025/interior/74h_core.sii": "core",
+  "/def/vehicle/truck/volvo.vnl2025/interior/74h_edge.sii": "edge",
+  "/def/vehicle/truck/volvo.vnl2025/interior/74h_edge_black.sii": "edge_black",
+  "/def/vehicle/truck/volvo.vnl2025/interior/74h_ultimate.sii": "ultimate",
+  "/def/vehicle/truck/volvo.vnl2025/interior/74m_core.sii": "core",
+  "/def/vehicle/truck/volvo.vnl2025/interior/74m_edge.sii": "edge",
+  "/def/vehicle/truck/volvo.vnl2025/interior/74m_edge_black.sii": "edge_black",
+  "/def/vehicle/truck/volvo.vnl2025/interior/74m_ultimate.sii": "ultimate",
+  "/def/vehicle/truck/volvo.vnl2025/interior/dc_core.sii": "core",
+  "/def/vehicle/truck/volvo.vnl2025/interior/dc_edge.sii": "edge",
+  "/def/vehicle/truck/volvo.vnl2025/interior/dc_edge_black.sii": "edge_black",
+  "/def/vehicle/truck/volvo.vnl2025/interior/dc_ultimate.sii": "ultimate",
+  "/def/vehicle/truck/volvo.vnr_e/interior/day_std.sii": "standard",
+  "/def/vehicle/truck/westernstar.49x/interior/day_bsc.sii": "basic",
+  "/def/vehicle/truck/westernstar.49x/interior/day_prm.sii": "premium",
+  "/def/vehicle/truck/westernstar.49x/interior/day_std.sii": "default",
+  "/def/vehicle/truck/westernstar.49x/interior/s48_bsc.sii": "basic",
+  "/def/vehicle/truck/westernstar.49x/interior/s48_prm.sii": "premium",
+  "/def/vehicle/truck/westernstar.49x/interior/s48_std.sii": "default",
+  "/def/vehicle/truck/westernstar.49x/interior/s72_bsc.sii": "basic",
+  "/def/vehicle/truck/westernstar.49x/interior/s72_prm.sii": "premium",
+  "/def/vehicle/truck/westernstar.49x/interior/s72_std.sii": "default",
+  "/def/vehicle/truck/westernstar.5700xe/interior/day_bsc.sii": "day",
+  "/def/vehicle/truck/westernstar.5700xe/interior/day_prm_black.sii": "day",
+  "/def/vehicle/truck/westernstar.5700xe/interior/day_prm_green.sii": "day",
+  "/def/vehicle/truck/westernstar.5700xe/interior/day_prm_orange.sii": "day",
+  "/def/vehicle/truck/westernstar.5700xe/interior/day_prm_red.sii": "day",
+  "/def/vehicle/truck/westernstar.5700xe/interior/s54_bsc.sii": "slp",
+  "/def/vehicle/truck/westernstar.5700xe/interior/s54_prm_black.sii": "slp",
+  "/def/vehicle/truck/westernstar.5700xe/interior/s54_prm_green.sii": "slp",
+  "/def/vehicle/truck/westernstar.5700xe/interior/s54_prm_orange.sii": "slp",
+  "/def/vehicle/truck/westernstar.5700xe/interior/s54_prm_red.sii": "slp",
+  "/def/vehicle/truck/westernstar.5700xe/interior/s82_bsc.sii": "slp",
+  "/def/vehicle/truck/westernstar.5700xe/interior/s82_prm_black.sii": "slp",
+  "/def/vehicle/truck/westernstar.5700xe/interior/s82_prm_green.sii": "slp",
+  "/def/vehicle/truck/westernstar.5700xe/interior/s82_prm_orange.sii": "slp",
+  "/def/vehicle/truck/westernstar.5700xe/interior/s82_prm_red.sii": "slp",
+  "/def/vehicle/truck/westernstar.57x/interior/day_bsc_bl.sii": "Basic_bl",
+  "/def/vehicle/truck/westernstar.57x/interior/day_bsc_gr.sii": "Basic_gr",
+  "/def/vehicle/truck/westernstar.57x/interior/day_prm_bl.sii": "Premium_bl",
+  "/def/vehicle/truck/westernstar.57x/interior/day_prm_br.sii": "Premium_br",
+  "/def/vehicle/truck/westernstar.57x/interior/day_prm_gr.sii": "Premium_gr",
+  "/def/vehicle/truck/westernstar.57x/interior/s72_bsc_bl.sii": "Basic_bl",
+  "/def/vehicle/truck/westernstar.57x/interior/s72_bsc_gr.sii": "Basic_gr",
+  "/def/vehicle/truck/westernstar.57x/interior/s72_prm_bl.sii": "Premium_bl",
+  "/def/vehicle/truck/westernstar.57x/interior/s72_prm_br.sii": "Premium_br",
+  "/def/vehicle/truck/westernstar.57x/interior/s72_prm_gr.sii": "Premium_gr"
+ }
+}
